@@ -1,0 +1,70 @@
+/* Bitmap plates are non-interactive; all game text and controls stay above them. */
+#stage #title-screen{background:#000;isolation:isolate}
+#stage #title-screen:before{inset:0;border:0;background:var(--art-window-night) center/100% auto no-repeat;opacity:1;z-index:-1;image-rendering:pixelated;pointer-events:none}
+#stage .title-floor,#stage .title-fluorescent,#stage .chart-clip{display:none}
+#stage .title-chart{width:610px;padding:48px 50px 40px 70px;background:#fff var(--art-paper) center/100% 100% no-repeat;border:0;outline:0;box-shadow:12px 12px #000;image-rendering:pixelated}
+#stage .chart-title{letter-spacing:4px}
+#stage .chart-subheading{margin-top:12px}
+#stage .window-frame{border:0;outline:0;background:transparent}
+#stage .window-scene>#scene{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;image-rendering:pixelated}
+#stage .scene-id,#stage .glass-sticker{display:none}
+#stage .scene-light-label{left:26px;top:18px;max-width:240px;padding:8px 16px;font-size:17px;letter-spacing:2px;z-index:2;border:3px double #000}
+#stage .scene-light-label span{display:none}
+#stage .scene-clock{right:25px;top:14px;width:98px;height:98px;border:0;background:#000;border-radius:0;z-index:3}
+#stage .window-sill{position:relative;z-index:4;background:#000}
+#stage .paper{background:#fff var(--art-paper) center/100% 100% no-repeat;padding:28px 23px 24px 47px;border:0;outline:0;image-rendering:pixelated;scroll-padding:20px}
+#stage .paper>*{position:relative}
+#stage .paper-tab,#stage .paper-heading,#stage .patient-data,#stage .history,#stage .patient-memo,#stage .rx-lines,#stage .rx-note,#stage .signature,#stage #checklist{background:#fff}
+#stage .paper-tab{padding-top:2px}
+#stage .paper-detail{min-height:30px;padding:4px 8px}
+#stage #checklist{gap:10px;font-size:17px}
+#stage #checklist label{padding:9px 10px;gap:8px}
+#stage .cabinet{position:relative;isolation:isolate;padding:22px 21px 16px;background:#000;color:#000}
+#stage .cabinet:before{content:"";position:absolute;inset:0;background:#fff var(--art-cabinet) center/100% 100% no-repeat;image-rendering:pixelated;z-index:-1;pointer-events:none}
+#stage .cabinet>*{position:relative;z-index:1}
+#stage .cabinet-title{background:#fff;margin:0 11px;min-height:45px;padding:0 7px}
+#stage .inventory-note{background:#fff;padding:1px 7px;font-size:12px}
+#stage #shelves{background:#fff;border:3px solid #000}
+#stage #shelves.frozen{background:transparent;border-color:transparent}
+#stage .cabinet-door{background:transparent;border:0;box-shadow:none;padding:20px;color:#000}
+#stage .cabinet-door>span,#stage .cabinet-door>b,#stage .cabinet-door>small{display:none}
+#stage .cabinet-door>button{min-height:64px;padding:13px 28px;background:#000;color:#fff;border:4px double #fff;font-size:21px;box-shadow:4px 4px #000}
+#stage .shelf-group{background:#fff;padding:8px;gap:9px}
+#stage .medicine{background:#fff;position:relative;min-width:0;border:1px solid #000;border-bottom-width:3px;min-height:192px;padding:8px 5px}
+#stage .medicine:hover,#stage .medicine:focus-visible{outline:3px solid #000;outline-offset:-5px;background:#fff}
+#stage .medicine .package-thumb{max-width:100%;height:104px;object-fit:contain;background:#fff;z-index:1}
+#stage .medicine .medicine-label{position:relative;z-index:2;background:#fff}
+#stage .cabinet-functions,#stage .archive-link{background:#fff}
+#stage .cabinet .tray{border:3px double #fff;background:#000;color:#fff}
+#modal .story-sheet{padding:22px 18px 16px 26px;background:#fff}
+#modal .story-document{background:#fff var(--art-paper) center/100% 100% no-repeat;padding:34px 35px 28px 55px;image-rendering:pixelated}
+#modal .story-journal-list{max-height:460px;overflow:auto;overscroll-behavior:contain;padding:0 12px 0 0;scrollbar-gutter:stable}
+#modal .story-journal-entry{border-top:1px solid #000;padding:18px 12px 19px 20px;line-height:1.75;font-size:19px}
+#modal .story-journal-entry h3{font-size:23px;font-weight:400;margin:7px 0 12px;line-height:1.6}
+#modal .story-journal-entry p{font-size:19px;margin:0;line-height:1.8;overflow-wrap:anywhere}
+#modal .story-journal-mark{font-size:15px}
+#modal .story-journal-open{border:3px double currentColor;padding:8px 15px;min-height:44px}
+#final-night .fn-paper{background:#fff var(--art-paper) center/100% 100% no-repeat;padding:37px 35px 31px 60px;image-rendering:pixelated;border:0}
+#final-night .fn-room{padding:0;isolation:isolate}
+#final-night .fn-room canvas{display:block;border:4px solid #fff;background:#000}
+#final-night .fn-dialogue{border:3px double #fff;padding:26px 32px}
+#final-night .fn-medicine img{position:relative;z-index:1;max-width:100%;background:#fff}
+html[lang=en] #stage #checklist{font-size:15px}
+@media(prefers-reduced-motion:reduce){#stage .window-frame{transform:none!important}}
+body.no-grain #stage #title-screen:before{display:block}
+#stage .chart-footer{background:#fff;margin-right:24px}
+
+#stage #dossier{background-image:var(--art-dossier);padding:28px 21px 21px 42px}
+#stage #prescription{background-image:var(--art-rx);padding:28px 21px 21px 38px}
+#stage #shelves:has(.cabinet-door){background:transparent;border-color:transparent}
+#stage .cabinet-door{background:transparent}
+#stage .cabinet .tray{background:#000 var(--art-tray) center/100% 100% no-repeat;border:0;padding:16px 20px 18px}
+#stage .cabinet .tray-label,#stage #tray-items,#stage #clear-tray{background:#000;color:#fff}
+#stage .cabinet .tray-chip{background:#000;color:#fff;border-color:#fff}
+#final-night .fn-paper{background-image:var(--art-rx)}
+#modal .document-large{background:#fff}
+#modal .document-large{padding:30px 30px 26px 46px;background-size:100% 100%;background-repeat:no-repeat;image-rendering:pixelated}
+#modal .document-large:has(#detail-portrait){background-image:var(--art-dossier)}
+#modal .document-large:not(:has(#detail-portrait)){background-image:var(--art-rx)}
+#modal .document-large>div,#modal .document-large>dl,#modal .document-large>p{position:relative;background:#fff}#stage .scene-light-label{transform:none}
+#stage .window-sill{position:absolute;left:0;right:0;bottom:0;width:100%;z-index:4}

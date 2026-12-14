@@ -1,0 +1,166 @@
+{
+  "source": "C:\\Users\\USER\\Documents\\Codex\\2026-10-19\\zuo\\outputs\\精神配平师-中文文案审稿-0.13.0\\08-人物名称与职业.md",
+  "sourceSHA256": "c36263f3d27cf56dbd2251cf022a188e53b032943204628de5c2c34db4320233",
+  "accepted": [
+    {
+      "id": "NP-0009",
+      "before": "维修技师",
+      "after": "维修工程师",
+      "gameText": "維修工程師"
+    },
+    {
+      "id": "NP-0022",
+      "before": "商店店员",
+      "after": "无业游民",
+      "gameText": "無業遊民"
+    },
+    {
+      "id": "NP-0029",
+      "before": "兼职工作者",
+      "after": "街道工作者",
+      "gameText": "街道工作者"
+    },
+    {
+      "id": "NP-0030",
+      "before": "自由接案",
+      "after": "成人向漫画家",
+      "gameText": "成人向漫畫家"
+    },
+    {
+      "id": "NP-0031",
+      "before": "职业试睡师",
+      "after": "试睡师",
+      "gameText": "試睡師"
+    },
+    {
+      "id": "NP-0032",
+      "before": "声音采集员",
+      "after": "地图采集员",
+      "gameText": "地圖採集員"
+    },
+    {
+      "id": "NP-0164",
+      "before": "王伟",
+      "after": "王大锄",
+      "gameText": "王大鋤"
+    },
+    {
+      "id": "NP-0165",
+      "before": "李娜",
+      "after": "李剑心",
+      "gameText": "李劍心"
+    },
+    {
+      "id": "NP-0166",
+      "before": "张强",
+      "after": "张吾即",
+      "gameText": "張吾即"
+    },
+    {
+      "id": "NP-0168",
+      "before": "陈军",
+      "after": "陈司天",
+      "gameText": "陳司天"
+    },
+    {
+      "id": "NP-0169",
+      "before": "杨静",
+      "after": "杨泷",
+      "gameText": "楊瀧"
+    },
+    {
+      "id": "NP-0176",
+      "before": "马超",
+      "after": "马贲",
+      "gameText": "馬賁"
+    },
+    {
+      "id": "NP-0179",
+      "before": "何娟",
+      "after": "何泰后",
+      "gameText": "何泰后"
+    },
+    {
+      "id": "NP-0182",
+      "before": "梁平",
+      "after": "梁平聊",
+      "gameText": "梁平聊"
+    },
+    {
+      "id": "NP-0183",
+      "before": "郑萍",
+      "after": "郑屏",
+      "gameText": "鄭屏"
+    },
+    {
+      "id": "NP-0184",
+      "before": "罗强",
+      "after": "罗慕牧",
+      "gameText": "羅慕牧"
+    },
+    {
+      "id": "NP-0185",
+      "before": "宋梅",
+      "after": "宋枝梅",
+      "gameText": "宋枝梅"
+    },
+    {
+      "id": "NP-0186",
+      "before": "谢华",
+      "after": "谢必华",
+      "gameText": "謝必華"
+    },
+    {
+      "id": "NP-0187",
+      "before": "唐燕",
+      "after": "唐留燕",
+      "gameText": "唐留燕"
+    },
+    {
+      "id": "NP-0194",
+      "before": "吴建华",
+      "after": "吴建",
+      "gameText": "吳建"
+    },
+    {
+      "id": "NP-0233",
+      "before": "小林正人",
+      "after": "眠斋和歌",
+      "gameText": "眠齋和歌"
+    },
+    {
+      "id": "NP-0239",
+      "before": "伊藤和也",
+      "after": "噐宽有蠹",
+      "gameText": "噐寬有蠹",
+      "readingNote": "作者尚未提供日文讀音；英文暫以漢語拼音標示，保留噐字。"
+    },
+    {
+      "id": "NP-0268",
+      "before": "桥本朋子",
+      "after": "七条悟",
+      "gameText": "七條悟"
+    },
+    {
+      "id": "NP-0288",
+      "before": "朴正浩",
+      "after": "朴昌爽",
+      "gameText": "朴昌爽"
+    }
+  ],
+  "files": [
+    "dist/patient-social.js",
+    "dist/npc.js",
+    "data/name-locales.json",
+    "dist/patient-names.js",
+    "dist/localization.js",
+    "dist/locale-data.js"
+  ],
+  "verification": {
+    "npc": "passed, 324 unique ordinary names",
+    "narrative": "passed, 18759 assertions",
+    "localization": "passed; new names, new jobs and legacy save names checked",
+    "pixelFonts": "passed, 2131 authored non-ASCII characters; all have bundled pixel outlines",
+    "exeRebuilt": false
+  }
+}

@@ -1,0 +1,290 @@
+/* The horizontal counter, paper and upright cabinet share the same light and depth. */
+body {
+ --room-black: #0b161b;
+ --room-frame: #21343a;
+ --room-enamel: #344e54;
+ --room-edge: #658086;
+ --room-light: #e3efed;
+ --room-paper: #dae0d2;
+ --room-ink: #192927;
+ --room-cabinet-width: 488px;
+}
+
+#stage #title-screen:before {
+ background: linear-gradient(110deg, #08121645, #09161bbb), #142528 url('./assets/workroom/worktop.png') center/cover no-repeat;
+}
+#stage #title-screen .title-chart {
+ background: #dce3da;
+ border-bottom: 3px solid #a6b8aa;
+ box-shadow: 2px 6px #7e9587, 8px 19px 32px #071419c9;
+}
+#stage #game {
+ border: 0;
+ background: var(--room-black);
+}
+#stage #game .workspace {
+ display: grid;
+ grid-template-columns: minmax(0, 1fr) var(--room-cabinet-width);
+ gap: 0;
+ padding: 9px 10px 10px;
+ background: #0e1b20;
+}
+#stage #game .workstation {
+ display: grid;
+ grid-template-rows: 250px minmax(0, 1fr);
+ min-width: 0;
+ padding: 0;
+ border: 0;
+ background: var(--room-black);
+}
+#stage #game .window-scene {
+ height: 100%;
+ min-height: 0;
+ border: 7px solid #304249;
+ border-top-color: #51686d;
+ border-bottom: 6px solid #15272c;
+ outline: 0;
+ box-shadow: inset 0 1px #7d9698a0;
+}
+#stage #game .window-frame {
+ border: 0;
+ box-shadow: inset 0 7px 11px #111c21b5, inset 5px 0 #1e3138b8, inset -5px 0 #15282db5;
+}
+#stage #game .window-sill {
+ align-items: flex-end;
+ padding: 0 13px 5px;
+ color: var(--room-light);
+}
+#stage #game #wall-clock {
+ top: 10px;
+ right: 13px;
+ width: 73px;
+ height: 73px;
+ filter: drop-shadow(2px 5px 2px #0b1519b0);
+}
+#stage #game .scene-light-label {
+ top: 13px;
+ left: 20px;
+ border: 1px solid #668087;
+ border-bottom: 2px solid #10191d;
+ background: #213339e6;
+ box-shadow: 1px 3px #1020238c;
+}
+#stage #game .workbench-tools {
+ top: 26px;
+ right: calc(var(--room-cabinet-width) + 111px);
+}
+
+#stage #game .desk {
+ --table-shadow: linear-gradient(180deg, #13262924 0%, #111f2370 100%);
+ position: relative;
+ display: grid;
+ grid-template-rows: 54px minmax(0, 1fr) 49px;
+ gap: 9px;
+ min-height: 0;
+ padding: 11px 23px 20px;
+ border: 1px solid #637b7d;
+ border-top: 1px solid #769293;
+ border-bottom: 9px solid #243a41;
+ background: var(--table-shadow), #263b40 url('./assets/workroom/worktop.png') center bottom / 100% 200% no-repeat;
+ box-shadow: inset 0 1px #bac7aa47, inset 0 -5px #101d22b3;
+}
+#stage #game.night-duty .desk {
+ --table-shadow: linear-gradient(180deg, #0d26326e 0%, #0b182697 100%);
+ border-top-color: #587078;
+ border-bottom-color: #20303e;
+}
+#stage #game .vitals {
+ background: linear-gradient(#273c44, #182b33);
+ border: 1px solid #6c8589;
+ border-bottom-color: #122124;
+ box-shadow: 0 3px #101c20, inset 0 1px #adc5be39;
+ border-radius: 1px;
+}
+#stage #game .documents {
+ display: grid;
+ grid-template-columns: minmax(0, .99fr) minmax(0, 1.01fr);
+ grid-template-rows: minmax(0, 1fr);
+ gap: 20px;
+ overflow: visible;
+ padding: 3px 22px 12px;
+ transform: perspective(1540px) rotateX(22deg);
+ transform-origin: 50% 100%;
+}
+#stage #game .documents > .paper {
+ --sheet-angle: -1.3deg;
+ --sheet-tint: #ececdb22;
+ min-width: 0;
+ height: 100%;
+ min-height: 0;
+ max-height: 100%;
+ margin: 0;
+ padding: 16px 23px 19px;
+ background-color: var(--room-paper);
+ background-image: linear-gradient(var(--sheet-tint), var(--sheet-tint)), var(--depth-case);
+ background-position: center;
+ background-size: 100% 100%;
+ color: var(--room-ink);
+ border: 1px solid #f3f3df;
+ border-right-color: #adbdac;
+ border-bottom: 2px solid #a1b19e;
+ outline: 0;
+ box-shadow: 1px 3px #a5b3a0, 2px 6px #727f6c, 5px 13px 16px #081517b5;
+ transform: rotate(var(--sheet-angle));
+ scrollbar-width: thin;
+ scrollbar-color: #82968a transparent;
+}
+#stage #game .documents > #prescription {
+ --sheet-angle: 1.05deg;
+ background-image: linear-gradient(var(--sheet-tint), var(--sheet-tint)), var(--depth-rx);
+}
+#stage #game.night-duty .documents > .paper { --sheet-tint: #5b7b8d17; }
+#stage #game .documents > .paper:focus-within {
+ box-shadow: 1px 3px #a5b3a0, 2px 6px #727f6c, 5px 13px 16px #081517b5, 0 0 0 2px #b5d4cc;
+}
+#stage #game .documents.vacant > .paper { visibility: hidden; }
+#stage #game .desk-actions {
+ z-index: 1;
+ align-items: end;
+ padding: 1px 0;
+}
+
+#stage #game .cabinet {
+ border: 1px solid #526f77;
+ border-left: 7px solid #354f54;
+ border-right: 3px solid #152e35;
+ padding: 13px;
+ background: #1b2e35;
+ box-shadow: inset 2px 0 #9cb3ad48, inset -4px 0 #0f1e21, inset 0 2px #8eaeaa41;
+}
+#stage #game .cabinet:before { opacity: .72; }
+#stage #game .cabinet-title {
+ border: 1px solid #66858a;
+ background: linear-gradient(180deg, #3a5359, #20373e);
+ box-shadow: 0 3px #111e23, inset 0 1px #a4bbbb58;
+ padding-inline: 8px;
+ margin-inline: 1px;
+}
+#stage #game #shelves:not(:has(.cabinet-door)),
+#stage #final-night .fn-medicines {
+ padding: 6px;
+ border: 1px solid #637e84;
+ background: #0c191e;
+ box-shadow: inset 0 4px 12px #061015aa;
+}
+#stage #game .shelf-group {
+ border: 0;
+ border-bottom: 5px solid #3c595e;
+ background: linear-gradient(180deg, #16262a, #253a3f 78%, #3b5457);
+ box-shadow: inset 0 2px 4px #0a171bc9;
+}
+#stage #game .medicine,
+#stage #final-night .fn-medicine {
+ background: linear-gradient(164deg, #adbbb2, #dce4dc 56%, #9dadab 57%, #899e9c);
+ border-top-color: #c2d1c5;
+ border-bottom: 2px solid #536a6a;
+ box-shadow: 1px 3px #142329, inset 0 1px #eef3dd8a;
+}
+#stage #game .medicine :is(.package-thumb,img),
+#stage #final-night .fn-medicine img { filter: drop-shadow(2px 5px 3px #17272565); }
+#stage #game .cabinet .tray, #stage #final-night .fn-tray {
+ box-shadow: 0 4px #0b161b, 0 7px 9px #101c20;
+}
+
+/* Hardware buttons. Keep button hitboxes independent of visual geometry. */
+:is(#stage #game, #stage #final-night, #stage #ending-screen, #modal) :is(
+ .primary, .secondary, .fn-primary, .end-primary, .hall-hotspot, .cabinet-toggle
+) { border-radius: 2px; }
+#stage #game .desk-actions button,
+#stage #game .workbench-tools button,
+#stage #game .cabinet-toggle,
+#stage #game .cabinet-door button,
+#stage #final-night .fn-stock > button,
+#modal .hall-hotspot, #modal #hall-back {
+ background: linear-gradient(180deg, #3a575e, #263f46);
+ color: var(--room-light);
+ border: 1px solid #6e8f94;
+ border-bottom-color: #29454a;
+ box-shadow: inset 0 1px #bccece5e, 0 3px #0c1a20;
+}
+#stage #game .desk-actions .dispense-button,
+#stage #final-night .fn-stock > .fn-primary {
+ background: linear-gradient(180deg, #d9e8db, #adc8bd);
+ color: #16333a;
+ border-color: #d6e9de #adc9bf #739a94;
+}
+#stage #game :is(.desk-actions,.workbench-tools) button:not(:disabled):is(:hover,:focus-visible),
+#stage #game :is(.cabinet-toggle,.cabinet-door button):not(:disabled):is(:hover,:focus-visible),
+#stage #final-night .fn-stock > button:is(:hover,:focus-visible),
+#modal :is(.hall-hotspot,#hall-back):is(:hover,:focus-visible) {
+ color: #142b30;
+ background: #d3e6dc;
+ outline: 2px solid #e5eee3;
+ outline-offset: 1px;
+}
+#stage #game :is(.desk-actions,.workbench-tools) button:not(:disabled):active {
+ box-shadow: inset 0 2px 4px #121f2599;
+}
+
+/* The detail view is a nearer look at the same paper, over the existing desk. */
+#modal.docked:has(.document-large) {
+ border: 1px solid #7e9698;
+ background: linear-gradient(155deg, #273e44, #142229);
+ box-shadow: 0 12px 35px #071418d4;
+}
+#modal .document-large {
+ background-color: #dfe4d7;
+ border: 1px solid #edeee2;
+ border-bottom: 3px solid #a5b2a2;
+ box-shadow: 1px 3px #91a291, 2px 6px #6a7e73, 5px 9px 14px #0a1719ad;
+ scrollbar-color: #80968c transparent;
+}
+#modal:has(.document-large) #modal-content { padding-bottom: 23px; }
+#modal .service-hall {
+ background: #16282d;
+ border: 1px solid #678083;
+ box-shadow: 0 7px 15px #081214a6;
+}
+#modal .hall-scene {
+ background-image: url('./assets/workroom/services.png');
+ background-position: center;
+ background-size: cover;
+}
+#modal .service-hall[data-hall-view=tray] .hall-scene {
+ background-position: left 54%;
+ background-size: 145%;
+}
+#modal .service-hall[data-hall-view=speaker] .hall-scene {
+ background-position: right 52%;
+ background-size: 145%;
+}
+#modal .hall-hotspot[data-hall-route=tray] { left: 15%; top: 54%; }
+#modal .hall-hotspot[data-hall-route=speaker] { right: 14%; top: 54%; }
+#modal .hall-hotspot[data-hall-route=speaker]::before {
+ content: '';
+ display: inline-block;
+ width: 13px;
+ height: 12px;
+ margin: 0 9px 0 1px;
+ background: repeating-linear-gradient(180deg, currentColor 0 1px, transparent 1px 3px);
+ opacity: .72;
+}
+#modal .hall-evidence {
+ background: var(--room-paper);
+ color: var(--room-ink);
+ box-shadow: 1px 3px #8b9f91, 4px 8px 14px #0c181cc9;
+}
+#stage #final-night .fn-pharmacy {
+ padding: 14px 19px 18px;
+ background: linear-gradient(#16272e40, #12252a9c), #23383b url('./assets/workroom/worktop.png') center bottom / 100% 200% no-repeat;
+ border: 1px solid #607a7e;
+}
+#stage #final-night .fn-room canvas {
+ border: 6px solid #33494d;
+ border-bottom-color: #172d33;
+ box-shadow: 0 8px 12px #0c181fc9;
+}
+#stage #final-night .fn-own-order .fn-paper {
+ transform: perspective(1400px) rotateX(12deg) rotate(-.9deg);
+ transform-origin: center bottom;
+}

@@ -1,0 +1,1 @@
+{"name":"mental-balance","version":"0.8.0","private":true,"description":"Black and white pixel pharmacy educational game","scripts":{},"main":"desktop/main.cjs","engines":{"node":">=22"},"devDependencies":{"electron":"43.5.0","@electron/asar":"3.4.1","electron-winstaller":"5.4.0"}}

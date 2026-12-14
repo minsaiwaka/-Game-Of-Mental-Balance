@@ -1,0 +1,5 @@
+/* Supplied right-hand bird mark. The logo page waits for a deliberate input. */
+(function(){'use strict';const splash=document.getElementById('brand-splash'),stage=document.getElementById('stage');if(!splash||!stage)return;let done=false;
+function finish(e){if(e?.type==='keydown'&&!['Enter',' ','Escape'].includes(e.key))return;if(done)return;done=true;e?.preventDefault();e?.stopImmediatePropagation();splash.hidden=true;stage.inert=false;document.getElementById('title-start')?.focus();document.removeEventListener('keydown',finish,true)}
+function show(){done=false;splash.hidden=false;stage.inert=true;document.addEventListener('keydown',finish,true);splash.focus({preventScroll:true})}
+splash.addEventListener('click',finish);document.getElementById('title-studio')?.addEventListener('click',show);show();Promise.all([document.fonts.ready,...[...splash.querySelectorAll('image')].map(n=>new Promise(resolve=>{const i=new Image();i.onload=i.onerror=resolve;i.src=n.getAttribute('href')}))]).then(()=>splash.classList.add('ready'));window.BrandSplash={finish,show,get active(){return !done}}})();

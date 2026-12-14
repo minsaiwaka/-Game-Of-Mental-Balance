@@ -1,15 +1,32 @@
-# 0.24.0 源码托管
+# 历代源码与素材
 
-本地交付目录中的 `上传旧版到Git.cmd` 用于首次发布。它与 `Mental-Balance` 文件夹放在一起，文件夹内的 `.git` 保存了本次归档的提交与标签。上传脚本独立存放，远端代码不依赖该脚本。
+仓库根目录是 0.24.0。历史文件放在 [archive](../archive/) 中，多处用到的相同文件只存一次。[各版清单](../archive/manifests/)记录文件名、原目录及 SHA-256。
 
-1. 在目标平台新建空仓库。建议先设为私有，初始化时不生成 README、许可证和忽略文件。
-2. 双击 CMD，粘贴仓库的 HTTPS 或 SSH 克隆地址。支持 GitHub、Gitee 或自建 Git 服务的常见地址。不要在地址中放令牌或密码。
-3. 核对地址、提交和两个引用，输入 `PUSH` 才会执行。认证使用本机 Git 的凭据管理器或 SSH 配置。取消时直接回车。
-4. 脚本只推送 `main` 和 `v0.24.0`，要求远端为空且支持原子推送。它不强推，不自动暂存改动，不改写本地远端配置。成功后核对远端两个引用。重复运行时，匹配的远端会显示已上传。
-5. 日后继续开发可按自己的工作流克隆仓库。这个脚本锁定本次归档的提交，修改后请走正常 Git 提交流程。
+## 恢复
 
-## 版本范围
+在仓库根目录运行以下命令，使用 Node.js 22 或更高版本。每条恢复命令都将文件写入仓库外的一个新目录。目录名可以自行更换。
 
-源码根目录保留可直接运行的 `dist/`。历史记录见 [CHANGELOG](../CHANGELOG.md)，测试归档位于 `test-support/archive/`。未收录各版完整构建、测试存档或新版 MV 工程。仓库的版本标签指向此次源码快照。
+| 内容 | 命令 |
+| --- | --- |
+| 查看分组和文件数 | `node scripts/archive.cjs list` |
+| 核对备份 | `node scripts/archive.cjs verify` |
+| 取出第一版源码 | `node scripts/archive.cjs restore ../night-window "packages/夜班藥窗-專案源碼"` |
+| 取出 0.24.0 工程 | `node scripts/archive.cjs restore ../mb-024 "outputs/精神配平師-0.24.0"` |
+| 取出 Godot 工程 | `node scripts/archive.cjs restore ../mb-godot "outputs/精神配平師-Godot-0.1.0"` |
+| 取出原始画稿 | `node scripts/archive.cjs restore ../mb-originals originals` |
+| 按原目录恢复全部文件 | `node scripts/archive.cjs restore ../mb-restored` |
 
-如需提供 Windows 成品，可另外把构建出的 EXE 及其 SHA-256 校验值作为版本附件。脚本不会代为发布附件。对外公开前请核对[素材与字体声明](../THIRD-PARTY.md)、署名和发布范围。程序源码包含剧情与结局。
+完整恢复约占 3.55 GiB。脚本逐个核对写出的文件，目标目录已存在时会停止。Windows 下建议选择较短的目标路径。
+
+## 在哪里找
+
+| 分组 | 内容 |
+| --- | --- |
+| `outputs` | 单独交付的离线版、插图、界面截图、音频和剧情设计稿。0.2.0 保留在《夜班藥窗》0.2 离线 HTML 中。 |
+| `outputs/版本目录` | 现存的各版源码、角色、场景、包装图、本地化数据、测试和字体许可。 |
+| `packages/包名` | 早期源码包与音频包中的文件，已按原来的目录展开。 |
+| `originals` | 按制作日期整理的原始画稿。 |
+| `work` | 角色分层、未采用的图像、早期脚本、原始数据、试听和界面试稿。 |
+| `stages/构建目录` | 从桌面构建中提取的应用文件。0.4.0 的五份应用快照以 `stages/desktop-build-` 开头，末次快照为 `stages/desktop-build-1792420370086`。 |
+
+历史文件按现有原件整理。本机账户路径已做匿名化处理，项目介绍见 [README](../README.md)。Windows 可执行文件、引擎缓存、浏览器配置、个人存档和测试日志单独留在本机。

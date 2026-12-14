@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'../outputs/night-window');
+let app=fs.readFileSync(path.join(root,'dist/app.js'),'utf8');app=app.replace('找到 ${list.length} / ${catalog.length} 條','找到 ${list.length} / ${archiveEntries.length} 條');app=app.replace('點擊取一盒','點擊取一件');fs.writeFileSync(path.join(root,'dist/app.js'),app);
+let html=fs.readFileSync(path.join(root,'dist/index.html'),'utf8');html=html.replace('點擊取一盒','點擊取一件');fs.writeFileSync(path.join(root,'dist/index.html'),html);
+const p=path.join(root,'build-packages.cjs');let build=fs.readFileSync(p,'utf8');build=build.replace("sp.unit||(['liquid','bottle','oral-vial'].includes(sp.form)?'瓶':'盒')","sp.unit||(sp.form==='oral-vial'?'支':['liquid','bottle'].includes(sp.form)?'瓶':'盒')");fs.writeFileSync(p,build);

@@ -1,0 +1,6 @@
+{
+	"checks": 62,
+	"explicitException": "Medicine shelf cells use images only",
+	"failures": [],
+	"reference": "Electron 0.12.0 CSS and UI source"
+}

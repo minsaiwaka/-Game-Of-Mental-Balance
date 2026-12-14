@@ -1,0 +1,58 @@
+/* Paper at the established dock; night does not darken medical labels. */
+#modal.story-modal{background:#fff;color:#000}
+#modal.story-modal .story-sheet{font-variant-ligatures:none}
+#modal.story-modal .story-heading{display:flex;justify-content:space-between;gap:24px;border-bottom:3px double currentColor;padding:2px 0 18px;margin-bottom:28px;font-size:25px;line-height:1.5}
+#modal.story-modal .story-heading small{font-size:16px;white-space:nowrap}
+#modal.story-modal .story-body{min-height:245px;margin:0 0 26px}
+#modal.story-modal .story-body.with-speaker{display:grid;grid-template-columns:160px minmax(0,1fr);gap:34px}
+#modal.story-modal .story-prose{min-width:0;align-self:start}
+#modal.story-modal .story-prose p{font-size:24px;line-height:1.95;overflow-wrap:anywhere;margin:0 0 22px}
+#modal.story-modal .story-speaker{display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;min-width:0}
+#modal.story-modal .story-speaker canvas{width:128px;height:160px;image-rendering:pixelated;background:#fff;border:2px solid #000}
+#modal.story-modal .story-speaker span{font-size:18px;overflow-wrap:anywhere}
+#modal.story-modal .story-speaker small{font-size:14px}
+#modal.story-modal .story-papers{display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid currentColor;padding:18px 0 0}
+#modal.story-modal .story-papers button{font-size:17px;line-height:1.5;padding:8px 14px;min-height:44px;white-space:normal;overflow-wrap:anywhere}
+#modal.story-modal .story-actions{display:flex;justify-content:flex-end;margin-top:24px;gap:14px}
+#modal.story-modal .story-choices{width:100%;display:grid;grid-template-columns:1fr;gap:12px}
+#modal.story-modal .story-choices button{text-align:left;white-space:normal;font-size:21px;line-height:1.65;padding:15px 20px;min-height:74px;overflow-wrap:anywhere}
+#modal.story-modal .story-choices small{display:block;font-size:15px;margin-top:6px}
+#modal.story-modal .story-navigation{margin-top:26px;display:flex;justify-content:flex-end;gap:14px;flex-wrap:wrap}
+#modal.story-modal .story-navigation button{font-size:16px;padding:8px 14px}
+#modal.story-modal.story-night{background:#000;color:#fff;border:3px double #fff;outline:2px solid #000;box-shadow:8px 8px #fff,9px 9px #000}
+#modal.story-night .modal-header{background:#000;color:#fff;border-bottom:1px solid #fff}
+#modal.story-night .secondary{background:#000;color:#fff;border-color:#fff}
+#modal.story-night .primary{background:#fff;color:#000;border-color:#fff}
+#modal.story-modal .story-document{position:relative;border:3px double #000;padding:28px 32px;background:#fff;color:#000;min-height:350px}
+#modal.story-modal .story-document:before{content:'';position:absolute;right:16px;top:16px;width:18px;height:18px;background:repeating-linear-gradient(45deg,#000 0 1px,#fff 1px 4px)}
+#modal.story-modal .story-document>small{display:block;font-size:16px;line-height:1.65;margin-right:32px}
+#modal.story-modal .story-document h2{font-size:28px;line-height:1.5;overflow-wrap:anywhere;margin:18px 0 24px}
+#modal.story-modal .story-document p{font-size:21px;line-height:1.9;overflow-wrap:anywhere;margin:18px 0}
+#modal.story-modal .story-seal{display:inline-block;padding:10px 18px;border:4px double #000;font-size:18px;margin-top:24px;transform:rotate(-2deg)}
+#modal.story-modal .story-document-fields{margin:22px 0;font-size:18px;line-height:1.7}
+#modal.story-modal .story-document-fields>div{display:grid;grid-template-columns:145px minmax(0,1fr);gap:20px;padding:12px 0;border-block-end:1px dotted #000}
+#modal.story-modal .story-document-fields dt,#modal.story-modal .story-document-fields dd{margin:0;min-width:0;overflow-wrap:anywhere}
+#modal.story-modal .story-book-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-height:470px;overflow-y:auto;padding-right:8px}
+#modal.story-modal .story-book-list button{border:1px solid currentColor;background:transparent;color:inherit;min-height:92px;padding:16px;text-align:left;overflow-wrap:anywhere}
+#modal.story-modal .story-book-list span{display:block;font-size:20px;line-height:1.6}
+#modal.story-modal .story-book-list small{display:block;font-size:14px;line-height:1.65;margin-top:8px}
+#stage #game.night-duty .scene-light-label{background:#000;color:#fff;border:3px double #fff}
+#stage #game.night-duty .scene-id{background:#000;color:#fff}
+#stage #game.night-duty .glass-sticker{background:#000;color:#fff;border-color:#fff}
+#stage .paper-heading{border-bottom-style:double}
+#stage .paper-tab{border-bottom:1px dotted #000}
+#stage .cabinet-door{background:repeating-linear-gradient(90deg,#fff 0 14px,#000 14px 15px,#fff 15px 28px)}
+#stage .cabinet-door>b{background:#fff;padding:10px 18px;border:3px double #000}
+#stage .fn-medicine b,#stage .fn-medicine span{display:none}
+#final-night .fn-medicine{min-height:130px;display:flex;align-items:center;justify-content:center;padding:8px}
+#final-night .fn-medicine img{width:100%;height:120px;object-fit:contain;image-rendering:pixelated}
+#final-night .fn-medicine>b,#final-night .fn-medicine>span{display:none}
+
+#stage .medicine>b,#stage .medicine>small{display:none}
+#stage .medicine{min-height:136px;justify-content:center;padding:8px 4px}
+#stage .medicine .package-thumb{height:124px;width:100%;object-fit:contain}
+#modal .shift-note{font-size:19px;line-height:1.6;padding:15px 0}
+
+#modal .story-stamps{display:flex;gap:28px;margin-top:24px;justify-content:flex-end}
+#modal .story-stamps canvas{width:144px;height:96px;image-rendering:pixelated;transform:rotate(-2deg)}
+#modal .story-packed{font-size:17px!important;line-height:1.6!important;border-bottom:1px dotted #000;padding-bottom:10px}

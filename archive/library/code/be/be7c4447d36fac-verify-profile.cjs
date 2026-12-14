@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),{validateNickname:n}=require('./dist/player-profile.js');
+assert.ok(n('一二三四五六七八').valid);assert.ok(!n('一二三四五六七八九').valid);assert.ok(n('abcdefghijklmnopqrst').valid);assert.ok(!n('abcdefghijklmnopqrstu').valid);assert.ok(n('值班員Seven').valid);assert.ok(!n('值班員SevenAB').valid);assert.ok(!n('   ').valid);assert.ok(!n('值\n班').valid);assert.ok(!n('值\u200b班').valid);assert.equal(n('  Shift07  ').value,'Shift07');assert.ok(n('😶😶😶😶😶😶😶😶').valid);assert.ok(!n('😶😶😶😶😶😶😶😶😶').valid);assert.equal(n('e\u0301').count,1);
+console.log('PASS profile: Chinese/mixed8, ASCII20, trim, Unicode graphemes, normalization and control-character rejection.');

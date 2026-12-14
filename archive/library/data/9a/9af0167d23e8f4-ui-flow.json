@@ -1,0 +1,7 @@
+{
+	"browserRuntime": false,
+	"display": "Windows",
+	"engine": "4.6.3-stable (official)",
+	"errors": [],
+	"menus": "title, documents, options, 20-slot pagination, credits, achievements"
+}

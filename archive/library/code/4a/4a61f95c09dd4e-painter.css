@@ -1,0 +1,110 @@
+/* Staff photographs are taken at a deep enamel console, with live labels. */
+#modal:has(#employee-form) {
+ width: 1176px;
+ max-height: 943px;
+ color: #e0ebdf;
+ background: #152329;
+ border: 1px solid #5c7478;
+ border-bottom: 4px solid #253b3f;
+ outline: 0;
+ box-shadow: 3px 6px #091619,0 18px 44px #071417ce;
+}
+#modal:has(#employee-form) .modal-title {
+ margin: 0 0 14px;
+ color: #d9e8e1;
+ font-size: 31px;
+}
+#modal:has(#employee-form) #modal-content {padding: 20px 34px 22px}
+#modal #employee-form .employee-editor {
+ display: grid;
+ grid-template-columns: 365px minmax(0,1fr);
+ gap: 18px;
+ align-items: stretch;
+ padding: 10px;
+ border: 1px solid #657d7a;
+ background: #293e42;
+ box-shadow: inset 0 3px #9cafac48,0 5px #122125;
+}
+#modal #employee-form .identity-preview {
+ align-self: stretch;
+ min-width: 0;
+ padding: 24px 19px 14px;
+ background: #273c3d url('./assets/portraits/editor-surface.png') 100% 0 / 200% 200% no-repeat;
+ border: 5px solid #566f71;
+ border-right-color: #354e53;
+ border-bottom-color: #193237;
+ box-shadow: inset 1px 3px #91a6a399,0 4px 7px #15212296;
+ color: #e5ece1;
+}
+#modal #employee-form .identity-preview canvas {
+ display: block;
+ margin: 0 auto;
+ width: 264px;
+ height: 330px;
+ image-rendering: auto;
+ border: 1px solid #718b89;
+ border-top: 4px solid #a5b6a8;
+ background: radial-gradient(ellipse at 46% 26%,#6485854f,transparent 60%),linear-gradient(155deg,#415d5d,#20373c 45%,#17262a);
+ box-shadow: inset 0 4px 8px #101e22bf,0 2px 6px #172a2e;
+}
+#modal #employee-form .identity-preview p {
+ font-size: 15px;
+ margin: 14px 0 8px;
+}
+.identity-camera {
+ display: grid;
+ grid-template-columns: 1fr 1.3fr 1fr;
+ gap: 6px;
+ margin: 12px auto 0;
+ max-width: 264px;
+}
+#modal #employee-form .identity-fields {
+ padding: 14px;
+ background: #17272c;
+ border: 1px solid #617b7b;
+ box-shadow: inset 2px 3px 10px #0c191cc9;
+ color: #e4ece2;
+}
+#modal #employee-form .identity-components {
+ gap: 6px;
+ padding: 9px 0 0;
+}
+#modal #employee-form .identity-components > div {
+ grid-template-columns: 88px 42px minmax(0,1fr) 42px;
+ min-height: 38px;
+ gap: 7px;
+}
+#modal #employee-form .identity-components output {
+ display: grid;
+ place-items: center;
+ min-height: 35px;
+ color: #dfeadf;
+ background: #253b3d;
+ border: 1px solid #546f6f;
+ box-shadow: inset 0 2px 6px #0f202393;
+}
+#modal #employee-form :is(button,.identity-species select) {
+ min-height: 37px;
+ color: #e1ece2;
+ background: linear-gradient(#536f71,#293f45);
+ border: 1px solid #7b9996;
+ border-bottom-color: #192e36;
+ box-shadow: 1px 2px #102023,inset 0 1px #bae1da3b;
+}
+#modal #employee-form .breed-grid button {min-height: 50px}
+#modal #employee-form input.nickname-input {
+ color: #e4ece2;
+ background: #253d40;
+ border: 1px solid #75928b;
+ box-shadow: inset 0 2px 5px #0c191da2;
+}
+#modal #employee-form .nickname-meta {color: #b8ccc7}
+#modal #employee-form #nickname-error {color: #ebbf9a}
+#modal #employee-form .identity-sex,#modal #employee-form .identity-species {border-color: #607d78}
+#modal #employee-form :is(button[aria-pressed=true],button:hover,button:focus-visible) {
+ color: #283729;
+ background: #d7c6a4;
+ outline: 1px solid #f1e6c9;
+ outline-offset: -2px;
+}
+#modal #employee-form button[type=submit] {min-height: 45px;background: #d9c8a8;color: #20342e}

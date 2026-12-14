@@ -1,0 +1,19 @@
+/* Contextual counter controls; secondary actions live in the pause menu. */
+#stage #guide-btn,#stage #sound-btn,#stage #game-options,#stage #records-btn,#stage #end-shift-btn,#stage #archive-link{display:none!important}
+#stage .topbar nav{gap:0}
+#stage .desk-actions{justify-content:space-between}
+#stage .cabinet-functions:has(>button:not([hidden])){grid-template-columns:minmax(0,1fr)}
+#stage .cabinet-functions:not(:has(>button:not([hidden]))){display:none}
+#stage .cabinet-functions #breathe-btn small{display:none}
+#stage .cabinet .tray:has(#clear-tray[hidden]){grid-template-columns:minmax(0,1fr) 0;column-gap:0}
+#stage #cabinet-toggle[hidden]{display:none!important}
+#modal .pause-menu{max-width:820px;margin:0 auto}
+#modal .pause-heading{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin:0 0 34px}
+#modal .pause-heading .modal-title{margin:0}
+#modal .pause-time{font-size:18px;white-space:nowrap}
+#modal .pause-reference,#modal .pause-system{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#modal .pause-system{margin-top:20px;padding-top:20px;border-top:1px solid currentColor}
+#modal .pause-return{display:grid;grid-template-columns:1fr 2fr;gap:16px;margin-top:36px}
+#modal .pause-menu button{min-width:0;min-height:64px;font-size:20px;line-height:1.55;white-space:normal;overflow-wrap:anywhere;padding:12px 14px}
+#modal .pause-menu button:disabled{opacity:.35}
+html[lang=en] #modal .pause-menu button{font-size:18px}

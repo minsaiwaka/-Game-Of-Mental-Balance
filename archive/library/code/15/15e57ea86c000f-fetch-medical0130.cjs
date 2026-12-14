@@ -1,0 +1,6 @@
+const fs=require('fs'),vm=require('vm'),path=require('path');
+const c={};c.window=c;vm.createContext(c);for(const f of ['catalog.js','packages.js'])vm.runInContext(fs.readFileSync('outputs/精神配平師-0.13.0/dist/'+f,'utf8'),c);
+const out='work/medical0130';fs.mkdirSync(out,{recursive:true});
+let jobs=c.DRUG_CATALOG.concat(c.PACKAGES.filter(p=>!p.ingredientId)).map(m=>({id:m.id,name:m.name,source:c.PACKAGES.find(p=>(p.ingredientId||p.id)===m.id).source}));
+jobs=jobs.map(m=>{const s=m.source;const id=/setid=([^&]+)/i.exec(s)?.[1];return {...m,url:id?'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid='+id:s}});
+const results=[];async function worker(){while(jobs.length){const m=jobs.shift();try{const r=await fetch(m.url,{signal:AbortSignal.timeout(25000)});const raw=await r.text();const text=raw.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/g,' ').replace(/\s+/g,' ');fs.writeFileSync(path.join(out,m.id+'.txt'),text);results.push({...m,status:r.status,length:text.length});console.log(m.id,r.status,text.length)}catch(e){results.push({...m,error:e.message});console.log(m.id,'ERROR',e.message)}}}awaitAll();async function awaitAll(){await Promise.all(Array.from({length:5},worker));fs.writeFileSync(path.join(out,'sources.json'),JSON.stringify(results,null,2));}

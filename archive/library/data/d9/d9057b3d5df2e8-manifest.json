@@ -1,0 +1,141 @@
+{
+  "version": "0.15.0",
+  "generator": "built-in image_gen",
+  "recorded": "2026-10-25",
+  "sourceMatchedBy": "exact SHA256 of generated PNG originals",
+  "promptRecord": "README.md contains specifications for the first nine assets; ending-prompts.json preserves the six ending generation prompts verbatim.",
+  "files": [
+    {
+      "file": "dist/assets/next/cabinet.png",
+      "sourceFile": "exec-77c03044-c709-4c23-a06a-9b722cac12a8.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1679345,
+      "sha256": "929ff8b75657dc6631fcade977ac4af72333c3b2540242b415aab212b0d5c40e"
+    },
+    {
+      "file": "dist/assets/next/case-paper.png",
+      "sourceFile": "exec-adaa9309-2f43-49dd-b55e-5c35a688448a.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 1223497,
+      "sha256": "631b89040947fef2c114a6b522f604a0cdb6cd593418d4d8300dba4dad9812cd"
+    },
+    {
+      "file": "dist/assets/next/clinic.png",
+      "sourceFile": "exec-ac71c5b2-2b7b-4ac8-8a09-d7f2939b7a59.png",
+      "width": 1355,
+      "height": 1161,
+      "bytes": 2291538,
+      "sha256": "27c60da510c760524fdd9c26acffed19e669886ba611426e6123c9fa065c8a1e"
+    },
+    {
+      "file": "dist/assets/next/clock.png",
+      "sourceFile": "exec-0a778530-0976-467d-969c-7dfda3b225a3.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 941190,
+      "sha256": "da9be69fb33c66d7c28dae0d5c9a92a2dd110b0459167ab0ce088dd7e8c2cd94"
+    },
+    {
+      "file": "dist/assets/next/dispensing-paper.png",
+      "sourceFile": "exec-3b41e4a5-50c0-4d05-892f-5664755cba70.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 1165783,
+      "sha256": "1ba1c309501a497ec4d3a86a8630381a3d39eb4950e4cecccbbf37ea05debaaf"
+    },
+    {
+      "file": "dist/assets/next/dossier.png",
+      "sourceFile": "exec-df449c25-1608-42e6-8fdf-8f08939bf313.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 1190432,
+      "sha256": "571a5697119c24092aae4cae18af91193668ac2929ea84256a86e2aa03857e3c"
+    },
+    {
+      "file": "dist/assets/next/tray.png",
+      "sourceFile": "exec-a1c0780b-8f96-4521-8720-1f432501a7c5.png",
+      "width": 2172,
+      "height": 724,
+      "bytes": 787035,
+      "sha256": "3c285a7dc134b4a90bd2c6d4d1ebabbc4c17100821ec05fa2cb57dfd970927da"
+    },
+    {
+      "file": "dist/assets/next/window-day.png",
+      "sourceFile": "exec-8cd52b6f-9e87-4d4d-b2ec-07863ace5177.png",
+      "width": 2161,
+      "height": 728,
+      "bytes": 2202690,
+      "sha256": "a47dcd506cb0780ad4a03790866554830f4720cab1ef178991d9a50eaaade955"
+    },
+    {
+      "file": "dist/assets/next/window-night.png",
+      "sourceFile": "exec-aee65ea2-7574-47fc-aac9-7a2b62f87ab0.png",
+      "width": 2160,
+      "height": 728,
+      "bytes": 2008470,
+      "sha256": "63785a9e316eb647b85d40072822e6f6bdc83663e7435cfad3239bf68bfa7aa4"
+    },
+    {
+      "file": "dist/assets/next/ending-spring.png",
+      "sourceFile": "exec-5bb6073b-9571-4a2e-b6d1-f3c9b259618b.png",
+      "width": 1891,
+      "height": 831,
+      "workingWidth": 384,
+      "workingHeight": 168,
+      "bytes": 2639794,
+      "sha256": "d5c9f8202253f14e13cc00999019ce41cec41679b46daeb67637a9ff6cdcc6c2"
+    },
+    {
+      "file": "dist/assets/next/ending-night.png",
+      "sourceFile": "exec-b56f4d00-97c9-45c7-85ac-5638223595b5.png",
+      "width": 1890,
+      "height": 832,
+      "workingWidth": 384,
+      "workingHeight": 168,
+      "bytes": 2218128,
+      "sha256": "57c4a3f774d4b185ed7bf0755e01fb1e1c2f1fdc096a356eda83ca91fb3a8d1a"
+    },
+    {
+      "file": "dist/assets/next/ending-wine.png",
+      "sourceFile": "exec-8171c662-0cc5-457b-bbf8-3f70a63aadfe.png",
+      "width": 1893,
+      "height": 831,
+      "workingWidth": 384,
+      "workingHeight": 168,
+      "bytes": 2878755,
+      "sha256": "2cc7c9d2ea1eda80b8d5cca7a77f00abee66bfbe5c621d56b9d1fb25798e0b92"
+    },
+    {
+      "file": "dist/assets/next/ending-worm.png",
+      "sourceFile": "exec-5736c070-9148-4106-8932-78e31dfbb664.png",
+      "width": 1896,
+      "height": 830,
+      "workingWidth": 384,
+      "workingHeight": 168,
+      "bytes": 2770580,
+      "sha256": "b0e1a7a015c4e554693ece79c390669433e03e0b675e1b5be2a969cafbaf193c"
+    },
+    {
+      "file": "dist/assets/next/ending-bone.png",
+      "sourceFile": "exec-70a2b4bd-2971-4ff6-a79b-bb344de62393.png",
+      "width": 1894,
+      "height": 830,
+      "workingWidth": 384,
+      "workingHeight": 168,
+      "bytes": 2570765,
+      "sha256": "78a84193c51fcf2764cf3c542181bfe22796d6f71961d250a393b0b7a2e258e5"
+    },
+    {
+      "file": "dist/assets/next/ending-fog.png",
+      "sourceFile": "exec-680470e1-7c42-4ffb-8fa7-7dc8fb342de1.png",
+      "width": 1896,
+      "height": 830,
+      "workingWidth": 384,
+      "workingHeight": 168,
+      "bytes": 2655519,
+      "sha256": "d9571473960fd889d17b32ddccf7ac3893cc25c92b3b27a41ee58f3ea9aaffb7"
+    }
+  ]
+}

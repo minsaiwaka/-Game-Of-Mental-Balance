@@ -1,0 +1,472 @@
+[
+  {
+    "inn": "sertraline",
+    "name": "舍曲林",
+    "enLabel": "SERTRALINE",
+    "strengthLabel": "50 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4da914d0-629e-4766-b57f-6119fa8283cf",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "escitalopram",
+    "name": "艾司西酞普蘭",
+    "enLabel": "ESCITALOPRAM",
+    "strengthLabel": "10 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca5e4559-736b-478e-a9e2-be4d9ff8a148",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "fluoxetine",
+    "name": "氟西汀",
+    "enLabel": "FLUOXETINE",
+    "strengthLabel": "20 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea1c989b-3395-4e68-a300-f0f042969c4f",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "paroxetine",
+    "name": "帕羅西汀",
+    "enLabel": "PAROXETINE",
+    "strengthLabel": "20 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1ea4019-bb66-403c-a3d5-6ae056a59116",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "fluvoxamine",
+    "name": "馬來酸氟伏沙明",
+    "enLabel": "FLUVOXAMINE MALEATE",
+    "strengthLabel": "50 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6eeb14df-6fcf-a737-5359-5744eb4accea",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "citalopram",
+    "name": "西酞普蘭",
+    "enLabel": "CITALOPRAM",
+    "strengthLabel": "20 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=5dcf0419-355b-4751-bf4c-2d45b1be93a6",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "venlafaxine",
+    "name": "文拉法辛緩釋膠囊",
+    "enLabel": "VENLAFAXINE ER",
+    "strengthLabel": "75 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a9e207a-aba5-4ecb-b7b6-7c1e38be5ac9",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "duloxetine",
+    "name": "度洛西汀腸溶膠囊",
+    "enLabel": "DULOXETINE DR",
+    "strengthLabel": "30 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a105a648-6a97-4151-b9de-d7eac90a8f79",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "mirtazapine",
+    "name": "米氮平",
+    "enLabel": "MIRTAZAPINE",
+    "strengthLabel": "15 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=741f6cb9-d990-bfd0-e053-2991aa0a7adc",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "bupropion",
+    "name": "鹽酸安非他酮緩釋片",
+    "enLabel": "BUPROPION HCL XL",
+    "strengthLabel": "150 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75b1e027-4c5d-46e5-98ee-033e67bd411c",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "trazodone",
+    "name": "鹽酸曲唑酮",
+    "enLabel": "TRAZODONE HCL",
+    "strengthLabel": "50 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71961ab1-951d-1493-f76c-2ff25cca2a85",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "vortioxetine",
+    "name": "伏硫西汀",
+    "enLabel": "VORTIOXETINE",
+    "strengthLabel": "10 mg / 片",
+    "form": "carton",
+    "source": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=cb1e9df4-dd74-4073-9d78-bb55593dd000&type=pdf",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "amitriptyline",
+    "name": "鹽酸阿米替林",
+    "enLabel": "AMITRIPTYLINE HCL",
+    "strengthLabel": "25 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98cc0bf3-ae5b-47cc-992f-9157fed7c3f4",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "clomipramine",
+    "name": "鹽酸氯米帕明",
+    "enLabel": "CLOMIPRAMINE HCL",
+    "strengthLabel": "25 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9051b489-eba0-4ffa-a577-6dd9d918285d",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "risperidone",
+    "name": "利培酮",
+    "enLabel": "RISPERIDONE",
+    "strengthLabel": "1 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f9ea0cc-b86b-a11f-e063-6294a90a9620",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "olanzapine",
+    "name": "奧氮平",
+    "enLabel": "OLANZAPINE",
+    "strengthLabel": "5 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f4a2eaf-3a12-4ebe-b97f-0a7bfbc32572",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "quetiapine",
+    "name": "喹硫平",
+    "enLabel": "QUETIAPINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=face6c19-3dd9-b188-e053-6294a90a62d0",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "aripiprazole",
+    "name": "阿立哌唑",
+    "enLabel": "ARIPIPRAZOLE",
+    "strengthLabel": "10 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faa3032b-d9a1-45dd-88be-abb432223f13",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "paliperidone",
+    "name": "帕利哌酮緩釋片",
+    "enLabel": "PALIPERIDONE ER",
+    "strengthLabel": "3 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e713556e-028e-0f4c-e053-2995a90a9e9f",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "ziprasidone",
+    "name": "齊拉西酮",
+    "enLabel": "ZIPRASIDONE",
+    "strengthLabel": "20 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0071a228-21cc-56a6-dcc9-a7a6ceea758c",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "clozapine",
+    "name": "氯氮平",
+    "enLabel": "CLOZAPINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5c8a456-6f3c-4963-b321-4ed746f690e4",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "haloperidol",
+    "name": "氟哌啶醇",
+    "enLabel": "HALOPERIDOL",
+    "strengthLabel": "2 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a1014d0-d917-40b7-bddd-9ac97df91ef4",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "agomelatine",
+    "name": "阿戈美拉汀",
+    "enLabel": "AGOMELATINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "blister",
+    "source": "https://mca.sps.nhs.uk/mca/agomelatine-25mg-tablets-zentiva-pharma-uk-ltd",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "amisulpride",
+    "name": "氨磺必利",
+    "enLabel": "AMISULPRIDE",
+    "strengthLabel": "200 mg / 片",
+    "form": "carton",
+    "source": "https://mca.sps.nhs.uk/mca/amisulpride-200mg-tablets-almus-pharmaceuticals-ltd",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "lithium",
+    "name": "碳酸鋰",
+    "enLabel": "LITHIUM CARBONATE",
+    "strengthLabel": "300 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=049902a9-3af1-4863-994e-15f36e7a9793",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "lamotrigine",
+    "name": "拉莫三嗪",
+    "enLabel": "LAMOTRIGINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7e3572d-56fe-4727-2bb4-013ccca22678",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "carbamazepine",
+    "name": "卡馬西平",
+    "enLabel": "CARBAMAZEPINE",
+    "strengthLabel": "200 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e06995c-26c9-4ef3-9421-16a2360db628",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "valproic acid",
+    "name": "丙戊酸軟膠囊",
+    "enLabel": "VALPROIC ACID",
+    "strengthLabel": "250 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ceb52870-76d0-4108-a1d4-ba7096fbacdd",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "lorazepam",
+    "name": "勞拉西泮",
+    "enLabel": "LORAZEPAM",
+    "strengthLabel": "1 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=59278102-8ac3-5fd2-e053-2991aa0a5ce2",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "buspirone",
+    "name": "鹽酸丁螺環酮",
+    "enLabel": "BUSPIRONE HCL",
+    "strengthLabel": "10 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e80d83a6-7c2a-478e-bdf1-c481824fc301",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "zolpidem",
+    "name": "酒石酸唑吡坦",
+    "enLabel": "ZOLPIDEM TARTRATE",
+    "strengthLabel": "5 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0553e26c-f2aa-43aa-adf9-6eb951a501d3",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "eszopiclone",
+    "name": "右佐匹克隆",
+    "enLabel": "ESZOPICLONE",
+    "strengthLabel": "2 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f74c884f-1ed8-41fe-bbea-b100636115ee",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "diazepam",
+    "name": "地西泮",
+    "enLabel": "DIAZEPAM",
+    "strengthLabel": "5 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bdb8feda-01c6-45bd-bd66-97196ccce70c",
+    "verification": "source_checked",
+    "usage": "用於焦慮障礙或焦慮症狀的短期緩解，也可用於酒精戒斷症狀。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bdb8feda-01c6-45bd-bd66-97196ccce70c",
+    "caution": "可能嗜睡；與酒精或阿片類藥物併用會加重鎮靜與呼吸抑制風險。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bdb8feda-01c6-45bd-bd66-97196ccce70c"
+  },
+  {
+    "inn": "clonazepam",
+    "name": "氯硝西泮",
+    "enLabel": "CLONAZEPAM",
+    "strengthLabel": "0.5 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fb0807c-dccd-47a5-ada4-91418c4f47f5",
+    "verification": "source_checked",
+    "usage": "用於恐慌症，也可用於某些類型的癲癇發作。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fb0807c-dccd-47a5-ada4-91418c4f47f5",
+    "caution": "可能嗜睡並形成身體依賴；突然停藥可出現嚴重戒斷反應。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fb0807c-dccd-47a5-ada4-91418c4f47f5"
+  },
+  {
+    "inn": "alprazolam",
+    "name": "阿普唑侖",
+    "enLabel": "ALPRAZOLAM",
+    "strengthLabel": "0.25 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8be0bc5e-3566-4fbd-a27d-634e64fd6d78",
+    "verification": "source_checked",
+    "usage": "用於成人廣泛性焦慮症的急性治療及恐慌症。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8be0bc5e-3566-4fbd-a27d-634e64fd6d78",
+    "caution": "可能形成身體依賴；突然停藥或與阿片類藥物併用都有嚴重風險。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8be0bc5e-3566-4fbd-a27d-634e64fd6d78"
+  },
+  {
+    "inn": "oxazepam",
+    "name": "奧沙西泮",
+    "enLabel": "OXAZEPAM",
+    "strengthLabel": "10 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=03440821-831c-4085-98f9-faa88e98c503",
+    "verification": "source_checked",
+    "usage": "用於焦慮障礙或焦慮症狀的短期緩解。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=03440821-831c-4085-98f9-faa88e98c503",
+    "caution": "可能嗜睡；與酒精或阿片類藥物併用會加重鎮靜與呼吸抑制風險。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=03440821-831c-4085-98f9-faa88e98c503"
+  },
+  {
+    "inn": "temazepam",
+    "name": "替馬西泮",
+    "enLabel": "TEMAZEPAM",
+    "strengthLabel": "15 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a4370eb4-b00d-4247-af8d-980e59fbbec6",
+    "verification": "source_checked",
+    "usage": "用於失眠的短期治療。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a4370eb4-b00d-4247-af8d-980e59fbbec6",
+    "caution": "可能嗜睡及增加跌倒風險；與阿片類藥物併用可抑制呼吸。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a4370eb4-b00d-4247-af8d-980e59fbbec6"
+  },
+  {
+    "inn": "hydroxyzine",
+    "name": "鹽酸羥嗪",
+    "enLabel": "HYDROXYZINE HCL",
+    "strengthLabel": "25 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6189074-e199-4f58-a78d-c04f131c13d9",
+    "verification": "source_checked",
+    "usage": "用於緩解焦慮與緊張，也可處理某些過敏性搔癢。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6189074-e199-4f58-a78d-c04f131c13d9",
+    "caution": "可能嗜睡，並有 QT 間期延長風險，需留意心律問題及合併用藥。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6189074-e199-4f58-a78d-c04f131c13d9"
+  },
+  {
+    "inn": "imipramine",
+    "name": "鹽酸丙米嗪",
+    "enLabel": "IMIPRAMINE HCL",
+    "strengthLabel": "25 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51d3b181-0d15-4782-a966-feb137972b18",
+    "verification": "source_checked",
+    "usage": "三環類抗抑鬱藥，用於緩解抑鬱症狀。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51d3b181-0d15-4782-a966-feb137972b18",
+    "caution": "可能口乾與便祕；不可與單胺氧化酶抑製劑併用。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51d3b181-0d15-4782-a966-feb137972b18"
+  },
+  {
+    "inn": "nortriptyline",
+    "name": "去甲替林",
+    "enLabel": "NORTRIPTYLINE",
+    "strengthLabel": "25 mg / 粒（按去甲替林計）",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=522d0cd8-d84d-4961-a525-4527fce44c3c",
+    "verification": "source_checked",
+    "usage": "三環類抗抑鬱藥，用於緩解抑鬱症狀。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=522d0cd8-d84d-4961-a525-4527fce44c3c",
+    "caution": "可能口乾與便祕；不可與單胺氧化酶抑製劑併用。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=522d0cd8-d84d-4961-a525-4527fce44c3c"
+  },
+  {
+    "inn": "doxepin",
+    "name": "多塞平",
+    "enLabel": "DOXEPIN",
+    "strengthLabel": "10 mg / 粒（按多塞平計）",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2a91b99-513d-4894-ad6d-02d2028a2290",
+    "verification": "source_checked",
+    "usage": "本條目的口服膠囊用於成人重度抑鬱症。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2a91b99-513d-4894-ad6d-02d2028a2290",
+    "caution": "可能嗜睡、口乾與便祕；不可與單胺氧化酶抑製劑併用。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2a91b99-513d-4894-ad6d-02d2028a2290"
+  },
+  {
+    "inn": "desvenlafaxine",
+    "name": "去甲文拉法辛緩釋片",
+    "enLabel": "DESVENLAFAXINE ER",
+    "strengthLabel": "50 mg / 片（按去甲文拉法辛計）",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd203d2-477e-4d12-a875-cb8009f42410",
+    "verification": "source_checked",
+    "usage": "SNRI 抗抑鬱藥，用於成人重度抑鬱症。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd203d2-477e-4d12-a875-cb8009f42410",
+    "caution": "可能升高血壓；突然停藥可出現停藥症狀，調整用藥需與醫療人員討論。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd203d2-477e-4d12-a875-cb8009f42410"
+  },
+  {
+    "inn": "phenelzine",
+    "name": "苯乙肼",
+    "enLabel": "PHENELZINE",
+    "strengthLabel": "15 mg / 片（按苯乙肼計）",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa041652-fdde-4794-a8d2-279dd309e075",
+    "verification": "source_checked",
+    "usage": "MAOI 抗抑鬱藥，可用於部分帶有非典型特徵的抑鬱症。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa041652-fdde-4794-a8d2-279dd309e075",
+    "caution": "高酪胺食物或某些藥物可誘發高血壓危象，飲食與用藥須先核對。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa041652-fdde-4794-a8d2-279dd309e075"
+  },
+  {
+    "inn": "tranylcypromine",
+    "name": "反苯環丙胺",
+    "enLabel": "TRANYLCYPROMINE",
+    "strengthLabel": "10 mg / 片（按反苯環丙胺計）",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c14a558-2df4-4d93-97dd-640dec6ee785",
+    "verification": "source_checked",
+    "usage": "MAOI 抗抑鬱藥，用於其他抗抑鬱藥反應不足的成人重度抑鬱症。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c14a558-2df4-4d93-97dd-640dec6ee785",
+    "caution": "高酪胺食物或某些藥物可誘發高血壓危象，飲食與用藥須先核對。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c14a558-2df4-4d93-97dd-640dec6ee785"
+  },
+  {
+    "inn": "lurasidone",
+    "name": "鹽酸魯拉西酮",
+    "enLabel": "LURASIDONE HCL",
+    "strengthLabel": "20 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76c055aa-d96a-42e5-a670-1db63b9c1dd6",
+    "verification": "source_checked",
+    "usage": "用於精神分裂症，以及雙相 I 型障礙的抑鬱發作。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76c055aa-d96a-42e5-a670-1db63b9c1dd6",
+    "caution": "可能嗜睡或坐立不安；葡萄柚會影響體內藥物濃度，應避免合用。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76c055aa-d96a-42e5-a670-1db63b9c1dd6"
+  },
+  {
+    "inn": "brexpiprazole",
+    "name": "布瑞哌唑",
+    "enLabel": "BREXPIPRAZOLE",
+    "strengthLabel": "1 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=993b584c-7fe6-4551-899f-39146c8508ac",
+    "verification": "source_checked",
+    "usage": "用於成人精神分裂症，也可作為成人重度抑鬱症的輔助治療。",
+    "usageSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=993b584c-7fe6-4551-899f-39146c8508ac",
+    "caution": "可能增加體重；治療期間需監測血糖、血脂與體重。",
+    "cautionSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=993b584c-7fe6-4551-899f-39146c8508ac"
+  }
+]

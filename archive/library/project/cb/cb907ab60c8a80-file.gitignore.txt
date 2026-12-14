@@ -1,0 +1,15 @@
+node_modules/
+work/
+tools/
+.openai/
+.git/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+release-assets/*.exe
+release-assets/*.html
+release-assets/*構建記錄.json

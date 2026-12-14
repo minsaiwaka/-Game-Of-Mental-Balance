@@ -1,0 +1,1490 @@
+0|Mental Balance · Window 07|精神配平師 · 07番窓口
+1|LINGANG MENTAL HEALTH CENTRE|臨港精神衛生センター
+2|Psychiatry / duty chart|精神科 / 当直記録
+3|Mental Balance|精神配平師
+4|Dispenser|調剤担当
+5|Duty period|勤務期間
+6|Start|始める
+7|Duty files|勤務ファイル
+8|Achievements|実績
+9|Options|設定
+10|Exit|終了
+11|Educational simulation / English|学習シミュレーション / 日本語
+12|Version 0.10.0|バージョン 0.10.0
+13|1920 × 1080 · 16:9 / Select a menu to enable audio|1920 × 1080 · 16:9 / メニュー操作で音声を有効化
+14|Your shift has ended|今回の勤務は終了しました
+15|Progress is saved locally. You may close this window.|進行状況は本機に保存済みです。この画面を閉じられます。
+16|Title screen|タイトルへ
+18|Night 01 · Orientation|第01夜 · 研修勤務
+19|Sources|資料の出典
+20|Handbook|手引き
+21|Audio off|音声 オフ
+22|Pause Esc|一時停止 Esc
+23|Lingang Mental Health Centre|臨港精神衛生センター
+24|/ Psychiatric pharmacy|／ 精神科薬局
+25|Window 07 · Day service|07番窓口 · 日中受付
+26|Day dispensary|日中の受取窓口
+27|Present your consultation slip|診察票をご提示ください
+28|Please wait behind the line|線の外でお待ちください
+29|One patient at a time · Respect privacy|一人ずつ受付 · プライバシー保護
+30|Waiting: 08|待機 08 人
+31|Happiness|幸福感
+32|Pressure|ストレス
+33|Morality|道徳値
+34|45 s|45 秒
+35|Per slip|各伝票の制限時間
+36|Duty desk /|勤務台 /
+37|File 001|記録 001
+38|● Awaiting review|● 確認待ち
+39|Visit details|受診情報
+40|Details ↗|詳細 ↗
+41|Patient file|患者記録
+43|Female / 28 / Follow-up|女性 / 28歳 / 再診
+44|Psychiatry · Outpatient clinic|精神科 · 一般外来
+45|Complaint|主訴
+46|History|現病歴
+47|Consultation|診察記録
+48|Allergies|アレルギー
+49|Attachments|添付資料
+50|Fictional case / Anonymised details|架空症例 / 個人情報加工済み
+51|Hospital consultation slip|病院診察票
+52|Dispensing slip|調剤伝票
+53|Valid tonight|今夜有効
+54|Doctor|医師
+55|Identity matches|本人確認
+56|Allergy / attachments|アレルギー / 添付
+57|Slip complete|伝票の記載
+58|Package counts are game units, not clinical doses|包装数はゲーム内単位であり、実際の服用量ではありません
+59|End shift early|早めに交代
+60|Return to clinic|診察室へ差戻し
+61|Check the file and slip, then take medicine from the cabinet.|記録と伝票を確認してから、右の薬棚で薬を取ってください。
+62|Check & dispense|確認して交付
+63|MEDICINE CABINET|薬 品 棚
+64|Open cabinet ▾|薬棚を開く ▾
+65|Teaching cabinet|院内学習用薬棚
+66|Dispense exactly as ordered|伝票どおりに調剤
+67|Do not select drugs from symptoms alone|症状だけで薬を選ばない
+68|Dispensing tray|調剤トレー
+69|No medicine in the tray|トレーに薬はありません
+70|Clear|空にする
+71|Double-check|再確認
+72|Take a breath|ひと息
+73|Drug archive|薬の資料室
+74|Completed tonight: 0 / 8|今夜の処理 0 / 8
+75|Check score 0|確認得点 0
+76|Educational simulation · Not a clinical decision tool|学習用シミュレーション · 医療判断用ではありません
+77|Duty log|勤務記録
+78|Game title screen|タイトル画面
+79|Main menu|メインメニュー
+80|Final-night chapter|最終夜の独立章
+81|Ending screen|エンディング画面
+82|Pause game|ゲームを一時停止
+83|Monochrome pixel hospital window with a waiting patient|白黒の病院窓口と、ガラス越しに立つ患者
+84|Slowly moving analogue pixel clock|ゆっくり進むドット絵の時計
+85|Enlarge patient file (key 1)|患者記録を拡大（キー1）
+86|Patient pixel portrait|患者のドット肖像
+87|Enlarge dispensing slip (key 2)|調剤伝票を拡大（キー2）
+88|Dispensing instructions|調剤の説明
+89|Empty tray|トレーを空にする
+90|Take a breath: happiness −4, pressure −8|ひと息：幸福感−4、ストレス−8
+91|Close|閉じる
+92|Audio|音声
+93|On|オン
+94|Off|オフ
+95|New run|もう一度始める
+96|Continue|続ける
+97|Hair|髪型
+98|Eyes|目
+99|Brows|眉
+100|Nose|鼻
+101|Mouth|口
+102|Face|輪郭
+103|Accessory|装飾
+104|Clothes|服装
+105|Species|種族
+106|Breed|品種
+107|Gender|性別
+108|Male|男性
+109|Female|女性
+112|Employee registration|職員証の登録
+113|Pharmacy · Window 07|薬剤科 · 07番窓口
+114|Name|氏名
+115|Employee portrait preview|職員肖像のプレビュー
+116|Up to 8 mixed characters or 20 English letters.|日本語・混在は8文字まで。英字のみは20文字まで。
+117|Back|戻る
+118|Review badge →|職員証を確認 →
+119|Personnel registration · Slot|人事登録 · セーブ
+120|Collect employee badge|職員証を受け取る
+121|Awaiting issue|発行待ち
+122|This name and portrait belong to this file. They cannot be changed after issue.|氏名と肖像はこの記録に保存されます。発行後は変更できません。
+123|Review again|確認に戻る
+124|Issue badge & begin duty|受領して勤務開始
+125|Personnel registration|人事登録
+126|Registration could not be saved. Please check again.|登録を保存できませんでした。もう一度確認してください。
+127|File 0|ファイル 0
+128|Selected|選択中
+129|Awaiting badge|職員証未発行
+130|Archived|保存済み
+131| slips|件の伝票
+135|Empty file|空のファイル
+136|No signature yet.|まだ署名はありません。
+138|Personnel records|人事資料室
+139|Delete file 0|ファイルを削除 0
+140|This dispenser|この担当者
+141|'s badge, progress, achievements and duty history will be deleted.|の職員証、進行状況、実績、勤務履歴を削除します。
+142|Keep|残す
+143|Delete file|削除を確定
+144|Destroy file|記録の廃棄
+145|Fullscreen is unavailable right now.|現在は全画面を切り替えられません。
+146|Leave fullscreen|全画面を解除
+147|Enter fullscreen|全画面にする
+148|Music|音楽
+149|Interaction sounds|操作効果音
+150|Rain|雨音
+151|Hospital ambience|病院の環境音
+153|Distant voices|遠くの声
+154|Window disturbances|窓口の異変
+155|Doctor's face|診察医の顔
+156|Music preview|音楽の試聴
+157|Title|タイトル
+158|Day shift|日勤
+159|Night shift|夜勤
+160|Later day shift|後半の日勤
+161|Later night shift|後半の夜勤
+162|Deep day shift|深部の日勤
+163|Deep night shift|深部の夜勤
+164|Last day shifts|終盤の日勤
+165|Last night shifts|終盤の夜勤
+166|Final night · Empty clinic|最終夜 · 空の診察室
+167|Archive I|記録曲Ⅰ
+168|Archive II|記録曲Ⅱ
+169|Archive III|記録曲Ⅲ
+170|Archive IV|記録曲Ⅳ
+171|Archive V|記録曲Ⅴ
+172|Archive VI|記録曲Ⅵ
+173|Fullscreen|全画面
+174|Integer pixel scaling|整数ピクセル倍率
+175|Background dithering|背景の網点
+176|Archive music|記録の音楽
+178|Achievement unlocked|実績を解除
+179|Checked|再確認済み
+180|Waiting|待機
+181|s|秒
+182|Time left|残り
+183|Timer paused|計時停止中
+184|Resume Esc|再開 Esc
+185|Window 07|07番窓口
+186|Improving follow-ups|好転の報告
+187|patients|人
+188|Final handover|引継ぎ記録
+190|Night dispensary|夜間の受取窓口
+191|Window 07 ·|07番窓口 ·
+192|Day service |日中
+193|Night service |夜間
+194|open|受付中
+195|Chart|診療記録
+196|Awaiting paperwork|伝票待ち
+197|● Reviewing|● 確認中
+198|● Awaiting next call|● 呼出し待ち
+199|● Handover|● 引継ぎ
+200| /|歳 /
+201|Patient: “|本人の言葉：「
+202|Expired|期限切れ
+203|Valid today|本日有効
+204|box|箱
+206|Empty|空
+207|Close cabinet ▴|薬棚を閉じる ▴
+208| medicines ·|種類 ·
+209|packs|包装
+210|Open cabinet|薬棚を開く
+211| packs|点の包装
+212|Up to 9 packs of each item.|各品目は9点までです。
+214|Return to cabinet|薬棚に戻す
+215|Package label|包装ラベル
+216|Night check-in|夜勤の記帳
+217|Day check-in|日勤の記帳
+218|Waiting number|待機番号
+219|Begin service →|受付開始 →
+220|Shift registration|勤務登録
+221|Transferred to another window|別の窓口へ引継ぎ済み
+222|Returned to clinic|診察室へ差戻し済み
+223|Dispensed|交付済み
+224|Dispensing difference recorded|調剤の相違を記録
+225|Transferred to another window.|別の窓口に引継ぎました。
+226|Ordered|指示
+227|; actual|；実際
+228|This dispensing does not match the slip.|今回の調剤は指示と一致しません。
+229|/ Pressure|／ ストレス
+230|/ Morality|／ 道徳値
+231|Follow-up:|経過報告：
+232|Collated after handover|引継ぎ後に集約
+233|Pressure reached 82%. This shift is over.|ストレスが82%に達したため、勤務を終了します。
+234|Handover|交代
+235|File slip, next patient|伝票を保存して次の方へ
+236|Dispensing record|調剤記録
+237|High-pressure review…|高ストレス下の確認中…
+238|Reason for return|差戻しの理由
+239|Continue checking|確認を続ける
+240|Confirm return|差戻しを確定
+241|Return slip|差戻し票
+242|Handover log|引継ぎ記録
+243|Correctly handled|正しく処理
+244|Dispensing differences|調剤の相違
+245|Timed out / transferred|時間切れで引継ぎ
+246|Pressure reached 82%. Please hand over.|ストレスが82%に達しました。交代してください。
+247|Remaining |残り
+248| patients will be seen at other windows.|名は別の窓口が対応します。
+249|All slips for this shift are filed.|この勤務の伝票をすべて保存しました。
+250|Continue service|受付を続ける
+251|Confirm handover →|引継ぎを確定 →
+252|Duty ledger|勤務台帳
+253|Final collation|最終集約
+254|Seven-day follow-up|七日後の経過報告
+255|Run follow-up summary|今回の経過報告まとめ
+256| follow-ups received.|件の経過報告が届きました。
+257|Improving / care linked|好転・治療の継続
+258|Still observing|経過観察
+259|Reassessment needed|再評価が必要
+260|Read each follow-up|一件ずつ読む
+261|Read; continue|確認して続ける
+262|Take summary|概要を受け取る
+263|Follow-up archive|経過報告の保管
+264|The last handover slip|最後の引継ぎ票
+265|Your name fills twenty-eight boxes. No number is being called outside. The badge is still in your hand. This time, no field asks you to stay.|二十八の欄をあなたの名前が埋めた。外から呼出しは聞こえない。職員証はまだ手の中にある。今回は、ここに残れという欄はない。
+266|Keep the badge|職員証を残す
+267|Return the badge|職員証を返す
+268|Handover slip|引継ぎ票
+269|You sealed the bag using the doses and names you remembered. For once, the names left by your work belonged on your own form.|残された含量と記憶を頼りに封をした。これまでの仕事が残した名前は、今回は自分のためのものだった。
+270|The strengths and counts match. Some names remain unfamiliar. Familiarity is no proof of efficacy; unfamiliarity is not automatically an error.|含量と個数は一致した。知らない名前も入っている。知っていることは効き目の証明ではなく、知らないことが即座に誤りになるわけでもない。
+271|Your own bag has a dispensing difference. The team will review it. Sealing is not taking a dose, and this error is not an irreversible prophecy.|自分の薬袋に調剤の相違が残った。記録は医療チームの再確認へ。封をしたことは服用したことではなく、この誤りも取り返しのつかない予言ではない。
+272|No dispensing error was recorded this run. Unfinished work, fatigue and pressure occupy adjacent columns. None proves a patient was harmed.|今回、調剤ミスは記録されなかった。未完の仕事、疲労、ストレスが隣り合う欄に並ぶ。それだけで患者の被害を証明したことにはならない。
+273|Colleagues took over the waiting patients. You left the original records for review. This window needs more than a correct signature: it needs someone able to remain at it.|待つ患者は同僚が引き継いだ。原記録を残し、勤務評価を受ける。この窓口には正しい署名だけでなく、座り続けられる人も必要だ。
+274|You kept the ledger and filed every slip, including differences still under review. When the letters arrived, their names barely stirred anything in you.|台帳も伝票も、追跡中の相違も残した。手紙が届いても、そこにある名前からは、もうほとんど何も感じられなかった。
+275|You can still recite the rules. Happiness did not recover with your score. These pages explain what you did, but not why you remain.|規則はまだ暗唱できる。幸福感は評価と一緒には戻らなかった。この紙は何をしたかを説明できても、なぜ残るのかは説明しない。
+276|Duty paused|勤務を一時停止
+277|The next patient has not arrived|次の患者はまだ来ていない
+278|Paperwork and cabinet are paused. The archive remains open.|伝票と薬棚は停止中。資料室は開いています。
+279|Resume duty →|勤務を再開 →
+280|PAUSED / Timer stopped|PAUSED / 計時停止
+281|Happiness −4 · Pressure −8|幸福感 −4 · ストレス −8
+282|Checking…|再確認中…
+283|Review stamp: tray matches the slip.|確認印：トレーと伝票が一致。
+284|Review stamp: documents or tray differ.|確認印：資料またはトレーに相違あり。
+285|Review mark recorded.|確認の記録を残しました。
+286|Locked achievement|未解除の実績
+287|Achievement archive|実績記録
+288|This run has not been archived.|今回の勤務はまだ未完です。
+289|Dispensed as ordered|指示どおり交付
+290|Correct return|正しい差戻し
+291|Timeout handover|時間切れの引継ぎ
+292|Unnecessary return|不要な差戻し
+293|Ingredient mismatch|成分の相違
+294|Form mismatch|剤形の相違
+295|Strength mismatch|含量の相違
+296|Unresolved slip issue|伝票の問題が未処理
+297|Count mismatch|個数の相違
+298|Over-supplied|過剰交付
+299|Under-supplied|不足交付
+300|· Duty log|· 勤務記録
+301|Handled |処理
+302| slips; improving follow-ups: |件、好転の報告
+303| patients.|人。
+304|Export run|今回の記録を出力
+305|Begin new run|もう一度勤務
+306|Improving|好転
+307|Under observation|経過観察中
+308|Awaiting follow-up|経過報告待ち
+309|s ▾|秒 ▾
+310|The seven-day follow-up has not arrived.|七日後の経過報告はまだ届いていません。
+311|Current file|このセーブ
+313|Start a new duty run?|新しい勤務を始めますか？
+314|Run progress resets. This file keeps your badge, achievements and completion history.|今回の進行状況をリセットします。職員証、実績、周回履歴は残ります。
+315|Cancel|キャンセル
+316|Return reason not recorded|差戻し理由の記録なし
+317|Order held. Doctor to reassess allergy record.|調剤を保留し、医師がアレルギー記録を再評価します。
+318|Clinic asked for monitoring results. Hold dispensing pending review.|診察室へ検査結果の補足を依頼。再確認まで交付保留。
+319|Sent to clinic to verify the doctor's signature.|医師の署名を確認するため、診察室へ差戻しました。
+320|Patient referred for a new consultation. Original slip will not be dispensed.|再診を依頼。元の伝票では調剤しません。
+321|Registration to verify identity. Hold dispensing until checked.|受付で本人情報を照合。確認まで交付保留。
+322|Prescriber asked to confirm medicine and count. Pharmacy will not fill the blanks.|開単医へ薬名と個数の確認を依頼。薬局での代筆はしません。
+323|Clinic review: the stated reason does not match the original documents. Recheck required.|診察室の確認：理由が原資料と一致しません。再確認が必要です。
+324|No medicine was dispensed at this window.|この窓口では薬を交付していません。
+325|No clear change reported. The care team will continue follow-up.|明確な変化はみられず、医療チームが経過を追います。
+326|Details await verification.|情報は確認中です。
+328|dispensing|調剤
+329|Continue observation|観察を継続
+330|Follow-up|経過報告
+331|Original dispensing differences referred to the care team for review.|元の調剤記録に相違があり、医療チームが確認中です。
+332|Review team has intervened.|再確認チームが対応中です。
+333|Drug archive|薬の資料室
+334| medicines|種類の薬
+335|All entries|全資料
+336|Teaching cabinet|学習用薬棚
+337|N05 Psycholeptics|N05 精神抑制薬
+338|N06 Psychoanaleptics|N06 精神賦活薬
+339|Chinese medicinal products|中国の中成薬製剤
+340|Drug category|薬の分類
+341|entries|件
+342|Chinese medicinal product|中成薬
+344|Package data|包装資料
+346|About this drug class|この薬の分類
+347|One thing to remember|覚えておくこと
+349|Do not interchange dosage forms or strengths yourself.|剤形や含量を自己判断で置き換えないでください。
+350|Back to archive|資料室へ戻る
+351|Present illness summary|現病歴の要約
+352|Window notes|窓口記録
+353|Patient's words|本人の言葉
+354|Patient reply|窓口での返答
+355|Name on slip|伝票の氏名
+356|Validity|有効期限
+357|Prescribing doctor|開単医師
+358|Signature status|署名の状態
+359|Strength requires checking|含量を要確認
+360|· Details|· 詳細
+361|Current patient pixel portrait|現在の患者のドット肖像
+362|Psychiatry · Outpatient clinic /|精神科 · 一般外来 ／
+363|Hospital consultation slip /|病院診察票 ／
+364|View dispensing slip|調剤伝票を見る
+365|View patient file|患者記録を見る
+366|Back to desk →|勤務台へ戻る →
+367|Lingang Mental Health Centre · Pharmacy|臨港精神衛生センター · 薬剤科
+370|Close handbook|手引きを閉じる
+371|Window 07 · Duty handbook|07番窓口 · 勤務手引き
+372|Sources & game setting|学習資料とゲーム設定
+373|This game contains |本作には
+374| medicines, with basic classes, common uses and cautions. Each pack has names, strength and a source. Cases and patient stories are fictional.|種類の薬を収録し、分類・主な用途・注意点を紹介します。包装には薬名・含量・出典を表示。症例と患者の物語は架空です。
+375|Follow-up and ending scores balance the game; they do not predict clinical effects or risks. Seven-day letters describe early changes. Your task is to check an existing order, not diagnose or prescribe.|経過報告と結末の数値はゲーム用で、現実の効果やリスクの予測ではありません。七日の手紙は初期の近況です。既定の伝票を照合し、診断や治療は行いません。
+376|Export educational data|学習資料を出力
+377|EDUCATION / Pharmacy booklet|EDUCATION / 薬局小冊子
+379| medicines /|種類 /
+380| package variants|種の包装
+381|Signature: ________|署名：________
+382|Signed|署名済み
+383|Oral concentrate|内服濃縮液
+384|Granules|顆粒剤
+385|Oral solution|内服液
+386|Delayed-release capsule|腸溶カプセル
+387|Extended-release capsule|徐放カプセル
+388|Capsule|カプセル
+389|Extended-release tablet|徐放錠
+390|Enteric-coated tablet|腸溶錠
+391|Immediate-release tablet|普通錠
+393|Employee portrait|職員の肖像
+394|EMPLOYEE BADGE|職 員 証
+395|Badge & handover|職員証と引継ぎ
+396|Issuing a badge fixes the name for this file. Each file keeps separate progress, achievements and logs. To play another dispenser, select an empty slot on the title screen.|職員証を発行すると、この記録の氏名が確定します。進行・実績・勤務記録はファイルごとに独立しています。別の担当者で始めるには、タイトルで空のファイルを選んでください。
+397|In the first 27 shifts, each slip allows 45 seconds by day or 30 at night. Only Pause and in-game Options stop the timer. Enlarged files, the archive and labels do not.|最初の27勤務は、日勤45秒、夜勤30秒。計時が止まるのは一時停止とゲーム内の設定だけです。記録の拡大、薬典、包装確認中も時計は進みます。
+398|Pausing freezes the cabinet. You may read the archive, but cannot browse for the next pack. On resuming, the cabinet order and scroll position stay as they were.|停止中は薬棚も止まります。資料室は読めますが、次の薬を探すことはできません。再開しても棚の順番とスクロール位置は変わりません。
+399|Check the person, then the medicine|人を確認してから、薬を確認
+400|Patient file on the left; consultation slip on the right. Check identity, allergies, attachments and signature. All three checkboxes are required to dispense. A tick records your check, not the answer.|左が患者記録、右が診察票です。氏名・アレルギー・添付・署名を照合してください。交付には三つの確認欄が必要です。チェックはあなたの記録であり、正解の保証ではありません。
+401|The same name may have different strengths or forms. A 25 mg tablet is not a 50 mg tablet; a modified-release tablet is not a liquid. Count sealed packages here, not a patient's individual doses.|同じ薬名でも含量と剤形を確認。25mg錠と50mg錠、徐放錠と内服液は別物です。ここでは箱や瓶などの包装を数え、患者の服用量へ換算しません。
+402|Left-click takes one pack; the tray's minus returns one. Right-click reads its label. Reopening the cabinet reshuffles it. This cabinet does not remember yesterday for you.|左クリックで一つ取る。トレーのマイナスで一つ戻す。右クリックでラベルを読む。開き直すと棚は並べ替わります。この棚は昨日を覚えてくれません。
+403|Filling a return slip|差戻し票の書き方
+404|Return slips for identity or allergy conflicts, missing monitoring, missing signature, expiry, or unclear medicine/counts. Choose a reason supported by the documents, then submit.|本人情報やアレルギーの不一致、検査添付・署名の不足、期限切れ、薬名や個数の不明があれば差戻せます。目の前の資料に合う理由を選び、提出します。
+405|Returning does not rewrite a doctor's order or dispense the tray. A correct return supports continuity of care. An unsupported reason is recorded too.|差戻しは医師の指示の書換えではなく、トレーの薬も交付しません。正しい差戻しは治療の継続につながります。合わない理由も記録されます。
+406|At timeout, another window takes over. A delay does not prove an accident occurred; a transfer does not prove the matter resolved. Follow-up comes later.|時間切れになると別の窓口へ引き継ぎます。遅延は事故の証明ではなく、引継ぎも解決の証明ではありません。経過報告は後で届きます。
+407|Three numbers|三つの数字
+408|Happiness, pressure and morality change over working time, capped at 85%. Pressure accumulates; happiness and morality influence its rate. Correct handling gives brief relief. Errors leave a longer burden.|幸福感・ストレス・道徳値は勤務中に変動し、上限は85%。ストレスの蓄積速度には他の二つも影響します。正しい処理の手応えは短く、誤りの負担は長く残ります。
+409|Stable performance and correct streaks can make the next slip more complex, with more similar strengths in the cabinet. High pressure or repeated errors ease the difficulty. Active slips never change midway.|安定して正しく処理すると、次の伝票や紛らわしい規格が増えることがあります。高ストレスや連続した差錯では難度が和らぎます。処理中の伝票は書き換わりません。
+410|Between patients, take one breath per shift: happiness −4, pressure −8. At 82% pressure you must hand over; happiness or morality below 10% also ends the run. Next shift resets pressure to 50%; other values recover gradually.|患者の合間に各勤務一度、ひと息つけます。幸福感−4、ストレス−8。ストレス82%で交代となり、同時に幸福感か道徳値が10%未満なら勤務全体が終了。次の勤務でストレスは50%へ戻り、他は緩やかに回復します。
+411|An empty window|空いた窓口
+412|After filing, both sheets clear. The bell rings before the next patient approaches. These seconds do not count against the patient, but changing screens does not erase your pressure.|保存後、二枚の紙は一度白紙になります。ベルが鳴ってから次の患者が来ます。その数秒は制限時間に含みませんが、画面が変わってもストレスは消えません。
+413|Each of the first 27 shifts has up to six patients. You may hand over early; colleagues take the rest. Rest helps. Leaving all the work to others also appears in the final report.|最初の27勤務は各六人まで。早めに交代すれば残りは同僚が対応します。休息は役立ちますが、仕事をすべて任せたことも最終報告には残ります。
+414|Day and night each count as a day: 28 chapters. Chapter 28 is your own consultation. Each slip gets a seven-day follow-up. At the end, outstanding letters arrive together. There is no day 29 shift.|日勤と夜勤はそれぞれ一日で、全28章。第28章は自分の診察です。各伝票の七日後に報告が届き、最終勤務後は残りをまとめて受領。第29日の勤務はありません。
+415|Letters & archives|手紙と保存
+416|Follow-ups may report improvement, little change or reassessment. Seven days cannot summarise a person's illness; correct dispensing does not guarantee recovery.|報告には好転、変化なし、再評価などがあります。七日で病状の全体は語れず、一度の正しい調剤も回復を保証しません。
+417|The final report considers coverage, checks and follow-ups from 27 shifts, plus how you handle your own slip. Happiness does not erase errors. Morality cannot staff another window.|最終評価は27勤務の対応範囲、確認の質、経過報告、自分の伝票の処理を見ます。幸福感は誤りを消さず、道徳値が他の窓口に座ってくれることもありません。
+418|Drug names and labels retain sources. Cases, staff, follow-ups and endings are fiction. This handbook governs the game window, not real prescriptions.|薬名とラベルには出典があります。症例・職員・経過報告・結末は架空です。この手引きが扱うのはゲームの窓口であり、現実の処方ではありません。
+419|/ Window 07|／ 07番窓口
+421|FINAL HANDOVER|引 継 ぎ 記 録
+422|Handover statistics →|勤務統計 →
+423|Final page|最終頁
+424|Shifts completed|完了した勤務
+425|Correct handling|正しい処理
+426|Mean shift peak pressure|勤務内ストレス最高値の平均
+427|Patient-work assessment|患者対応の評価
+428|Self-care assessment|自身の処理評価
+429|Overall assessment|総合記録評価
+430|DUTY FILE|勤 務 記 録
+431|· Handover statistics|· 勤務統計
+432|Badge issued|職員証発行
+433|Handled |処理済み
+434|Forced handovers |強制交代
+435|times|回
+436|slips|件
+437|← Back to ending|← 結末に戻る
+438|Handover statistics|勤務統計
+439|Correctly dispense at least two strengths in each of three ingredient families.|三つの成分系列で、それぞれ二種類以上の含量を正しく調剤する。
+440|Correctly handle five slips containing liquids.|液剤を含む伝票を累計五件、正しく調剤する。
+441|Correctly handle five slips containing Chinese medicinal products.|中成薬を含む伝票を累計五件、正しく調剤する。
+442|Correctly return slips for three different issues.|三種類以上の問題を正しく差戻す。
+443|After an error, correctly dispense five slips in a row. Necessary returns do not break the streak.|差錯の後、調剤可能な五件を連続して正しく交付。必要な差戻しは連続記録を中断しない。
+444|Handle all six slips safely in an ordinary shift, without timing out.|通常勤務の六件すべてを時間切れなく安全に処理する。
+445|Complete seven ordinary shifts with all six slips safe and no timeouts.|通常勤務を七回、六件すべて安全かつ時間切れなく完了する。
+446|Seal your own bag unaided on the final night with happiness or morality below 35, or pressure at least 70.|最終夜、幸福感か道徳値が35未満、またはストレス70以上で、自分の薬袋を独力で封じる。
+447|Sit in the final-night clinic for the first time.|初めて最終夜の診察室に座る。
+448|Describe three different concerns in one final-night consultation.|一回の最終夜診察で三つの近況を話す。
+449|Explicitly choose to keep something private in the final consultation.|最終夜の診察で、今は話さないことを明示する。
+450|Finish the consultation and receive a slip bearing your own name.|最終夜の診察を終え、自分の氏名がある調剤票を受け取る。
+451|In ordinary shifts, double-check 15 questionable slips before correctly returning them.|通常勤務で、疑問のある15件を再確認してから正しく差戻す。
+452|Take a wrong strength in the final night, return it, then seal accurately.|最終夜に同成分の含量を取り違え、戻してから正しく封をする。
+453|Independently match final-night doses using two ingredients you previously dispensed correctly.|最終夜に独力で含量を照合し、以前正しく調剤した二成分を選ぶ。
+454|Complete a run and read every follow-up batch in full.|一周を終え、その周の経過報告を全件読む。
+471|Lingang Mental Health Centre / Chapter 28|臨港精神衛生センター / 第28章
+472|CLINIC|診察室
+473|INNER PHARMACY|薬局内側
+474|DUTY DOCTOR|当直医
+475|UNSTAFFED|不在
+476|Final night · Consultation|最終夜 · 診察
+477|Patient: |受診者：
+478|Clinic seen from the patient's seat|患者の席から見た診察室
+479|This visit does not count toward service efficiency.|この診察は受付効率に算入しません。
+480|Lingang Mental Health Centre / Post-consultation slip|臨港精神衛生センター / 診察後の調剤票
+481|· Signed|· 署名済み
+482|26.11.30 / Final night|26.11.30 / 最終夜
+483|Consultation /|診察記録 /
+484|Additional concerns|追加の話
+485|First account|最初の話
+486|Anything else you would like to say?|ほかに話したいことはありますか？
+487|What has been troubling you lately?|最近、何が一番つらいですか？
+488|That is enough for now|今はここまで
+489|/ Duty doctor|/ 当直医
+490|You left |誰かのために
+491| review marks for others. This paper bears your name.|回の確認印を残した。この紙の氏名欄はあなたのものだ。
+492|This paper bears your name.|この紙の氏名欄には、あなたの名前がある。
+493|There is one more thing.|もう一つあります。
+494|That is enough for now.|今はここまでにします。
+495|Final night · Dispensing slip|最終夜 · 調剤票
+496|It is your name.|あなたの名前だ。
+497|The last paper never crossed the glass. It has been in your hand all along.|最後の紙はガラスを越えなかった。ずっとあなたの手の中にあった。
+498|Return behind the window|窓口の内側へ戻る
+499|Final night · Archive|最終夜 · 保存
+500|Handover slip filed.|引継ぎ票を保存した。
+501|You are in this record too.|この記録には、あなたも含まれている。
+502|Final night · Behind the window|最終夜 · 窓口の内側
+503|There is no next patient outside.|窓の外に次の人はいない。
+504|Package rack|包装棚
+505|Seal bag →|封をする →
+507|Final check|最後の確認
+508|This bag goes to you.|この薬袋は、あなたに渡す。
+509|The tray is empty.|トレーは空だ。
+510|Put back; check once more|戻して、もう一度確認
+511|Seal this dispensing|この調剤を封じる
+512|I have not been sleeping well.|最近、よく眠れません。
+513|Which part of sleep has been difficult?|眠りのどの部分が難しいですか？
+514|I lie down and keep checking the day's slips.|横になっても、その日の伝票を確認しています。
+515|I will note difficulty falling asleep. Duration and daytime effects matter too. Handover does not mean the body has stopped working.|入眠の難しさを記録します。続いている期間や日中への影響も聞かせてください。交代しても、体まで止まったとは限りません。
+516|I wake before dawn, as if another number was called.|明け方に目が覚めます。また呼出しを押されたみたいに。
+517|I will note early waking and difficulty returning to sleep. These are experiences to understand, not judgments of your ability to work.|早朝の覚醒と寝直しの難しさを記録します。理解すべき経験であって、仕事の能力への評価ではありません。
+518|I keep checking things after leaving the window.|窓口を離れた後も、何度も確認します。
+519|What do you most often go back to check?|何を確認しに戻ることが多いですか？
+520|Names, strengths, the box I already put back.|薬名、含量、もう戻したはずの箱です。
+521|Does checking make leaving work harder? We will ask about frequency, time and daily impact. We need not name it today.|確認のために職場を離れにくくなりますか。頻度、時間、生活への影響を聞きます。今日、急いで名前をつける必要はありません。
+522|Not one box. I no longer trust that I checked.|特定の箱ではありません。確認した自分を信じられない。
+523|I have noted that persistent uncertainty. You may describe it without first proving you deserve help.|続く不確かさを記録しました。助けを求める資格を証明する前に、そのまま話してかまいません。
+524|Things I used to care about feel empty now.|前は大切だったことに、何も感じません。
+525|Which description feels closer?|どちらに近いでしょうか？
+526|After work, I want to do nothing.|退勤後は、何もしたくありません。
+527|I will note changes in interest and energy, and ask about sleep and daily activity. Life still counts where the rota has no boxes.|関心と気力の変化を記録し、睡眠や日常の活動も聞きます。勤務表に載らない部分も、生活には違いありません。
+528|When someone speaks, I still seem to be behind the glass.|人と話していても、まだガラス越しにいる感じです。
+529|Please include that distance too. We will understand when it happens, rather than turn a single sentence into a diagnosis.|その隔たりも話してください。いつ起こるのかを理解し、一言の描写をそのまま診断にしないようにします。
+530|My body is tense without a clear reason.|理由もないのに、ずっと体がこわばっています。
+531|What sensation stands out?|どんな感覚が一番強いですか？
+532|My shoulders stay tight. Putting my hands down is not rest.|肩が張っています。手を下ろしても休んだ気がしません。
+533|I will note persistent tension. Your physical health and recent life both matter; one symptom is not enough for a conclusion.|続く緊張を記録します。体の状態と最近の生活を知る必要があり、一つの症状だけで結論は出せません。
+534|The next person is not here, and I am already expecting disaster.|次の人が来る前から、何か起こるのを待っています。
+535|You describe expecting something bad all the time. Let us note its effects before discussing assessment and support.|常に悪い出来事を予期しているのですね。その警戒がどう影響するかを記録し、評価と支援を相談しましょう。
+536|I still finish the work, but concentrating gets harder.|仕事は終えられますが、集中しづらくなっています。
+537|What troubles you most about that?|それで一番困るのはどんなことですか？
+538|I have to read the same line several times.|同じ一行を何度も読みます。
+539|I will note fatigue and concentration difficulties, including duration and other factors. This cannot be reduced to not trying hard enough.|疲労と集中の難しさを記録し、期間と他の要因も確認します。努力が足りない、で片づけられることではありません。
+540|Work ends. My mind stays here.|仕事は終わっても、頭はここに残っています。
+541|I have noted difficulty relaxing after work. Today you do not need to finish someone else's sentences.|仕事の後も休まりにくいことを記録します。今日は誰かの代わりに話を完成させる必要はありません。
+542|There are things I do not want to say yet.|まだ話したくないことがあります。
+543|We can begin with what you are willing to share.|話せるところから始めましょう。
+544|I have not found the right words.|うまい言葉が見つかりません。
+545|Incomplete words are fine. This is not the window for checking spelling.|不完全な言葉でもかまいません。ここは誤字を点検する窓口ではありません。
+546|Can we leave the record here for now?|記録は今、ここまででいいですか？
+547|Yes. You decide how much to share now. We will still explain follow-up assessment and how to get in touch.|はい。今どこまで話すかは決めていただけます。そのうえで、今後の評価と連絡方法はお伝えします。
+548|Stand inside a window long enough, and you may mistake yourself for part of it.|窓口の中に立つ人は、自分もその一部だと思うことがある。
+549|This run left |今回残ったのは
+550| slips. The blank spaces did not get smaller.|枚の伝票。空白が減ったわけではない。
+551|The last number was not called from beyond the glass.|最後の番号は、ガラスの外から呼ばれなかった。
+554|; crisis-team follow-up arranged (fiction)|；危機対応チームの経過観察を手配済み（架空）
+555|File name: |記録の氏名：
+556|; slip name: |；伝票の氏名：
+557|Slip name: |伝票の氏名：
+558|. Check identity.|。本人確認が必要。
+559|There is no current slip to submit.|提出できる伝票はありません。
+560|This slip has already been settled.|この伝票は処理済みです。
+561|Invalid action.|無効な操作です。
+562|Pressure reached the handover line. A colleague takes the undelivered bag.|ストレスが交代線に達しました。未交付の薬袋は同僚が引き継ぎます。
+563|The tray accepts valid sealed packs only.|トレーには有効な包装品だけを置けます。
+564|Select a return reason.|差戻しの理由を選んでください。
+565|Complete all three checks before dispensing.|交付前に三つの確認欄を完了してください。
+566|capsule|カプセル
+567|Main story incomplete|本編未完了
+568|All follow-ups after the main story|本編終了後の経過報告一括受領
+569|Story or follow-up incomplete|本編または経過報告が未完了
+571|China|中国
+572|No drug allergies reported|薬剤アレルギーの申告なし
+573|OCD; generalised anxiety; PTSD; insomnia|強迫症；全般不安症；心的外傷後ストレス症；不眠症
+574|OCD certificate|強迫症の診断書
+575|Generalised anxiety certificate|全般不安症の診断書
+576|PTSD certificate|心的外傷後ストレス症の診断書
+577|Insomnia certificate|不眠症の診断書
+578|Four previous diagnosis certificates brought for separate-course medicine handover.|四通の診断書を持参し、別々の治療期間の薬を引継ぎに来院。
+579|Case manager present; joint consultation completed. Six items belong to separate courses and reserve bags. Seal separately; this is not concurrent dosing or a recommended combination.|担当者同伴、合同診察済み。六品目は別の治療期間と予備の袋に属します。別々に封をし、同時服用や併用の推奨を意味しません。
+580|Four certificates and staged-handover attachments complete; specialist review done.|四通の診断書と時期別の引継ぎ添付が揃い、専門医確認済み。
+581|He spreads six empty paper bags and holds their openings down in order.|六つの空の紙袋を広げ、順番に口を押さえた。
+582|Each bag has a name on it.|袋にはそれぞれ名前が書いてあります。
+583|Check each bag before handover.|袋ごとに確認して引き継ぐ。
+584|He counts them once more and puts them inside his coat.|もう一度数え、コートの中にしまった。
+585|Separate-course list. Bag separately; do not combine doses yourself.|治療期間別の引継ぎ表。別袋にし、自己判断でまとめて服用しない。
+586|Allergy record conflicts with slip|アレルギー記録との不一致
+587|Monitoring documents missing|検査資料の不足
+588|Doctor's signature missing|医師の署名がない
+589|Slip expired|伝票の期限切れ
+590|File and slip identities differ|記録と伝票の本人情報が違う
+591|Medicine or package count unclear|薬名または包装数が不明
+592|No issue requiring return|差戻すべき問題なし
+593|Returned to clinic with the correct issue recorded.|診察室へ差戻し、問題を正しく記録しました。
+594|Return appropriate, but the reason does not match this slip.|差戻しは必要ですが、理由がこの伝票と一致しません。
+595|This complete slip may be dispensed as ordered.|確認が揃っています。伝票どおりに調剤できます。
+596|Complete the identity, allergy/attachment and slip checks first.|本人情報、アレルギー・添付、伝票の三項目を先に確認してください。
+597|This slip has an unresolved issue. Return it to the clinic first.|伝票に未解決の問題があります。先に診察室へ差戻してください。
+598|Medicine and package counts match.|薬と包装数が一致しています。
+599|Tray and slip differ. Recheck medicine and pack counts.|トレーと伝票が一致しません。薬名と包装数を確認してください。
+600|Enter a nickname.|ニックネームを入力してください。
+601|Nickname cannot contain control characters.|制御文字は使えません。
+602|English nickname: up to 20 letters.|英字の名前は20文字までです。
+603|Mixed-script nickname: up to 8 characters.|日本語や混在の名前は8文字までです。
+604|Side-part short|横分けショート
+605|Neck-length bob|首丈のショート
+606|Short curls|短い巻き髪
+607|Neat short|すっきりショート
+608|Tied back|結び髪
+609|Crew cut|角刈り
+610|Centre part|センター分け
+611|Shoulder-length|肩丈の髪
+612|Straight fringe|まっすぐな前髪
+613|Slicked back|後ろになでつける
+614|Thick curls|ふんわりカール
+615|Low bun|低いお団子
+616|Undercut|刈り上げ
+617|Long waves|長いウェーブ
+618|Thinning short|薄いショート
+619|Short braid|短い編み髪
+620|Level gaze|正面の目
+621|Slender|細長い目
+622|Downturned eyes|たれ目
+623|Deep-set|深い目元
+624|Round eyes|丸い目
+625|Single eyelids|一重
+626|Tired eyes|眠そうな目
+627|Sharp eyes|鋭い目
+628|Narrow eyes|細い目
+629|Heavy lids|伏せたまぶた
+630|Upturned eyes|つり目
+631|Thick lids|厚いまぶた
+632|Natural brows|自然な眉
+633|Straight brows|平らな眉
+634|Short brows|短い眉
+635|Long brows|長い眉
+636|Drooping brows|下がり眉
+637|Arched brows|上がり眉
+638|Thick brows|濃い眉
+639|Light brows|薄い眉
+640|Straight nose|まっすぐな鼻
+641|Round nose|丸い鼻
+642|Narrow nose|細い鼻
+643|High bridge|高い鼻筋
+644|Short nose|短い鼻
+645|Wide nostrils|広い小鼻
+646|Drooping tip|下向きの鼻先
+647|Small nose|小さい鼻
+648|Curved bridge|曲がった鼻筋
+649|Low bridge|低い鼻筋
+650|Pointed nose|尖った鼻
+651|Long nose|長い鼻
+652|Level lips|水平な口
+653|Thin lips|薄い唇
+654|Raised corners|上向きの口角
+655|Full lips|厚い唇
+656|Lowered corners|下向きの口角
+657|Pressed lips|結んだ唇
+658|Wide mouth|広い口
+659|Small mouth|小さい口
+660|Asymmetric mouth|片寄った口
+661|Full lower lip|厚い下唇
+662|Slightly open|少し開いた口
+663|Firmly closed|固く閉じた口
+664|Oval face|卵形
+665|Square face|四角い輪郭
+666|Long face|面長
+667|Narrow jaw|細い顎
+668|Round face|丸顔
+669|Broad jaw|広い顎
+670|Angular face|角張った輪郭
+671|Small face|小顔
+672|Broad cheekbones|広い頬骨
+673|Short jaw|短い顎
+674|Pointed chin|尖った顎
+675|Lean face|細い面長
+676|None|なし
+677|Square glasses|角眼鏡
+678|Round glasses|丸眼鏡
+679|Earring|耳飾り
+680|Brow scar|眉の傷
+681|Under-eye lines|目の下のしわ
+682|Mole|ほくろ
+683|Mask|マスク
+684|Half-rim glasses|半縁眼鏡
+685|Paired earrings|両耳の飾り
+686|Nose plaster|鼻の絆創膏
+687|Short beard|短いひげ
+688|White-collar jacket|白い襟の上着
+689|Black-collar jacket|黒い襟の上着
+690|High-neck top|ハイネック
+691|Cardigan|カーディガン
+692|Striped top|縞の服
+693|Collared shirt|襟つきシャツ
+694|Crew-neck top|丸首の服
+695|Dark jacket|黒い上着
+696|Scarf|マフラー
+697|Chest pocket|胸ポケット
+698|Hooded jacket|フードの上着
+699|Tie|ネクタイ
+700|Chinese domestic cat|中国の在来猫
+701|British Shorthair|ブリティッシュショートヘア
+702|American Shorthair|アメリカンショートヘア
+703|Ragdoll|ラグドール
+704|Siamese|シャム
+705|Persian|ペルシャ
+706|Maine Coon|メインクーン
+707|Sphynx|スフィンクス
+708|Scottish Fold|スコティッシュフォールド
+709|Russian Blue|ロシアンブルー
+710|Bengal|ベンガル
+711|Exotic Shorthair|エキゾチックショートヘア
+712|Chinese domestic dog|中国の在来犬
+713|Shiba Inu|柴犬
+714|Corgi|コーギー
+715|Golden Retriever|ゴールデンレトリバー
+716|Labrador|ラブラドール
+717|Husky|ハスキー
+718|Border Collie|ボーダーコリー
+719|German Shepherd|ジャーマンシェパード
+720|Beagle|ビーグル
+721|Dachshund|ダックスフント
+722|French Bulldog|フレンチブルドッグ
+723|Poodle|プードル
+724|Human|人間
+725|Cat|猫
+726|Dog|犬
+897|UK / US|英国 / 米国
+898|France / Germany|フランス / ドイツ
+899|Russia|ロシア
+963|Clonazepam|クロナゼパム
+964|Antiepileptic classification|抗てんかん薬の分類
+965|Educational pharmacy entry. Check packs against the existing order.|学習用薬局の項目。既定の指示に従い包装を確認。
+966|Used for panic disorder and certain seizure types.|パニック症、一部のてんかん発作に用いられる。
+967|May cause drowsiness and physical dependence. Abrupt withdrawal can cause serious reactions.|眠気や身体依存を生じることがあり、急な中止は重い離脱症状につながりうる。
+968|Carbamazepine|カルバマゼピン
+969|Valproic acid soft capsules|バルプロ酸軟カプセル
+970|Lamotrigine|ラモトリギン
+971|Haloperidol|ハロペリドール
+972|Antipsychotics|抗精神病薬
+973|Ziprasidone|ジプラシドン
+974|Lurasidone hydrochloride|ルラシドン塩酸塩
+975|Used for schizophrenia and depressive episodes in bipolar I disorder.|統合失調症、双極I型障害のうつ病エピソードに用いられる。
+976|May cause drowsiness or restlessness. Avoid grapefruit, which affects drug concentrations.|眠気や落ち着かなさが出ることがある。血中濃度に影響するグレープフルーツは避ける。
+977|Clozapine|クロザピン
+978|Olanzapine|オランザピン
+979|Quetiapine|クエチアピン
+980|Amisulpride|アミスルプリド
+981|Lithium carbonate|炭酸リチウム
+982|Lithium salts|リチウム塩
+983|Risperidone|リスペリドン
+984|Aripiprazole|アリピプラゾール
+985|Paliperidone ER tablets|パリペリドン徐放錠
+986|Brexpiprazole|ブレクスピプラゾール
+987|Used for adult schizophrenia and as adjunctive treatment for adult major depression.|成人の統合失調症、成人の大うつ病の補助治療に用いられる。
+988|May increase weight. Monitor glucose, lipids and weight during treatment.|体重が増えることがある。治療中は血糖、脂質、体重の確認が必要。
+989|Diazepam|ジアゼパム
+990|Benzodiazepine anxiolytics|ベンゾジアゼピン系抗不安薬
+991|Used for short-term relief of anxiety and for alcohol-withdrawal symptoms.|不安の短期的緩和やアルコール離脱症状に用いられる。
+992|May cause drowsiness. Alcohol or opioids increase sedation and respiratory-depression risks.|眠気を生じることがある。酒やオピオイドとの併用は鎮静と呼吸抑制の危険を高める。
+993|Oxazepam|オキサゼパム
+994|Used for short-term relief of anxiety disorders or symptoms.|不安症や不安症状の短期的緩和に用いられる。
+995|Lorazepam|ロラゼパム
+996|Alprazolam|アルプラゾラム
+997|Used for acute treatment of adult generalised anxiety and for panic disorder.|成人の全般不安症の急性期治療やパニック症に用いられる。
+998|Physical dependence may develop. Abrupt withdrawal and opioid combinations carry serious risks.|身体依存を生じることがある。急な中止やオピオイドとの併用には重大な危険がある。
+999|Hydroxyzine hydrochloride|ヒドロキシジン塩酸塩
+1000|Other anxiolytics|その他の抗不安薬
+1001|Relieves anxiety and tension; also used for some allergic itching.|不安や緊張の緩和、一部のアレルギー性のかゆみに用いられる。
+1002|May cause drowsiness and QT prolongation. Consider heart rhythm and other medicines.|眠気とQT延長の危険があり、不整脈や併用薬への注意が必要。
+1003|Buspirone hydrochloride|ブスピロン塩酸塩
+1004|Temazepam|テマゼパム
+1005|Hypnotics and sedatives|睡眠薬・鎮静薬
+1006|Used for short-term treatment of insomnia.|不眠の短期治療に用いられる。
+1007|May cause drowsiness and falls. Combining with opioids can suppress breathing.|眠気や転倒の危険がある。オピオイドとの併用は呼吸を抑制しうる。
+1008|Zolpidem tartrate|ゾルピデム酒石酸塩
+1009|Eszopiclone|エスゾピクロン
+1010|Imipramine hydrochloride|イミプラミン塩酸塩
+1011|Non-selective monoamine reuptake inhibitors|非選択的モノアミン再取り込み阻害薬
+1012|A tricyclic antidepressant used to relieve depressive symptoms.|うつ症状の緩和に用いられる三環系抗うつ薬。
+1013|May cause dry mouth and constipation. Do not combine with monoamine oxidase inhibitors.|口渇や便秘が出ることがある。MAO阻害薬とは併用しない。
+1014|Clomipramine hydrochloride|クロミプラミン塩酸塩
+1015|Amitriptyline hydrochloride|アミトリプチリン塩酸塩
+1016|Nortriptyline|ノルトリプチリン
+1017|Doxepin|ドキセピン
+1018|The oral capsules shown here are used for adult major depression.|この項目の内服カプセルは成人の大うつ病に用いられる。
+1019|May cause drowsiness, dry mouth and constipation. Do not combine with MAO inhibitors.|眠気、口渇、便秘が出ることがある。MAO阻害薬とは併用しない。
+1020|Fluoxetine|フルオキセチン
+1021|SSRI antidepressants|SSRI 抗うつ薬
+1022|Citalopram|シタロプラム
+1023|Paroxetine|パロキセチン
+1024|Sertraline|セルトラリン
+1025|Fluvoxamine maleate|フルボキサミンマレイン酸塩
+1026|Escitalopram|エスシタロプラム
+1027|Phenelzine|フェネルジン
+1028|Monoamine oxidase inhibitors|モノアミン酸化酵素阻害薬
+1029|An MAOI antidepressant used for some depression with atypical features.|一部の非定型的な特徴を伴ううつ病に用いられるMAO阻害薬。
+1030|High-tyramine foods or certain medicines can trigger hypertensive crisis. Check food and medicine precautions.|チラミンの多い食品や一部の薬は高血圧クリーゼを起こしうる。食事と併用薬の確認が必要。
+1031|Tranylcypromine|トラニルシプロミン
+1032|An MAOI used for adult major depression after inadequate response to other antidepressants.|他の抗うつ薬への反応が不十分な成人の大うつ病に用いられるMAO阻害薬。
+1033|Trazodone hydrochloride|トラゾドン塩酸塩
+1034|Other antidepressants|その他の抗うつ薬
+1035|Mirtazapine|ミルタザピン
+1036|Bupropion hydrochloride SR tablets|ブプロピオン塩酸塩徐放錠
+1037|Venlafaxine ER capsules|ベンラファキシン徐放カプセル
+1038|SNRI antidepressants|SNRI 抗うつ薬
+1039|Duloxetine delayed-release capsules|デュロキセチン腸溶カプセル
+1040|Agomelatine|アゴメラチン
+1041|Desvenlafaxine ER tablets|デスベンラファキシン徐放錠
+1042|An SNRI used for adult major depression.|成人の大うつ病に用いられるSNRI。
+1043|May raise blood pressure. Abrupt withdrawal can cause symptoms; discuss changes with the care team.|血圧を上げることがある。急な中止は離脱症状につながりうるため、変更は医療者と相談する。
+1044|Vortioxetine|ボルチオキセチン
+1071|Risperidone oral solution|リスペリドン内服液
+1073|Label verified: risperidone 1 mg/mL, 30 mL bottle. Same ingredient as tablets; not a separate drug. No individual dose is given.|確認したラベルはリスペリドン1 mg/mL、30 mL瓶。錠剤と同一成分で、別成分として数えない。個人の服用量は示していない。
+1074|bottle|瓶
+1075|Sertraline oral concentrate|セルトラリン内服濃縮液
+1077|Label: sertraline hydrochloride, equivalent to 20 mg/mL sertraline, in a 60 mL bottle. A concentrate requiring dilution, containing 12% alcohol; not a ready-to-drink solution. Same ingredient as tablets.|塩酸塩をセルトラリンとして20 mg/mL、60 mL瓶。希釈が必要な濃縮液で、エタノール12%を含む。そのまま飲む内服液ではない。錠剤と同一成分。
+1078|Valproic acid oral solution (sodium salt)|バルプロ酸内服液（ナトリウム塩）
+1080|Sodium-salt formulation equivalent to 250 mg valproic acid per 5 mL, not 250 mg of the sodium salt. Source lists a 480 mL bottle and 5 mL units. Not free-acid liquid or evidence for direct substitution with other forms.|ナトリウム塩製剤。5 mL中バルプロ酸として250 mgであり、塩の質量250 mgではない。出典は480 mL瓶と5 mL包装を記載。遊離酸の液体でも、他剤形との直接置換の根拠でもない。
+1081|Anshen Bunao oral liquid|安神補脳液
+1085|Lunan manufacturer's leaflet, revised 2025-08-08. The 10 mL is fill volume, not a recommended dose. Contains multiple Chinese medicinal ingredients and vitamin B1. The English name is pinyin, not an INN; manufacturer claims are not efficacy conclusions.|魯南の説明書（2025-08-08改訂）を確認。10 mLは充填量で推奨服用量ではない。複数の生薬とビタミンB1を含む。英名は拼音表記でINNではなく、メーカーの宣伝を効果の結論とはしていない。
+1086|vial|本
+1087|Wuling capsules|烏霊カプセル
+1091|The manufacturer identifies Wuling fungal powder, 0.33 g per capsule. A medicinal fungal preparation, not a multi-herb compound or 0.33 g of one chemical active. Pinyin product name, not INN. The source index was readable; the direct page timed out.|メーカーは烏霊菌粉、1カプセル0.33 gと記載。薬用真菌製剤で、多生薬の配合剤でも単一活性化合物0.33 gでもない。英名は拼音でINNではない。検索索引は確認できたが直接ページは時間切れ。
+1092|Shugan Jieyu capsules|舒肝解鬱カプセル
+1095|Manufacturer lists Hypericum perforatum and Acanthopanax senticosus, fill 0.36 g per capsule. This is compound fill weight, not one active ingredient. English is pinyin, not INN. Historical approval details are not asserted as current status.|メーカーはセイヨウオトギリソウとエゾウコギ、1カプセル0.36 gと記載。配合製剤の充填量で、単一成分量ではない。英名は拼音でINNではなく、過去の承認情報を現在の状態とは断定しない。
+1096|Tianmeng oral liquid|甜夢内服液
+1099|Rongchang Zibo product page: 10 mL per vial, no added sucrose; processed Strychnos is listed. No strength conversion from another group formulation. Fill volume is not an individual dose. Pinyin name, not INN; counted as a compound product.|栄昌淄博の製品資料は1本10 mL、ショ糖無添加、制馬銭子を記載。別処方からの規格換算はしていない。充填量は個人の服用量ではない。英名は拼音でINNではなく、配合製品として別記。
+1801|SSRIs are common antidepressants, also used for some anxiety-related conditions.|SSRIは一般的な抗うつ薬で、一部の不安関連の病態にも用いられる。
+1802|Improvement often takes time. Similar names do not make drugs interchangeable.|変化には時間がかかる。同じ分類でも名前の似た薬を置き換えてよいわけではない。
+1803|SNRIs inhibit serotonin and noradrenaline reuptake, a common antidepressant class.|SNRIはセロトニンとノルアドレナリンの再取り込みを阻害する抗うつ薬の分類。
+1804|Not an immediate rescue medicine. Report discomfort and attend planned reviews.|すぐ効く救急薬ではない。不調を伝え、予定どおり再診する。
+1805|Tricyclic antidepressants are an earlier class; specific uses depend on the medicine and order.|三環系抗うつ薬は以前からある分類。用途は薬と医師の指示による。
+1806|Older drugs may still be appropriate. Newness alone does not determine quality.|古い薬にも適切な用途がある。新旧だけで良し悪しは決まらない。
+1807|MAO inhibitors are an antidepressant class with product-specific conditions of use.|MAO阻害薬は抗うつ薬の一分類で、製品ごとに使用条件がある。
+1808|Check other medicines and leaflet food precautions. Do not combine treatments yourself.|併用薬と説明書の食事上の注意を確認し、自己判断で組み合わせない。
+1809|Some benzodiazepines provide short-term anxiety relief; their uses are not identical.|ベンゾジアゼピン系には不安を短期緩和する薬があるが、用途は同一ではない。
+1810|Long-term use may cause tolerance or dependence. Do not increase or abruptly change doses yourself.|長期使用で耐性や依存を生じうる。自己判断で増量したり急に変更したりしない。
+1811|These teaching packages introduce insomnia medicines. Check the specific name and order.|不眠関連の薬を知るための学習包装。具体的な薬名と指示を確認する。
+1812|Strength per tablet and the patient's dose are different quantities.|一錠の含量と患者の一回服用量は別のもの。
+1813|Antipsychotics treat psychotic symptoms; some also have uses in bipolar disorder.|抗精神病薬は精神病症状に用いられ、一部は双極症などにも用いられる。
+1814|Symptoms and physical responses need ongoing review. One letter does not establish recovery.|症状と体の反応は継続して観察する。一通の報告で回復とは断定しない。
+1815|Lithium and some antiepileptics may stabilise mood; suitability varies by medicine.|リチウム塩や一部の抗てんかん薬は気分安定に用いられる。適用は薬による。
+1816|Some require blood or physical monitoring. Attachments and follow-up plans matter too.|血液や身体指標の確認が必要な薬もある。添付資料と再診予定も照合する。
+1817|Buspirone treats anxiety-related problems and differs from benzodiazepines.|ブスピロンは不安関連の問題に用いられ、ベンゾジアゼピン系とは異なる。
+1818|Effects usually take time. It is not an instant as-needed remedy.|効果が現れるまで通常は時間がかかり、必要時に即効を求める薬ではない。
+1819|Antidepressants within a broad class can act differently. Plans depend on the individual.|同じ大分類の抗うつ薬にも作用の違いがある。治療は個人の状況に合わせる。
+1820|Discuss discomfort with the care team. The game's seven-day letters are not real efficacy deadlines.|不調は医療チームへ相談。ゲームの七日後の手紙は現実の効果判定期限ではない。
+1821|Chinese medicinal products have specific ingredients, forms and fill weights. Check the exact product and leaflet.|中成薬には固有の処方、剤形、充填量がある。具体的な品名と説明書を確認する。
+1822|Tell the care team about Chinese medicines too. Bottle, vial and capsule fill volumes are not individual doses.|中成薬の使用も医療チームへ伝える。瓶、本、カプセルの充填量は一回服用量ではない。
+905|I dreamed I was Jesus reborn. The alarm clock still would not forgive me.|キリストの生まれ変わりになる夢を見ました。目覚ましには赦されませんでした。
+906|Every night the ceiling starts drawing up tomorrow's rota.|横になると、天井が明日のシフトを組み始めます。
+907|I have not slept in ages. Dreams still send their bills.|ずっと眠れていません。夢の請求だけは届きます。
+908|Coffee keeps me up by day, regret by night. Shift work.|昼はコーヒー、夜は後悔で起きています。二交代制です。
+909|I count sheep. Eventually they ask for overtime pay.|羊を数えていると、向こうが残業代を要求してきます。
+910|I am not afraid of the dark. I fear my mind opening for business.|暗闇より、暗くなってから頭が営業を始めるのが怖いです。
+911|The radio says I have an important mission. Currently, sitting here.|ラジオに重要な使命があると言われました。今の任務はここに座ることです。
+912|I dreamed I was Jesus reborn. Woke up with a registration slip.|キリストの生まれ変わりになる夢を見ました。起きたら受付票しかありませんでした。
+913|The person in the mirror knows today before I do. We are not talking.|鏡の人は今日のことを先に知っています。今は口をきいていません。
+914|The television is off. The news keeps running. Only about me.|テレビは消えていますが、ニュースは続いています。私のことばかり。
+915|I thought I could suffer for everyone. The doctor said to sit down.|みんなの苦しみを背負えると思いました。医師には座ってと言われました。
+916|A voice makes my decisions. It will not sign for them.|声が代わりに決めます。署名の責任は取りません。
+917|I think the walls listen. More patiently than the last questionnaire.|壁が聞いている気がします。前の問診票より辛抱強いです。
+918|Someone broadcasts my thoughts. Better reception than my phone.|考えが放送されています。携帯より電波がいいです。
+919|I worry thoroughly about tomorrow. Tomorrow never thanks me.|明日のために十分心配しました。お礼は来ません。
+920|Nothing has happened. I have already prepared the apology.|何も起きていないのに、謝罪文は用意できています。
+921|My heart knocks like a visitor. The door never opens.|心臓がノックみたいに鳴ります。でもドアは開きません。
+922|I always think I forgot something. Remember it, and there is another.|忘れ物を思い出すと、次の忘れ物が待っています。
+923|Tests found nothing serious. I cannot stop worrying about that either.|検査では大きな問題なし。でもその言葉も心配です。
+924|The worst has not happened. It books an appointment every day.|最悪はまだ来ませんが、毎日予約だけ入れます。
+925|Monday fired me. Tuesday still wants me up on time.|月曜に解雇されました。火曜は定時に起こします。
+926|I am not especially sad. Good news just chose the wrong window.|特別悲しいのではなく、良い知らせも窓口を間違えたみたいです。
+927|I once wanted to go everywhere. Now even “later” feels far.|行きたい場所はたくさんあった。今は「いつか」さえ遠いです。
+928|I keep life very tidy. Like an empty hospital bed.|生活は整っています。誰も座らないベッドみたいに。
+929|They say the days will pass. They did. I did not.|日々は過ぎると言われました。日々は過ぎて、私は残りました。
+930|I want to act. I seem to be waiting for my body's approval.|やりたくないのではなく、体の許可を待っています。
+931|I locked the door. My witness is me, so not very reliable.|鍵は閉めました。証人が自分なので頼れません。
+932|I know my hands are clean. My hands reject the explanation.|きれいになったと知っています。手が説明を受け入れません。
+933|Finish something, then do it again to prove I did it.|終えたことを、終えたと証明するためにもう一度します。
+934|I check endlessly. Errors did not get promoted. I got tired.|何度も確認します。ミスは昇進せず、私だけ疲れました。
+935|I know the thought is unreasonable. It knows I know.|考えが不合理なのは知っています。向こうもそれを知っています。
+936|Everything is back in place. Something inside me is not.|物は全部元どおり。心の中に一つ戻らないものがあります。
+937|I thought I could change the world. My bills agreed.|世界を変えられると思いました。請求書も同意したようです。
+938|Little sleep, many plans. Later, only the consequences.|睡眠は少なく、計画は多く。後には計画の結果だけ残りました。
+939|I thought I found life's shortcut. I just had no brakes.|人生の近道だと思ったら、ブレーキがなかっただけでした。
+940|Even silence used to feel slow. Now explaining is exhausting.|前は沈黙さえ遅かった。今は説明するのも疲れます。
+941|I accepted work for myself three months from now. That person will not answer.|三か月後の自分の仕事を引き受けました。その人は今、電話に出ません。
+942|I am not like this every day. The calendar will not testify.|毎日こうではありません。カレンダーは証言してくれません。
+943|I forgot where I was. I hope it was not the same beginning.|どこまで話したか忘れました。同じ出だしでないといいですが。
+944|The notebook is clear. Its owner, less so.|手帳は明瞭です。持ち主はそうでもありません。
+945|I know the way home. Sometimes it does not know me.|帰り道は知っています。時々、道が私を知りません。
+946|They say I asked already. Hearing it again seems a small luxury.|もう聞いたと言われます。もう一度聞くくらい贅沢ではないでしょう。
+947|I took leave to come here. Work wants proof I needed leave.|受診で休みました。職場には休む必要の証明を求められました。
+948|Everyone says relax. Which button is that?|力を抜けと言われます。そのボタンはどれですか？
+949|Everything is normal. Normally tired, normally sleepless.|全部普通です。普通に疲れて、普通に眠れません。
+950|I eat and work as usual. Routine paperwork on my own behalf.|食事も仕事も、自分のための定例手続きみたいです。
+951|The doctor asked how long. I seem always to have been filling that field.|いつからか聞かれました。ずっとこの欄を書いている気がします。
+952|All my documents are here. Not all of me is.|書類は全部持ってきました。気力は揃いませんでした。
+953|Last time they said live regularly. My life disobeys regularly.|規則正しい生活をと言われました。生活は規則正しく逆らいます。
+954|Life makes no sense yet. Today I will just collect the medicine.|人生はわかりませんが、今日は薬だけ受け取ります。
+955|Nobody forced me here. They took turns asking why I had not come.|強制はされませんでした。まだ行かないのかと交代で聞かれました。
+956|I expected age to bring understanding. It brought a better signature.|大人になればわかると思いました。署名だけ上達しました。
+957|My mood is a waiting chair. Someone sat; nothing remained.|気分が待合椅子みたいです。誰か座って、何も残らない。
+958|I wrote the symptoms down, in case they deny everything here.|ここで症状に否認されないよう、紙に書いてきました。
+959|Name on dispensing slip: |調剤票の氏名：
+960|I brought those six bags again. Their folds are separate now.|前の六つの袋を持ってきました。折り目はもう別々です。
+961|He holds the old receipt at the desk's corner and spreads the six bags again.|前の控えを机の端で押さえ、また六袋を広げた。
+962|Reports: “|本人申告：「
+1104|Follow-up|再診
+1105|Depressive disorder · Treatment plan in place|うつ病性障害 · 治療計画あり
+1106|Follow-up record attached|再診記録を添付
+1107|She smooths the slip. The desk beyond the glass is a little drier than the corridor.|伝票を伸ばした。ガラスの向こうの机は、廊下より少し乾いている。
+1108|The doctor told me to bring this. Right window?|これを持って来るよう言われました。ここで合っていますか？
+1109|Dispense against the confirmed teaching slip.|確認済みの学習用伝票に従って調剤。
+1110|Similar names can mean different medicines. Check ingredients and the order, not packaging alone.|似た名前でも別の薬の場合がある。包装だけでなく成分と伝票を確認する。
+1111|I brought the old box too. Do you need it?|前の箱もあります。見ますか？
+1112|Thank you. I will wait for the bus.|ありがとう。バスを待ちに行きます。
+1114|Anxiety-related disorder · Plan in place|不安関連障害 · 治療計画あり
+1115|Escitalopram: previous rash recorded|エスシタロプラム：過去の発疹を記録
+1116|Allergy record confirmed|アレルギー記録を確認済み
+1117|He points at the allergy line and waits until you see it before moving his hand.|アレルギー欄を指さし、あなたが読むまで手を動かさなかった。
+1118|Last time it gave me a rash. It should be recorded.|前は発疹が出ました。記録があるはずです。
+1119|Check the slip and file together.|診察票と患者記録を併せて確認。
+1120|A recorded allergy conflicting with the slip requires prescriber review. Do not select a replacement yourself.|アレルギー記録と伝票が矛盾すれば医師に確認。自己判断で代替薬を選ばない。
+1121|That is the one in the record. Please ask the doctor.|記録にある薬です。もう一度先生に聞いてください。
+1122|Thanks. I need to know it was checked.|確認できたなら安心です。
+1124|Bipolar disorder · Lithium follow-up|双極症 · リチウム治療の経過確認
+1125|Monitoring receipt missing (required here)|検査控え：未添付（この伝票で必要）
+1126|Tickets and receipts emerge from her bag. The one required page does not.|切符もレシートも出たが、必要な一枚だけない。
+1127|I may have left the blood-test receipt at home.|採血の控えは家に置いたかもしれません。
+1128|Verified monitoring receipt required.|確認済みの検査控えを要添付。
+1129|Lithium requires planned blood-level, kidney and thyroid monitoring. The required attachment is missing; contact the doctor.|リチウムでは血中濃度・腎・甲状腺等の計画的評価が必要。必要な添付がなければ医師へ確認する。
+1130|The test was recent. Is the result in the system?|最近検査しました。システムに結果はありますか？
+1131|All right, I will ask.|わかりました。聞いてきます。
+1133|Schizophrenia · Stable-phase follow-up|統合失調症 · 安定期の経過確認
+1134|Follow-up documents checked|再診資料を確認済み
+1135|Headphones hang around his neck. His phone says the bus is a few stops away. Perhaps.|首にイヤホン。携帯ではバスは数駅先。正確かどうかはわからない。
+1136|The last bus is coming. Could you check this?|終バスが近いので、確認をお願いします。
+1137|Check package counts.|包装数を確認。
+1138|Mental healthcare can support everyday life. A diagnosis does not explain a whole person.|治療は日常への復帰を支えうる。診断名はその人全体の説明にはならない。
+1139|Name and visit number match. The doctor wrote two boxes.|氏名と受診番号は合っています。二箱です。
+1140|Thanks. I will go now.|ありがとう。失礼します。
+1142|Sleep disorder · Specialist follow-up|睡眠障害 · 専門外来の経過確認
+1143|Identity details checked|本人情報を確認済み
+1144|The signature field is empty. Print complete, says the printer. Its idea of completion ends at the paper.|署名欄は空白。印刷状態はprint complete。機械の完了は、紙までだ。
+1145|The printer jammed. Did it print everything?|紙詰まりしたんです。全部印刷されていますか？
+1146|Doctor signature field empty.|医師の署名欄が空白。
+1147|Slips must be complete and verifiable. Contact the prescriber for missing authorisation; do not supply it yourself.|伝票は完全かつ確認可能である必要がある。必要な署名は医師へ依頼し、自分の判断で権限を補わない。
+1148|Looks unsigned. I will check at the clinic.|署名がなさそうですね。診察室で確認します。
+1149|I will get it completed.|補ってから来ます。
+1151|Depressive disorder · Follow-up|うつ病性障害 · 経過確認
+1152|His shoulders are wet. The slip is inside a book with curling edges.|肩が濡れている。伝票は角の丸まった本に挟まっていた。
+1153|It is a few days old. I only got leave today.|数日前の紙です。今日やっと休めました。
+1154|Expired slip. New consultation required.|伝票は期限切れ。再診が必要。
+1155|Expiry is a game paperwork rule. Reverify an expired slip; do not quietly change the date.|有効期限はゲーム内の伝票規則。期限切れは再確認し、黙って日付を変えない。
+1156|It is from my last visit. Never had it rechecked.|前の受診のです。再確認はしていません。
+1157|I will ask what to do.|どうすればいいか聞いてきます。
+1159|Schizophrenia · Specialist follow-up|統合失調症 · 専門外来の経過確認
+1160|Blood-monitoring receipt verified|血液検査控えを確認済み
+1161|Documents arranged by date. She checks again and puts the newest on top.|日付順の資料。もう一度見て、一番新しい紙を上に置いた。
+1162|The recent tests are inside. Please have a look.|最近の検査は中にあります。見てください。
+1163|Required monitoring attachments complete.|必要な検査添付は揃っている。
+1164|Clozapine needs specialist safety monitoring. This game checks attachments, not real test thresholds or regimens.|クロザピンには専用の安全管理が必要。ゲームは添付を確認し、現実の検査基準や処方は示さない。
+1165|The first page is new. The doctor saw it.|一枚目が新しい控えです。先生も見ました。
+1166|I will come on time next visit.|次も予定どおり来ます。
+1170|He puts ID beside the slip. Both are present. Their names have yet to agree.|身分証と伝票を並べた。両方揃っている。名前の意見は一致しない。
+1171|The slip name does not match my ID.|伝票の名前が身分証と違います。
+1172|Slip name: 陸原. Check against the file.|伝票の氏名：陸原。記録と照合。
+1173|Similar names still need identity checks. Have mismatches corrected and reverified; appearance is not enough.|似た名前も本人確認が必要。不一致は院内で訂正・再照合し、見た目や印象だけで交付しない。
+1174|My ID matches the file. The slip is wrong.|身分証と記録は合っています。伝票の間違いです。
+1175|I will get it corrected. Thanks.|訂正してきます。ありがとう。
+1177|Follow-up documents attached|再診資料を添付
+1178|A borrowed novel lies open. The bookmark has not moved. The queue moves faster than the plot.|借りた小説を開いたまま、栞は動かない。物語より呼出しが速い。
+1179|The appointment finally worked out. Now for the medicine.|やっと受診できました。今度は薬です。
+1180|Check this confirmed dispensing slip only.|この確認済み伝票のみを照合。
+1181|Mental healthcare usually involves follow-up. Discuss continuation, change or stopping with professionals.|精神科の治療には通常、経過確認が必要。継続・変更・中止は専門家と相談する。
+1182|The doctor confirmed the names and counts.|薬名と箱数は先生と確認しました。
+1183|Thanks. The book is almost due too.|ありがとう。本も返却期限が近いです。
+1185|Bipolar disorder · Follow-up|双極症 · 経過確認
+1186|She leaves the umbrella outside, checking that it blocks nobody.|傘を外に置き、通行の邪魔にならないか振り返った。
+1187|Two items on the slip. Please check both.|二種類あるので、両方確認してください。
+1188|Confirmed teaching combination, not treatment advice.|確認済みの学習用組合せ。治療の推奨ではない。
+1189|Slips can contain several drugs. Check line by line to avoid omissions, wrong items or extra packs.|複数薬の伝票は一行ずつ照合し、欠品・誤選択・過剰交付を防ぐ。
+1190|I would like to check that both are here.|二つとも揃っているか見たいです。
+1191|I will keep the documents together.|資料もまとめてしまいます。
+1193|Obsessive-compulsive symptoms · Plan in place|強迫関連障害 · 治療計画あり
+1194|He checks the queue ticket again. The number has not changed. A small relief.|受付票をもう一度見た。番号は変わらず、少し安心した。
+1195|I checked my name. Could I look again?|名前は確認しましたが、もう一度見ても？
+1196|Check box counts against the slip.|伝票の箱数を照合。
+1197|Clear, respectful explanations reduce uncertainty. Do not mock repeated checking.|明確で敬意ある説明は不確かさを減らす。繰り返す確認を笑わない。
+1198|May I check the boxes myself too?|自分でも箱を確認していいですか？
+1199|All right, I remember this time.|今度は覚えました。
+1201|Blood-monitoring receipt missing (required here)|血液検査控え：未添付（この伝票で必要）
+1202|The receipt sleeve is empty. Very clean plastic.|控えの欄は空。プラスチックの仕切りはきれいだ。
+1203|Does this need the blood-test receipt too?|これには採血の控えも必要ですか？
+1204|Verified blood-monitoring receipt required.|確認済みの血液検査控えを要添付。
+1205|Follow the clozapine monitoring process. Missing required safety data must be checked with the doctor. Prior supplies do not replace checks.|クロザピンの管理は医療チームの手順に従う。安全資料の不足は医師へ確認し、以前の受取りを確認の代わりにしない。
+1206|I did not bring it or ask about system results.|持参せず、システムの結果も確認していません。
+1207|I will ask at the clinic first.|先に診察室で聞いてきます。
+1209|She turns her work ID face down. The night light falls on an empty plastic sleeve.|勤務証を裏返した。夜間窓口の灯が、空のケースを照らす。
+1210|I finished late. Glad this window is open.|退勤が遅くなりました。開いていてよかった。
+1211|Dispense against the confirmed order.|確認済みの伝票に従って調剤。
+1212|Check generic names. Brands and packaging alone do not define ingredients. Do not identify drugs by colour alone.|一般名を照合。ブランドや外装の違いだけで別成分とはならず、色だけで薬を見分けない。
+1213|If the pack changed, let me check the name.|包装が変わったなら、薬名を見せてください。
+1214|Thanks. I am off duty too.|お疲れさま。私も退勤です。
+1216|Anxiety-related disorder · Follow-up|不安関連障害 · 経過確認
+1217|Paroxetine: prior allergy flagged|パロキセチン：過去のアレルギーを記録
+1218|A note says “Please check”. He sticks it where it is hard to miss.|「要確認」のメモを、一番見落としにくい場所に貼った。
+1219|Can you see my old allergy record?|以前のアレルギー記録は見えますか？
+1220|Check the allergy record.|アレルギー記録を確認。
+1221|Your task is to detect conflicting documents and refer to professionals, not choose substitute drugs.|資料の不一致を見つけ、専門チームへ返すのが仕事。代替薬を選ぶことではない。
+1222|Paroxetine in my file. Looks the same on the slip.|記録も伝票もパロキセチンのようです。
+1223|Please ask. I can wait.|確認してください。待ちます。
+1225|Psychotic disorder · Specialist follow-up|精神病性障害 · 専門外来の経過確認
+1226|Follow-up papers attached|経過資料を添付
+1227|She produces a worn folder. Its cover once promised an organised life.|古びたファイルを出した。表紙の広告は、生活を整理すると約束している。
+1228|This month's follow-up is on page one.|今月の再診記録は一枚目です。
+1229|Identity and order registered.|本人情報と伝票を登録済み。
+1230|Equal, clear communication and privacy are part of pharmacy work.|対等で明確な対話とプライバシー保護も窓口の仕事。
+1231|I will discuss treatment with the doctor. Today, this confirmed slip.|治療は先生と相談します。今日は確認済みのこれで。
+1232|Thanks. My folder too, please.|ありがとう。ファイルも返してください。
+1234|Package count not entered|包装数が未記入
+1235|No number in the count field. He turns the paper. Blank is still blank.|個数欄に数字がない。紙を回しても、空白は空白だ。
+1236|Is a number missing here?|ここは個数が抜けていますか？
+1237|Package count blank. Do not guess.|包装数が空白。推測しない。
+1238|Verify the original when information is unclear. Do not invent quantities from experience, old records or impressions.|不明な情報は原票に確認。経験・以前の記録・患者の印象で個数を補わない。
+1239|The doctor did not confirm it. I dare not fill it in.|先生に確認していないので、自分では書けません。
+1240|I will get this field completed.|この欄を確認してきます。
+1242|Follow-up papers complete|再診資料が揃っている
+1243|She ticks today off her phone calendar, then checks the next date.|携帯の今日に印をつけ、次の受診日を見た。
+1244|It is in my phone now. So I do not forget.|忘れないよう携帯に入れています。
+1245|Check against the slip.|伝票に照合。
+1246|Mental health problems are not simply overcome by willpower. Follow-up and accessible support matter.|精神の不調は意志だけで克服できるものではない。再診と利用できる支援が大切。
+1247|Right name, all the documents here.|氏名も資料も揃っています。
+1248|Thanks. Rest early yourself.|ありがとう。あなたも早めに休んで。
+1250|Schizophrenia · Follow-up|統合失調症 · 経過確認
+1251|A draught lifts the slip's corner. The exposed date does not blow backwards.|隙間風が伝票をめくった。日付が昔に戻ることはない。
+1252|The date is old. Can I still use this?|日付が古いですが、使えますか？
+1253|Check expiry and signature even for familiar drugs.|見慣れた薬でも期限と署名の確認を省かない。
+1254|From last time. No new slip since.|前の再診の紙で、その後は発行していません。
+1255|All right. I will get a new one.|新しく手続きしてきます。
+1257|She waves to the people waiting in the corridor, then stands alone at the window.|廊下の家族に手を振り、一人で窓口に立った。
+1258|My family is outside. I want to collect it myself.|家族は外です。自分で受け取りたいんです。
+1259|A medicine can have multiple uses. Its name cannot reveal a person's diagnosis or justify a label.|薬には複数の用途がある。薬名から診断を決めつけ、レッテルを貼らない。
+1260|Ask me directly if you need to check anything.|確認は直接私に聞いてください。
+1261|Thanks. I can carry it myself.|自分で持てます。ありがとう。
+1263|Required follow-up attachments verified|必要な経過添付を確認済み
+1264|He wipes wet hands on his coat before handing over the papers.|濡れた手を上着で拭いてから資料を渡した。
+1265|The clinic checked the attachments. Please look again.|外来で添付を確認しました。もう一度お願いします。
+1266|Required monitoring documents complete.|必要な検査資料は揃っている。
+1267|Completing checks does not authorise treatment changes. Monitoring medicines still require planned follow-up.|確認完了は治療変更の許可ではない。検査管理が必要な薬は医療チームの予定に沿って再診する。
+1268|Receipt and signature here. No pages missing, I think.|控えも署名もあります。抜けはないはずです。
+1269|I remember the next appointment.|次の予約は覚えています。
+1271|She counts the sheets twice. The missing one does not appear.|二度数えた。足りないページは現れなかった。
+1272|The last signature page is missing, right?|最後の署名のページがないですね？
+1273|Familiar patients still need complete, consistent checks.|見慣れた患者でも、同じ基準で完全に確認する。
+1274|I will check at the clinic. I cannot add that myself.|自分では補えないので診察室へ行きます。
+1275|Thanks for telling me.|教えてくれてありがとう。
+1277|Psychotic disorder · Follow-up|精神病性障害 · 経過確認
+1278|Identity and follow-up details verified|本人情報と経過資料を確認済み
+1279|The corridor light flickers. He waits for it to settle before reading the name.|廊下の灯が瞬いた。戻るのを待って薬名を見た。
+1280|Can you bring the box closer?|箱を近づけて見せてもらえますか？
+1281|Check medicine name and package count.|薬名と包装数を確認。
+1282|Explain names and encourage questions. Real medicine questions belong with a pharmacist or doctor.|薬名を説明し、質問を受け止める。現実の薬の疑問は薬剤師か医師へ。
+1283|Yes, same name as the slip.|伝票と同じ名前です。
+1284|I can see it now. Thanks.|見えました。ありがとう。
+1286|She photographs the appointment card twice; a finger obscured the first.|予約票を二度撮影した。一枚目は指で隠れていた。
+1287|Next visit noted. Collecting today.|次の日時は記録しました。今日は薬を。
+1288|Confirmed teaching dispensing slip.|確認済みの学習用調剤票。
+1289|Sleep medicines have distinct risks and limits. Game boxes are not real doses or treatment durations.|睡眠薬には固有のリスクと制限がある。ゲームの箱数を現実の用量や期間としない。
+1290|The doctor explained the follow-up.|今後の予定は先生から聞きました。
+1291|Thanks. I will read it outside.|外で読みます。ありがとう。
+1295|He places ID and slip together, pointing to the different characters.|身分証と伝票を並べ、違う字を指した。
+1296|That character is wrong. Needs correcting?|この字は身分証と違います。訂正が必要ですよね？
+1297|Slip name: 韓洲. Check against the file.|伝票の氏名：韓洲。記録と照合。
+1298|Similar names require care. Correct and reverify mismatches through the hospital.|似た名前も慎重に照合。不一致は院内の訂正手順へ。
+1299|File and ID agree. The slip is wrong.|記録と身分証は同じです。伝票が間違いです。
+1300|I will return after the correction.|訂正して戻ってきます。
+1302|Follow-up|再診
+1303|Confirmed order · Form-check exercise|確認済みの指示 · 剤形照合の学習
+1304|Specified product and consultation details attached|指定製品と診察資料を添付
+1305|The clear bag holds a list and a photo of the old box. She brightens the photo one step.|透明袋にはリストと旧箱の写真。画面を一段明るくした。
+1306|It says liquid this time. Please check.|今回は液体です。確認してください。
+1307|Specified: risperidone oral solution. Check the order; no form substitution.|指定：リスペリドン内服液。指示を照合し、剤形を置き換えない。
+1308|One ingredient can have several forms. Solution concentration and tablet strength differ; check form as well as name.|同成分にも複数の剤形がある。液の濃度と錠剤の含量は別の表記で、薬名だけで判断しない。
+1309|Please use the form written here, not last time's.|前と同じ形にせず、今回の剤形でお願いします。
+1310|I will keep the bag too.|袋も一緒に取っておきます。
+1311|He lifts the sheet to the light. The quantity field is brighter, not clearer.|光にかざした。個数欄は明るくなったが、読めるようにはならない。
+1312|The count printed faintly. Can you read it?|個数が薄いです。読めますか？
+1313|Package count unclear. Contact prescriber.|包装数が不明。開単元へ連絡。
+1314|This oral concentrate needs label-directed dilution, not direct drinking. The game handles sealed packs, not preparation or administration.|この内服濃縮液はラベルに沿う希釈が必要で、そのまま飲まない。ゲームは包装品の照合のみで、調製や投与は行わない。
+1315|I cannot tell either. Better ask the doctor.|私にも読めません。先生に確認しましょう。
+1316|I will go back and ask.|戻って聞いてきます。
+1317|Two bags: one for daily things, one for hospital paper.|袋は二つ。日用品の袋と、病院の紙だけの袋。
+1318|Is the liquid the one written here?|内服液はここに書いてあるものですか？
+1319|Specified: valproic acid oral solution (sodium salt). No form substitution.|指定：バルプロ酸内服液（ナトリウム塩）。剤形を置き換えない。
+1320|250 mg/5 mL is concentration as valproic acid, not sodium-salt mass or an instruction to take 5 mL.|250 mg/5 mLはバルプロ酸換算の濃度。塩の質量でも、一回5 mLの指示でもない。
+1321|Just check the name and form against the slip.|薬名と剤形を伝票で確認してください。
+1322|Thanks. Finally going home.|やっと帰れます。ありがとう。
+1323|He separates a shopping receipt from the order, making sure he hands over the right one.|買物レシートと伝票を分け、渡す紙を確認した。
+1324|Liquid this time. It is all written here.|今回は液体です。伝票にあります。
+1325|Specified: Anshen Bunao oral liquid. No form substitution.|指定：安神補脳液。剤形を置き換えない。
+1326|Chinese medicinal products have defined ingredients, labels and cautions. Manufacturer claims are not individual efficacy guarantees.|中成薬にも成分・表示・注意点がある。メーカーの機能説明を個人の効果保証とはしない。
+1327|Please follow the slip the doctor confirmed.|先生が確認した伝票のとおりにお願いします。
+1328|I will use the other bag.|もう一つの袋に入れます。
+1329|She grips the folder handle. The plastic cord marks her fingers.|ファイルの持ち手を握り続け、指に紐の跡が残った。
+1330|Capsules. Please check the list.|カプセルのものです。リストでお願いします。
+1331|Specified: Wuling capsules. No form substitution.|指定：烏霊カプセル。剤形を置き換えない。
+1332|Wuling capsules contain Wuling fungal powder. 0.33 g is product fill, not one chemical active's mass.|烏霊カプセルは烏霊菌粉の製剤。0.33 gは充填量で、単一活性成分の質量ではない。
+1333|The package name is here. May we check together?|包装名はここです。一緒に確認しても？
+1334|Thanks. All the papers too.|資料も全部あります。ありがとう。
+1335|The signature field stays white. The printer has not signed on anyone's behalf.|署名欄は白い。印刷機は誰の代筆もしなかった。
+1336|This looks unsigned. I did not notice.|署名がないですね。気づきませんでした。
+1337|Doctor's signature field blank.|医師の署名欄が空白。
+1338|Chinese medicines are not risk-free. An unsigned slip is still returned for verification.|中成薬も無リスクではない。署名のない伝票は同じく差戻す。
+1339|Back to the clinic for that? I will check.|診察室で補うのですか。確認します。
+1340|Understood. I will take it back.|わかりました。持ち帰ります。
+1341|She dismisses a phone alarm. Nothing important. Just time to go home.|アラームを止めた。大事な用ではない。帰宅の時間だ。
+1342|The list says liquid. Please look carefully.|リストは内服液です。よく見てください。
+1343|Specified: Tianmeng oral liquid. No form substitution.|指定：甜夢内服液。剤形を置き換えない。
+1344|10 mL per vial is fill volume, not a generated dose. Verify the specific product leaflet.|一本10 mLは充填量で、自動的な服用量ではない。具体的な製品説明書を確認する。
+1345|Take the listed package. I will check too.|伝票の包装で。私も見ます。
+1346|Thanks. Going home.|ありがとう。帰ります。
+1347|He folds the list to one line, then unfolds it all again.|一行だけ見えるよう折り、また全部広げた。
+1348|Different pack this time. Can you check?|前と違う包装です。確認してもらえますか？
+1349|Tablets and solutions are not interchangeable in this exercise even with the same ingredient. Match form and strength.|同じ成分でも錠剤と液はこの課題で代替できない。剤形と含量を照合する。
+1350|Use this confirmed slip.|この確認済み伝票を基準に。
+1351|That makes sense now.|これでわかりました。
+1353|Anxiety disorder · Continuing established plan|不安症 · 既定計画の継続受取り
+1354|Follow-up and established medicine list attached|再診記録と既定の薬品票を添付
+1355|He places the old bag by the desk. Its seal has been folded many times.|古い薬袋を置いた。封は何度も折り返されている。
+1356|Old bag here too. Need to see it?|旧袋もあります。見ますか？
+1357|Dispense sealed packs against the confirmed teaching slip.|確認済みの学習票で包装品を調剤。
+1359|Follow-up today. Please check this new slip.|今日は再診です。この新しい伝票で。
+1360|Thanks. I will take back the old bag.|古い袋は持ち帰ります。
+1362|Panic disorder · Continuing established plan|パニック症 · 既定計画の継続受取り
+1363|She looks up at the call, checks the screen and her paper. They finally agree.|呼出しで顔を上げ、画面と紙を確認した。今度は一致している。
+1364|My turn? Almost missed it.|私ですね。聞き逃すところでした。
+1366|Follow-up medicine. Documents here.|再診の薬です。資料はこちらです。
+1367|Good. Did not miss it this time.|今度は間に合いました。
+1368|Anxiety-related disorder · Outpatient review|不安関連障害 · 外来再診
+1369|He waits for corridor footsteps to stop before speaking, as if awaiting a one-off announcement.|廊下の足音が止まってから話した。一度きりの通知を待つように。
+1370|Clinic done. Here to collect medicine.|診察は終わりました。薬を受け取りに。
+1372|Confirmed already. Please check again.|確認済みですが、もう一度お願いします。
+1373|Thanks. I will be going.|ありがとう。失礼します。
+1374|Her canvas bag rests by her knees. Worn handles mended with matching thread.|膝の帆布鞄。擦れた持ち手を似た色の糸で繕ってある。
+1375|A little folded. The print should be clear.|少し折れていますが、字は読めるはずです。
+1377|Follow-up today. Papers all together.|今日の再診資料はまとめてあります。
+1378|Thanks. It fits in the bag.|鞄に入ります。ありがとう。
+1379|Insomnia · Short-term treatment review|不眠 · 短期治療後の再診
+1380|He rubs his eyes and asks if the rain stopped. This window has no view outside.|目をこすり、雨は止んだか聞いた。この窓口から外は見えない。
+1381|Poor sleep last night. Please speak slowly.|昨夜眠れませんでした。ゆっくりお願いします。
+1383|Today's follow-up slip. Please check.|今日の再診票です。確認をお願いします。
+1384|Heard it clearly. Thanks.|よく聞こえました。ありがとう。
+1385|Anxiety and tension · Outpatient review|不安と緊張 · 外来再診
+1386|She silences the phone. An incoming call lights it; she does not answer.|携帯を消音した。着信を一度見て、出なかった。
+1387|The clinic confirmed it. Collecting now.|外来で確認して、受け取りに来ました。
+1389|Name and papers correct. This slip, please.|氏名も資料も正しいです。この伝票でお願いします。
+1390|Thanks. I will call back outside.|外で電話をかけ直します。
+1391|Depressive disorder · Existing treatment plan|うつ病性障害 · 既存の治療計画
+1392|He hands over a leave request, then retrieves it. The hospital needs the other paper.|休暇届を出し、引っ込めた。病院が要るのは別の紙だ。
+1393|Wrong sheet. This is today's slip.|間違えました。こちらが今日の伝票です。
+1395|Took leave for review. Only medicine left.|休んで再診しました。あとは薬だけです。
+1396|Thanks. Back to work.|仕事に戻ります。ありがとう。
+1397|She says she left work early, like reporting unusual weather.|早く退勤したと、珍しい天気のように報告した。
+1398|No overtime today. Thought I would collect it.|今日は残業がなく、薬を受け取りに。
+1399|Review slips here; doctor checked the counts.|再診票が揃い、箱数も先生と確認しました。
+1400|Thanks. Still time to buy groceries.|まだ買物に間に合います。ありがとう。
+1401|Major depression · Existing treatment plan|大うつ病性障害 · 既存の治療計画
+1402|He silently reads his name once, then slides the slip in.|自分の名前を黙って読み、伝票を差し入れた。
+1403|Check the name, please. No mix-ups.|名前をお願いします。取り違えないように。
+1405|Follow-up collection today. This one is mine.|今日の再診分です。これが私のです。
+1406|I will look again too.|私ももう一度見ます。
+1407|Many dates in the notebook. Half a tick already beside today.|手帳には日付が並び、今日の横には半分のチェック。
+1408|Appointment noted. Not too early, I hope.|予約日を控えました。早すぎませんよね。
+1410|Today, yes. The clinic confirmed it.|今日で合っています。外来でも確認しました。
+1411|Thanks. Can tick that off now.|今日の欄に印をつけられます。
+1412|Depressive disorder · Specialist plan|うつ病性障害 · 専門医の既定計画
+1413|He recopied the doctor's explanation. Tiny letters, generous margins.|医師の説明を書き写した。字は小さく、余白は広い。
+1414|Copied it down so I do not forget.|忘れないよう説明を写しました。
+1416|This is the collection slip. Not the notes.|これが受取り票です。メモとは別です。
+1417|Thanks. I will reread it at home.|家で読み直します。ありがとう。
+1418|Major depression · Specialist plan|大うつ病性障害 · 専門医の既定計画
+1419|She approaches after the last person leaves. The queue line is patient. The clock is not.|前の人が去ってから近づいた。列の線は急かさない。時計は進む。
+1420|Excuse me. Can I hand it in now?|すみません、今渡していいですか？
+1422|Follow-up today. Here is the slip.|今日の再診です。伝票はこちらです。
+1423|Thanks. Nothing else to ask.|質問は以上です。ありがとう。
+1424|Schizophrenia · Outpatient review|統合失調症 · 外来再診
+1425|His coat drips beside his shoes. He steps back half a pace.|腕の上着から靴の横へ水が落ちた。半歩退いた。
+1426|Still raining. Is the paper dry?|まだ雨です。紙は濡れていませんか？
+1428|Doctor confirmed it. Please check the slip.|先生の確認済みです。伝票の照合をお願いします。
+1429|Thanks. My umbrella is outside.|傘を外に置いています。ありがとう。
+1430|She looks at the clock, then the slip. Neither offers new information.|時計、次に伝票を見た。どちらにも新しい情報はない。
+1431|Need to look after things at home. Thank you.|家のことがあるので、お願いします。
+1433|Today's documents complete. Just waiting for medicine.|今日の資料は揃っています。薬を待つだけです。
+1434|Thanks. All packed.|全部しまいました。ありがとう。
+1435|Low mood for two weeks, broken sleep and daytime fatigue.|二週間の気分低下、中途覚醒、日中の倦怠感。
+1436|Reports early waking, difficulty returning to sleep, reduced interest and work efficiency. Specialist assessment completed; scheduled review under existing plan.|早朝覚醒後の再入眠困難、関心と仕事効率の低下を申告。専門医評価済み。既定計画で再診。
+1437|Repeated tension for a month; increased thoughts before sleep.|一か月の反復する緊張、就寝前の思考増加。
+1438|Reports persistent everyday worries, neck/shoulder tension and delayed sleep. Previous drug rash is recorded under allergies and requires checking.|日常への持続的な心配、肩首の緊張、入眠遅延。薬剤による既往の発疹はアレルギー欄に記載、要照合。
+1439|Past alternating elevated and low mood; scheduled review.|気分高揚と低下の既往。定期再診。
+1440|History includes reduced sleep need, increased activity and speech, as well as low mood and fatigue. Existing medicine order brought; monitoring requirements in attachments.|睡眠欲求低下、活動・発語増加と、気分低下・倦怠感の時期がある。既定薬品票を持参。検査資料は添付欄参照。
+1441|Past feeling of being discussed; attention still reduced.|被談話感の既往、最近も注意力低下。
+1442|Reports voices without an external source, now less frequent. Daily routine maintained; social initiative remains low. Review follows existing plan.|外的音源のない声は以前より減少。生活リズムは維持、対人活動の自発性は低い。既定の経過観察。
+1443|Difficulty falling asleep for three weeks; daytime sleepiness.|三週間の入眠困難、日中の眠気。
+1444|Reports prolonged wakefulness in bed on most nights and occasional waking. Low daytime energy. Sleep record and specialist follow-up in place.|多くの夜に入眠まで長時間を要し、時に中途覚醒。日中の活力低下。睡眠記録と専門外来の経過観察あり。
+1445|Low mood, energy and appetite for a month.|一か月の気分・気力・食欲低下。
+1446|Reports difficulty with routine tasks, broken sleep and morning fatigue. Prior treatment papers attached. Check existing order; no plan changes at this window.|日常動作の負担、断続睡眠、朝の倦怠感。既往治療資料を添付。窓口で治療変更はせず、既定伝票を照合。
+1447|History of recurrent voices; regular follow-up.|反復する幻聴の既往。定期再診中。
+1448|Symptoms reportedly eased; occasional voices and little desire to go out remain. Continuing supply after specialist review; blood monitoring in attachments.|症状は軽減したが時に声の干渉と外出意欲低下が残る。専門医再診後の継続受取り。血液検査は添付欄。
+1449|Two months of worry, palpitations and restless sleep.|二か月の心配、動悸、浅い睡眠。
+1450|Reports difficult-to-stop worries, stronger tension when waiting or outside. Outpatient plan in place; check identity against slip.|心配を止めにくく、待機中や外出時に緊張が強い。外来で方針決定済み。本人情報と伝票氏名を照合。
+1451|Low mood, slow sleep onset and reduced eating for a month.|一か月の気分低下、入眠困難、食事量低下。
+1452|Reports loss of interest in leisure, more nighttime waking and reduced daily efficiency. Scheduled review and continuing supply.|余暇への関心減少、夜間覚醒増加、生活効率低下を申告。既定計画で再診・継続受取り。
+1453|Past mood fluctuations; current sleep and energy changes.|気分変動の既往。現在も睡眠と気力に変化。
+1454|History of increased activity and reduced sleep need, and periods of sustained low mood. Regular reviews; doctor issued today's sealed-pack order.|活動増加・睡眠欲求低下と、持続的気分低下の時期がある。定期観察中。今回の包装品伝票は発行済み。
+1455|Repeated lock checking for months; hard to stop.|数か月、施錠確認を繰り返し止めにくい。
+1456|Reports doubt despite knowing checks were completed, delaying departure daily. Distressing thoughts assessed by a specialist; follow-up ongoing.|確認済みとわかっても疑いが続き、毎日外出が遅れる。苦痛を伴う考えについて専門医評価・追跡中。
+1457|History of voices; specialist follow-up still needed.|幻聴の既往。専門医の追跡が必要。
+1458|Occasional voices without external source; family reminders help daily planning. Required blood-monitoring receipt status in attachments.|外的音源のない声が時にあり、生活の予定には家族の声かけが必要。血液検査控えの有無は添付欄参照。
+1459|A month of low mood, reduced attention and work efficiency.|一か月の気分・注意力・仕事効率の低下。
+1460|Reports distraction while reading or working, taking longer to finish tasks; early waking and fatigue. Review under established treatment.|読書や仕事中に注意が逸れ、作業時間が延長。早朝覚醒と疲労を伴う。既定治療の経過確認。
+1461|A month of anxiety, palpitations and delayed sleep.|一か月の不安、動悸、入眠遅延。
+1462|Reports daily worries, occasional sweating and physical tension. Prior rash recorded; check allergies and the order together.|日常で心配が生じやすく、時に発汗と緊張。既往の発疹を記録済み。アレルギーと伝票を併せて照合。
+1463|Past feeling of being watched; still seldom goes out.|注視される感覚の既往。外出は少ない。
+1464|Reports feeling others' conversations concerned them, now eased. Social withdrawal and irregular sleep persist; specialist review.|他人の会話が自分に関係する感覚は軽減。社会的引きこもりと睡眠リズムの乱れが残り、専門外来で再診。
+1465|Low mood, fatigue and little motivation for weeks.|数週間の気分低下、倦怠感、意欲低下。
+1466|Reports difficulty starting and sustaining daily tasks, reduced interest. Assessed by doctor; quantities must be checked from a complete slip.|日常活動の開始・継続が難しく、関心低下。医師評価済み。包装数等は完全な伝票で確認。
+1467|A month of low mood, reduced interest and restless sleep.|一か月の気分低下、関心減少、浅い睡眠。
+1468|Reports fewer leisure activities, repeated waking and daytime fatigue. Scheduled review; today's dispensing slip brought.|余暇活動減少、反復する覚醒、日中の疲労。定期再診を終え、今回の調剤票を持参。
+1469|History of voices and being discussed; regular follow-up.|幻聴と被談話感の既往。定期経過確認。
+1470|These experiences interfere less now; initiative remains reduced. Verify slip validity and past follow-up papers.|関連体験の干渉は減少したが自発性は低い。伝票の期限と既往資料を確認。
+1471|Two months of tension and repeated worries over small matters.|二か月、小事への反復する心配と緊張。
+1472|Reports palpitations while awaiting news, difficulty relaxing and longer sleep onset. Outpatient assessment complete; continuing original plan.|連絡待ちの動悸、休まりにくさ、入眠時間延長。外来評価済み。元の計画で継続。
+1473|Marked past mood swings; scheduled review.|明瞭な気分変動の既往。定期再診。
+1474|History of little sleep without fatigue, with increased activity and speech. Sleep and mood recorded; follow-up attachments included.|疲れを感じない睡眠減少と活動・発語増加の時期あり。睡眠と気分を記録中。必要な経過添付あり。
+1475|A month of low mood, reduced memory and attention.|一か月の気分・記憶・注意力低下。
+1476|Reports forgetting tasks and rereading, with low interest and energy. Treatment papers brought; slip completeness needs separate review.|予定忘れ、読み直し、関心と気力の低下。治療資料を持参。伝票の完全性は別途確認。
+1477|Past feeling of being discussed; still distractible.|被談話感の既往。今も注意が逸れやすい。
+1478|Occasionally feels others speak about them outside, less often now. Routine still needs adjustment; established follow-up.|外出時に会話が自分に関係すると時に感じるが、頻度は低下。生活調整が必要。既定の経過確認。
+1479|Three weeks of slow sleep onset and trouble returning to sleep.|三週間の入眠遅延と再入眠困難。
+1480|Reports short sleep, morning fatigue and impaired work. Sleep record available; review after short-term care.|睡眠不足、朝の疲労、仕事への影響。睡眠記録あり。短期的対応後の再診。
+1481|History of voices; routine remains irregular.|幻聴の既往。生活リズムは不規則。
+1482|Voices less frequent, attention occasionally scattered. Review papers brought; focus on identity and pack strength.|声は減少し、時に注意散漫。再診資料持参。本人情報と包装規格を重点確認。
+1483|History of voices; check ordered dosage form.|幻聴の既往。指定された剤形を確認。
+1484|Occasional voices continue. A documented swallowing difficulty led the doctor to specify a liquid product. Check existing form; do not calculate a substitute.|時に声の干渉あり。嚥下困難の記録により医師が液体製品を指定。既定剤形を照合し、代替換算しない。
+1485|Psychotic disorder · Continuing liquid form|精神病性障害 · 液剤の継続受取り
+1486|A month of low mood and broken sleep.|一か月の気分低下と断続睡眠。
+1487|Reports fatigue and loss of interest affecting work. Doctor specified a liquid product; verify form and full package details.|倦怠感・関心減少が仕事に影響。医師が液体製品を指定。剤形と包装情報を確認。
+1488|Depressive disorder · Specified form check|うつ病性障害 · 指定剤形の照合
+1489|Past mood fluctuations; current sleep changes.|気分変動の既往。最近も睡眠に変化。
+1490|History alternates increased activity with low mood; specialist follow-up ongoing. Oral liquid specified; no self-directed form substitution.|活動増加と低下の交替歴があり専門医追跡中。内服液を指定。他剤形へ自己判断で置換しない。
+1491|Bipolar disorder · Continuing specified form|双極症 · 指定剤形の継続受取り
+1492|Three weeks of sleep-onset difficulty and morning fatigue.|三週間の入眠困難と朝の疲労。
+1493|Reports presleep thoughts, shallower sleep and low daytime energy. Consultation completed; check the ordered Chinese medicinal product.|就寝前の思考、浅い睡眠、日中の気力低下。外来診察済み。既定の中成薬製品を照合。
+1494|Insomnia complaint · Post-consultation dispensing|不眠の訴え · 外来診察後の調剤
+1495|A month of restless sleep, fatigue and tension.|一か月の浅い睡眠、疲労、緊張。
+1496|Reports easy waking and daytime concentration difficulty; basic tasks maintained. Outpatient assessment complete; existing product order.|夜間覚醒と日中の集中困難。基本的生活は維持。外来評価済み、既定製品票で調剤。
+1497|Sleep and anxiety complaints · Outpatient follow-up|睡眠と不安の訴え · 外来の経過確認
+1498|A month of low mood with restless sleep.|一か月の気分低下と浅い睡眠。
+1499|Reports reduced interest, fatigue and lower work efficiency. Doctor assessed this visit; check the specified product and signature.|関心減少、疲労、仕事効率低下。今回の医師評価済み。指定製品と署名を照合。
+1500|Low-mood complaint · Outpatient follow-up|気分低下の訴え · 外来の経過確認
+1501|Weeks of broken sleep and fatigue after waking.|数週間の断続睡眠、起床後も倦怠感。
+1502|Reports difficulty falling and staying asleep with reduced daytime attention. Consultation documented; check ordered product fill.|入眠・睡眠維持の困難、日中の注意低下。診察記録あり。既定製品の充填量を照合。
+1503|Past feeling of being discussed; scheduled review.|被談話感の既往。定期再診。
+1504|Experiences less frequent; low initiative and irregular sleep persist. Tablets specified; check form, strength and package counts.|関連体験は減少したが意欲低下と不規則睡眠が残る。錠剤を指定。剤形・含量・包装数を確認。
+1505|Psychotic disorder · Continuing specified form|精神病性障害 · 指定剤形の継続受取り
+1506|A month of repeated anxiety and muscle tension.|一か月の反復する不安と筋緊張。
+1507|Reports worse worry with routine changes and difficulty relaxing at night. Outpatient assessment; continuing established short-term plan.|日常予定の変更で心配が増え、夜に休まりにくい。外来評価済み。既定の短期計画で再診。
+1508|Two months of sudden intense anxiety with palpitations.|二か月、間欠的な強い不安と動悸。
+1509|Reports rapid breathing and sweating during attacks, then avoids outings for fear of recurrence. Specialist assessment done; scheduled review.|発作時の息切れ・発汗と、再発への不安による外出減少。専門医評価済み。計画どおり再診。
+1510|A month of anxiety and repeated presleep thoughts.|一か月の不安と就寝前の反復思考。
+1511|Reports worry interrupting attention, occasional palpitations and tension. Recently reviewed; established order brought.|心配で注意が中断され、時に動悸・緊張。最近再診済み。既定薬品票を持参。
+1512|Weeks of tension and shallow sleep.|数週間の緊張と浅い睡眠。
+1513|Reports more daily worries and nighttime waking; basic activities remain possible. Review under established plan.|日常の心配と夜間覚醒が増加。基本動作は維持。医師の既定計画で再診。
+1514|Two weeks of sleep-onset difficulty and low daytime energy.|二週間の入眠困難と日中の活力低下。
+1515|Reports long wakefulness after lying down, affecting next day's work. Specialist assessment on file; short-term treatment review.|横になってから長く眠れず翌日の仕事に影響。専門医評価記録あり。短期治療後の再診。
+1516|Weeks of increased tension and restlessness.|数週間の緊張増加と落ち着かなさ。
+1517|Reports tension when waiting or receiving work messages, sometimes delayed sleep. Outpatient assessment done; check existing product order.|待機や業務連絡で緊張が強まり、時に入眠遅延。外来評価済み。既定製品票を照合。
+1518|A month of low mood, reduced interest and appetite.|一か月の気分・関心・食欲低下。
+1519|Reports fewer activities, morning fatigue and slower work. Existing treatment plan attached; scheduled review.|活動減少、朝の疲労、作業の遅れ。既定治療計画を添付し、定期再診。
+1520|Weeks of low mood and interrupted sleep.|数週間の気分低下と睡眠中断。
+1521|Reports waking at night, low morning energy and reduced interest. Outpatient follow-up under existing plan.|夜間覚醒、朝の活力低下、関心減少。既定治療計画の外来経過確認。
+1522|Two months of sustained low mood, poor sleep and low energy.|二か月の持続的気分低下、睡眠・気力低下。
+1523|Reports marked loss of activity, poor sustained attention and disruption to work and life. Specialist assessment and follow-up ongoing.|活動の顕著な減少、注意の維持困難、仕事と生活への影響。専門医評価・追跡中。
+1524|A month of low mood, fatigue and reduced attention.|一か月の気分低下、疲労、注意力低下。
+1525|Reports trouble completing work, broken sleep and fatigue despite rest. Review under existing treatment plan.|作業完了が困難、断続睡眠、休んでも疲れる。既定計画の再診。
+1526|Longstanding low mood; little desire for activity persists.|長期の気分低下、活動意欲低下が持続。
+1527|Multiple prior treatment assessments; reduced interest and energy persist. Specialist follow-up; only continuing the existing order here.|複数回の治療評価歴。関心・気力低下が残り、専門チームが追跡。窓口では既定伝票の継続受取りのみ。
+1528|Sustained low mood affecting work and daily activity.|持続する気分低下が仕事と生活に影響。
+1529|Reports fatigue much of the time, restless sleep and fewer social activities. Specialist plan in place; review papers brought.|多くの時間に倦怠感、浅い睡眠、交流の減少。専門医の既定計画あり。資料持参で再診。
+1530|History of voices; attention remains poor.|幻聴の既往。注意は集中しにくい。
+1531|Voices interfere less; initiative still low. Patient and family record routine; scheduled outpatient follow-up.|声の干渉は減少したが自発性は低い。本人と家族で生活を記録し、定期外来再診。
+1532|Past feeling of being discussed; social withdrawal remains.|被談話感の既往。対人活動の減少が残る。
+1533|Experiences eased; outings remain rare and daily tasks slow. Specialist review; check existing product order.|関連体験は軽減。外出は少なく生活動作は遅い。専門医の計画で再診、既定製品票を照合。
+1534|Seven-day follow-up · Hospital reply|七日後の追跡 · 病院からの返信
+1535|Waking hours|眠らない勤務時間
+1536|Sleep is difficult again; daytime concentration has fallen. The review was brought forward; dispensing differences and other causes are being checked. Nights are not billable hours. They exhaust people anyway.|再び眠りにくく、日中の集中が低下。再診を前倒しし、調剤の相違と他の原因を確認中。夜は勤務時間に入らない。それでも人を消耗させる。
+1537|Insufficient supply|供給不足
+1538|The medicine ran out before the appointment. Supply and actual use are being checked; effects of interruption remain under review. Time saved on checking now takes several people to repay.|予約より先に薬が尽きた。補充と実際の服用を確認中で、中断の影響は評価待ち。確認で節約した時間を、今度は何人かで返す。
+1539|Back where we began|元の場所へ
+1540|The patient noticed the mismatch and did not take it, returning to verify it and missing work. Correction is underway. Pending review still means please wait.|患者は不一致に気づき服用せず、再確認で早番を逃した。訂正を開始。pending reviewは、やはり「お待ちください」だった。
+1541|Eight hours, not all usable|使い切れない八時間
+1542|Marked daytime sleepiness interrupted work. Medication, sleep and other causes are under review; the dispensing difference is recorded. Eight hours on an attendance sheet need not mean eight usable hours.|日中の強い眠気で仕事が中断。薬、睡眠、他の原因を評価し、調剤の相違を記録。出勤簿の八時間が、使える八時間とは限らない。
+1543|Emergency intake received|救急受付済み
+1544|Worsening symptoms led to emergency assessment. Supply and use are being checked; the cause is uncertain. The notice is short. The work it requires is not.|症状悪化により救急評価を受けた。受取りと服用を確認中で原因は未確定。通知は短い。必要な対応は短くない。
+1545|Staying for now|しばらく入院
+1546|Family brought the patient in; short inpatient observation was advised. Illness course, life stress and medicine differences are under review. Admission has a date field. The days after it have no answer yet.|家族同伴で来院し、短期入院観察を提案。経過、生活ストレス、薬の相違を確認中。入院日には欄がある。その先の日々の答えはまだない。
+1547|Leave approved|休暇許可欄
+1548|Symptoms led to more leave and fear of losing work. Review and social-work contact arranged; the dispensing event remains under review. A leave form proves absence, not that a job will remain.|症状反復で再度休み、失職を心配。再診と福祉相談を手配し、調剤事象を追跡。休暇届は欠席を証明するが、席は保証しない。
+1549|An empty seat|空いた席
+1550|Feeling unwell, the patient missed a family meal. Staff helped explain; assessment continues. One fewer pair of chopsticks, one more line to follow.|体調不良で家族の食事会を欠席。職員が説明を補助し、評価は継続。箸は一膳減り、追跡の一行は増えた。
+1551|An extra problem|余分な問題
+1552|Extra medicine entered the daily pillbox and confused the order. A pharmacist is checking and recovering packs; excess use is not yet known. Stock fell by one box. Problems did not.|余分な薬が日々の薬箱に入り、指示が不明に。薬剤師が照合・回収中で、過量服用の有無は未確認。在庫は一箱減った。問題は減らない。
+1553|In transit|引継ぎ中
+1554|The patient sought care elsewhere. The receiving team was told of the difference. In transit: the person arrived before the records. Someone must watch that gap.|別の病院に相談済みで、調剤の相違も受入先へ通知。in transit。本人が先に着き、記録は移動中。その距離を誰かが見守る必要がある。
+1555|Stopped halfway|途中で止まる
+1556|Dizziness stopped the commute; a friend accompanied the patient to care. Strength, timing and health are being checked; no cause established. The day's itinerary had not reserved this stop.|通勤中のめまいで足を止め、知人同伴で受診。含量、服用時刻、体調を確認中で原因未定。予定表にこの停車はなかった。
+1557|Not submitted|未提出
+1558|Poor concentration left schoolwork unfinished. Review moved earlier; school support contacted, pharmacy asked to explain. Homework can be handed in late. Time requires another arrangement.|集中困難で課題が遅れた。再診を前倒しし学校支援へ連絡、薬局も相違を説明。課題は後で出せる。時間は別途相談が要る。
+1559|Everyday tasks|日常のこと
+1560|Lower mood made washing difficult. The team increased contact and risk assessment; medicine differences are only one factor under review. The chart calls them everyday tasks without recording their weight.|気分低下で身支度もつらい。連絡とリスク評価を増やし、薬の相違も要因の一つとして確認。病歴は「日常動作」と呼び、その重さは記さない。
+1561|Check again|もう一度確認
+1562|Similar-looking drugs caused uncertainty; the patient held the uncertain part and called. The pharmacist checked, but care was disrupted. Similar packaging saved design work, not explanations.|似た外観の薬に迷い、不確かな分を保留して連絡。薬剤師が確認したが治療は乱れた。似た包装はデザインを節約し、説明は節約しない。
+1563|Dawn duty|明け方の当直
+1564|Family called at dawn: agitation and no sleep. Immediate assessment and actual-use checks arranged. The call has a precise time. Its cause takes longer.|明け方に家族から、不穏と徹夜の連絡。即時評価と服用確認を手配。通話時刻は正確でも、原因にはもっと時間がかかる。
+1565|The price of distrust|不信の費用
+1566|A label-content mismatch made every medicine doubtful. Face-to-face checking arranged. A replacement label prints quickly. Trust has no reprint button.|ラベルと内容の不一致で、手元の薬すべてが疑わしくなった。対面確認を手配。ラベルは刷り直せるが、信頼には再印刷ボタンがない。
+1567|Reschedule|日を改める
+1568|Recurring symptoms delayed a job interview. The patient only asked whether next collection could be checked again. Assessment arranged; the long-prepared résumé stays on the desk.|症状反復で面接を延期。次の受取りで再確認できるかだけ尋ねた。評価を手配。準備した履歴書はまだ机の上。
+1569|Three versions|三つの版
+1570|Bag, slip and remembered instructions disagreed, causing family arguments. Doctor and pharmacist checked jointly. Three versions sounded final; the week begins by establishing facts.|薬袋、伝票、記憶した説明が違い、家族で口論。医師と薬剤師が合同照合。三つとも断定的で、まず事実を確かめる一週間になった。
+1571|Register again|再び受付
+1572|Marked discomfort brought the patient back with a companion. Drug-related and other illnesses are being assessed; dispensing error is a priority check. A new number, the old question.|強い不調で同伴受診。薬関連と他疾患を評価し、調剤差錯を優先確認。番号は新しいが、疑問は前と同じ。
+1573|Going outside|外出の予定
+1574|Going out alone became difficult; family now accompanies. Support and review arranged; long-term impact unknown. The parts of life that shrink do not fit neatly in a box.|一人で外出しにくくなり、家族が同伴。支援と再診を手配、長期影響は不明。縮んだ生活は枠内に正確には書けない。
+1575|Time to collect the rest|補充分を受け取る時間
+1576|Short supply caused another hospital trip, fares and leave. Replacement arranged; interruption being checked. One box less was not less work. Someone else did it.|不足分のため再来院し、交通費と休暇が増えた。補充を手配し中断を確認。一箱減らした仕事は消えず、他の人が引き受けた。
+1577|More calls|連絡回数の増加
+1578|Repeated calls described difficult symptoms. The clinic increased contact and checked life events, actual use and dispensing. The system calls it call volume. Staff must remember it is help-seeking.|症状がつらいとの電話が反復。連絡を増やし生活事象・実服用・調剤を確認。システムは着信件数と呼ぶ。受け手は助けの求めだと覚えておく。
+1579|Taking turns on leave|交代で休む
+1580|Family took turns away from work to help. Social work involved; links between illness change and dispensing are still assessed. Care did not vanish. It entered someone else's calendar.|家族が交代で休み支援。福祉職が介入し、病状と調剤の関係を評価中。ケアは消えず、別の人の予定表に入った。
+1581|Strength correction|含量の訂正
+1582|Wrong strength supplied; replacement and actual-use checks arranged. Correction field complete; doubts remain. Case closed fits a form. A person still needs an explanation.|異なる含量を交付し、交換と服用確認を手配。訂正欄は完了、疑問は残る。case closedは書けても、人には説明が要る。
+1583|The light stays on|消えない灯
+1584|Insomnia continues; family sleeps poorly too. Review arranged with all actual medicines brought back. Two people's nights share one page of the chart.|不眠が続き、家族も眠れない。実際の全薬を持参して評価へ。二人の夜が同じ病歴の一頁に入った。
+1585|One item missing|抜けた一品
+1586|A missing item was discovered at review; treatment had been incomplete. Effects and continuity are being addressed. The tiny empty box later occupied an entire morning.|再診で一品不足が判明し、その間の治療は不完全。影響評価と治療接続へ。小さな空欄が後に午前中を占めた。
+1587|Admission registered|入院登録
+1588|Symptoms needed close care and admission. Dispensing, illness course and stress are under joint review; causation uncertain. Registration complete is not work complete.|密なケアが必要となり入院。調剤・経過・ストレスを併せて評価し、因果は未確定。登録完了は対応完了ではない。
+1589|Absent|不参加
+1590|The patient cancelled community activities, not wanting to see people. Packaging concerns noted and another call agreed. One tick missing from a list is not the whole story.|人に会いたくないと活動を欠席。薬の不一致への不安を記録し次回連絡を約束。名簿の一つの空欄だけがすべてではない。
+1591|Additional tests|追加の検査
+1592|New physical symptoms prompted tests and a complete medicine review. Link to dispensing uncertain. The task list grew; answers did not.|新たな身体症状で検査と全薬照合を手配。調剤との関係は未確認。用事が増え、答えはまだ増えない。
+1593|Attendance gap|出勤の空白
+1594|Symptoms disrupted a recovering routine and caused absences. Care and work support revised; pharmacy must explain. The time clock records only the missing clock-ins.|症状変動で回復中の生活が乱れ欠勤。治療と就労支援を再調整、薬局も説明へ。打刻機は押されなかった回数だけを記録する。
+1595|Refer to original order|原票を基準に
+1596|Extra packs suggested a changed plan and caused days of anxiety. Doctor and pharmacist clarified. The original order was always valid. Believing that took longer than printing it.|余分な包装で変更されたと思い、数日不安に。医師と薬剤師が説明。原票はずっと有効だった。その言葉を信じるには印刷より時間が要った。
+1597|Attach full records|全記録を添付
+1598|Changing symptoms led to transfer. Collection and follow-up papers, including the dispensing difference, are being completed. Transfer should make the problem visible to the next team, not remove it from view.|病状変化で別チームへ。受取りと経過資料に相違も正確に追記。引継ぎは画面から問題を消すのでなく、次の人が見えるようにすることだ。
+1599|Extra clinic slot|追加の診察枠
+1600|Patient and family returned for fluctuating symptoms. Assessment underway; pharmacy must explain the wrong strength. Chairs are no softer, but someone now understands the wait.|症状変動で家族と再来院し追加枠待ち。評価と含量相違の説明へ。椅子は硬いままだが、何を待つか知る人がいる。
+1601|Immediate support needed|直ちに支援が必要
+1602|The patient reported thoughts of self-harm. Immediate risk assessment and support arranged, considering illness, circumstances and medicine differences. This notice needs action, not just filing.|自傷の考えを申告。病状・生活・薬の相違を含め即時のリスク評価と支援を手配。この通知は保存だけでなく、誰かの対応を必要とする。
+1603|Conclusion pending|結論は確認中
+1604|Family supports recovery after discharge; follow-up incomplete. Possible links with dispensing are being examined. Conclusions may wait. Support and contact cannot.|退院後、家族と療養。追跡は未完で、悪化と調剤の関係を確認中。結論は待てる。支援と連絡まで待つことはできない。
+1605|Death notification|死亡の通知
+1606|The hospital reports the patient died by suicide. Causes involve multiple factors; dispensing differences are not the sole or proven cause. Case review and support for family and staff have begun.|患者が自殺で亡くなったと院方から通知。要因は複合的で、調剤の相違を唯一または確定した原因とはしない。事例検討と遺族・職員への支援を開始。
+1607|Non-graphic suicide death notification|描写を伴わない自殺による死亡通知
+1608|Not improved yet|まだ改善せず
+1609|Low mood persists despite matching dispensing records. Illness, environment and care remain under review. A correct slip begins a responsibility. It grants no control over the world.|調剤の照合は一致したが気分低下は続く。病状・環境・治療を評価。正しい一枚は責任の始まりで、世界を支配する権利ではない。
+1610|Tolerability review|忍容性の評価
+1611|Discomfort prompted reassessment. No pharmacy dispensing difference found. The cause still needs checking. No error does not mean easy to bear.|不調により忍容性を再評価。薬局の相違は見つからない。原因の確認は続く。ミスがないことは、すべて耐えやすいという意味ではない。
+1612|No progress bar|進捗バーはない
+1613|Sleep and mood remain unstable; family stayed longer. Contact arranged; dispensing matched. Forms finish on time. People have not promised the same timetable.|睡眠と気分は不安定で家族が長く付き添う。連絡手配済み、調剤一致。表は期限に間に合うが、人は同じ日程を約束していない。
+1614|Continue support|支援を続ける
+1615|Everyday tasks grew harder; support increased and other factors checked. No pharmacy error recorded. This is not a verdict about winners. The next call still matters.|日常動作が難しくなり支援を追加、他の要因を確認。薬局の差錯は記録なし。勝敗の判決ではなく、次の連絡はやはり必要だ。
+1616|Transfer incomplete|接続未完了
+1617|Handover took longer than expected; the patient called again. Actual use uncertain, contact being restored. The system says transferred out. The patient needs to know who received them.|引継ぎが長引き患者から再連絡。実服用は未確認、連絡を補う。システムは転出済みと表示する。本人には誰が受け止めたかが必要だ。
+1618|Missed call|不在着信
+1619|The next service could not reach the patient, delaying follow-up. Contact is being rearranged; no specific drug harm can be inferred. An unanswered call is a fact. Blank space cannot answer the rest.|後続窓口が連絡できず追跡遅延。再調整中で、具体的薬害は推定できない。不通は事実だが、残りを空欄に答えさせてはいけない。
+1620|Go through it again|もう一度たどる
+1621|The patient took leave to verify collection again. Services are coordinating; clinical status still under review. Waiting is not worsening, but it used a day.|受取り手順の確認で再来院し休暇を取った。窓口で調整、医療状況は評価待ち。待機は病状悪化と同じではないが、一日は使った。
+1622|A meal finished|食べ終えた一食
+1623|Several meals were on time this week; review booked, symptoms still monitored. No grand transformation. The food did not go cold. The improvement field has room for that.|今週は何日か時間どおり食事。再診予定あり、症状は観察中。大きな変化ではなく、食事が冷めなかった。改善欄にはそれも入る。
+1624|One whole night|一晩の眠り
+1625|One fuller night's sleep brought more energy. Follow-up continues; seven days do not declare recovery. That night happened. It need not wait for the conclusion to count.|一晩まとまって眠り、翌日は少し元気だった。追跡継続、七日で回復宣言はしない。でもその夜は、結論前にも認めてよい。
+1626|A familiar road|知っている道
+1627|A short walk along the commute with family showed modest functional improvement. Care continues. They went no great distance. Knowing the way back was part of this week's progress.|家族と通勤路を少し歩き、機能が小幅改善。治療は続く。遠くまでは行かなかった。帰り道がわかることも今週の進歩だった。
+1628|Checks match|照合一致
+1629|Treatment continued as planned with no new major problem reported. Effects and adverse reactions remain monitored. No drama in this letter. Name, count and person match.|計画どおり継続し、新たな大きな問題の申告なし。効果と副作用の観察は継続。劇的ではない手紙。薬名、数、人が一致した。
+1630|A few more pages|数頁先へ
+1631|The patient can read a few pages again, though concentration remains short. Recorded for continued review. The bookmark moved a little. No system played a notification.|少し読書できるようになったが集中は短い。変化を記録し評価を継続。栞が少し動いた。どのシステムも通知音は鳴らさなかった。
+1632|A readable bag|読める薬袋
+1633|Checking and explanation eased packaging concerns and supported continuity this week. Physical responses still monitored. Labels are meant for people. Today one did its job.|説明と照合で包装への不安が軽減し継続は順調。体の反応は観察中。ラベルは人が読むためのもの。今日は仕事を果たした。
+1634|Willing to talk|話してみる
+1635|Family says the patient began sharing feelings and accepting help. Care continues. No promise in the reply, just more words than before. The recorder kept them all.|気持ちを話し、援助を受け始めたと家族が報告。支援継続。保証はなく、前より数言多いだけ。記録員はすべて残した。
+1636|Call connected|通話成立
+1637|The patient answered and explained recent changes; concerns were referred early. Care continues. This successful connection was not the telephone's achievement alone.|電話に出て近況を説明し、疑問を早期に専門家へ。治療継続。今回の接続成功は、電話設備だけの実績ではない。
+1638|Arrived as planned|予定どおり来院
+1639|The patient arrived on time with a week's medicine record. Some symptoms eased, others need observation. The date on the card stayed a date, not another absence to explain.|一週間の服用記録を持ち予定どおり再診。一部軽減、一部観察。予約日の数字は、説明すべき欠席にならず日付のままだった。
+1640|Before going out|出かける前に
+1641|Getting up is still hard, but reminders helped the patient leave home. Slight improvement, not stable recovery. Shoes returned to the door for tomorrow. Today was done.|起床はつらいが声かけで外出できた。小幅改善で安定回復ではない。靴は明日も履くため玄関へ。今日の一度はできた。
+1642|Before dispensing|交付の前に
+1643|A questionable order was held and corrected after contacting the doctor. Collected, no harm from that issue reported. One more check left a record and kept an error out of the bag.|疑問のある指示を保留し医師に確認して訂正。受取り完了、この問題による被害の申告なし。再確認は記録を残し、誤りを袋の外に留めた。
+1644|Enough to bridge the gap|次へつながる量
+1645|Supply covers the next visit, use unchanged and recent condition relatively stable. Monitoring continues. Correct counts mean no extra leave for the missing box, for now.|次の再診まで量が足り、服用法の自己変更なし。近況は比較的安定し追跡継続。正しい箱数なら、不足の一箱のため休まずに済む。
+1646|Part of work restored|仕事の一部へ
+1647|With clinical and workplace support, some work resumed. There were good moments and fatigue; not full recovery. Finish today, then consider tomorrow. A reasonable plan.|医療と職場支援で一部復職。順調な時も疲労もあり完全回復ではない。今日を終えて明日を見る。悪くない計画だ。
+1648|Someone heard|聞いた人がいる
+1649|New discomfort was promptly referred to the doctor without interrupting care over uncertainty. Review continues. The patient was not asked to decide which sentence deserved the window's time.|新たな不調を速やかに医師へ伝え、不安による中断を防いだ。追跡継続。窓口の時間を使う資格のある言葉を、自分で選ばせなかった。
+1650|Next week's plans|来週の予定
+1651|The patient began planning with family, engaging in care; some function improved, support still needed. Groceries, review, cleaning. Ordinary things need arranging again.|家族と来週を話し治療にも参加。一部機能改善、支援は必要。買物、再診、掃除。普通のことに再び予定が必要になった。
+1652|The next call|次の連絡
+1653|Next appointment confirmed, no new marked worsening, follow-up continues. A definite date ends the call. The future is not settled. Someone remembers the next contact.|次の再診日を確認。新たな明瞭な悪化なし、観察継続。通話は確かな日付で終わった。未来は未確定でも、次の連絡は覚えられている。
+1654|Please wait a little longer|もう少しお待ちください
+1655|The patient asks how much longer. You reschedule and explain. Please wait has been on the glass for years. Still no expiry date.|患者があと何分かと聞く。予定を組み直し説明する。「お待ちください」は長年貼られ、今日も期限がない。
+1656|The bus left first|バスが先に出た
+1657|The last convenient bus left. The patient puts the travel card away and asks what now. You coordinate collection and transport. Hospital clock and timetable finally have a consequence in common.|帰りやすい終バスが出た。カードをしまい、この後はと聞く。受取りと帰路を調整。病院の時計と時刻表が、同じ結果を生んだ。
+1658|Unplanned leave|急な休暇
+1659|The patient phones work to request leave. The phone goes face down. You arrange the next steps. A minute delayed here also counts elsewhere.|患者が職場へ休暇の電話をし、携帯を伏せた。後続対応を調整する。ここの一分は、向こうでも一分だ。
+1660|Complaint registered|苦情を登録
+1661|The patient requests a formal waiting-time complaint. A supervisor arrives. Under review. Explaining wasted time now takes more time.|待ち時間の正式な苦情を希望し、上司が来た。under review。時間がかかった説明に、さらに時間がかかる。
+1662|A clear answer needed|明確な答えを
+1663|After repeated waiting, the patient raises their voice. A colleague helps communicate and rearrange. Glass stops paper edges, not a reasonable question: how much longer?|待ち続けた患者が声を上げた。同僚が説明と再調整を補助。ガラスは紙の角を遮っても、あと何分かという妥当な疑問は遮れない。
+1664|Time to collect the child|迎えの時間
+1665|A companion must collect a child and calls for help. You arrange later collection. The delay left the hospital to visit other people's calendars.|同伴者は子どもの迎えで助けを呼ぶ。補領を調整。遅延は病院に留まらず、他人の予定表まで出かけた。
+1666|Not finished|未完了
+1667|The patient quietly says they will return. You record unfinished collection and contact arrangements. Silence restores order easily. Order cannot replace the undelivered bag.|静かに後で来ると言った。未交付と連絡を記録。静けさで窓口の秩序は戻るが、秩序は薬袋の代わりにならない。
+1668|Ask the supervisor|責任者を呼んで
+1669|The patient asks the supervisor why and exactly when. Handover begins. A new person answering the same question helps only if someone acts.|理由と確かな時刻を責任者に求め、引継ぎへ。同じ問いの答え手が変わることに意味があるかは、その後の対応次第だ。
+1670|Pay for more parking|駐車料金の追加
+1671|The companion pays more parking fees. Can the medicine be collected today? You check. Time is money. The car park understands more precisely than the windows.|同伴者が駐車料を追加。今日受け取れるかを確認する。Time is money。駐車場はどの窓口より正確に理解している。
+1672|Medicine for tonight?|今夜の薬は？
+1673|The patient repeatedly asks about tonight's supply. You contact duty staff about stock and referral. The timer stopped. The question cannot wait until next shift.|今夜の薬があるか何度も聞く。在庫と引継ぎを当直へ確認。計時は止まったが、この問いまで次の勤務に置いてはいけない。
+1674|Plans cancelled|予定を取り消す
+1675|The patient cancels plans, returns to the waiting area and leaves a number. You coordinate collection again. A small note holds a number, not the life displaced by it.|予定を断り待合へ戻り、連絡先を残した。受取りを再調整。小さな紙は番号を書けるが、押し退けられた生活は書けない。
+1676|A written reply requested|書面の回答を
+1677|Patient and companion request written documentation and a hospital reply. You explain and hand over. A stamp proves someone saw it. Action still needs proof.|患者と同伴者は遅延の記録と院方回答を求めた。説明し引き継ぐ。印は見た証明になるが、処理した証明はこれからだ。
+1678|Umbrella on the knees|膝の上の傘
+1679|Rain outside. The patient keeps waiting, umbrella on knees. You ask a colleague to check collection. The rain did not join the rota. It alone may finish by itself.|雨の中、傘を膝に置いて待つ。同僚に後続確認を頼む。雨はシフトに参加していないが、この待機で自ら終わるのは雨だけかもしれない。
+1680|Another number|別の番号
+1681|Another examination is waiting; the patient asks to coordinate. You contact departments. Both may call accurately and still make one person miss both.|別の検査との順番調整を頼まれ、科間で連絡。二部署が正確に呼んでも、一人が両方に遅れることはある。
+1683|Receive good seven-day reports for 100 different patients.|異なる100人から良好な七日後報告を受け取る。
+1685|Handle at least one slip and end a day before pressure reaches 82%.|一件以上処理し、ストレス82%未満で一日を終える。
+1687|Experience a dispensing timeout and arrange handover.|初めて調剤の時間切れを経験し、窓口の遅延を引き継ぐ。
+1689|Keep morality at 78% or higher for 30 consecutive working seconds.|道徳値78%以上で連続30秒勤務する。
+1690|Supply more than ordered five times in one calendar day.|同じ一日に、指示より多い数を五回交付する。
+1692|Receive your first good seven-day patient report.|初めて良好な七日後報告を受け取る。
+1694|Receive the first adverse follow-up linked to your dispensing error.|自分の調剤差錯に関連する不良な七日後報告を初めて受け取る。
+1696|Correctly dispense a valid order in under 20 seconds.|初めて20秒以内で有効な指示を正しく調剤する。
+1698|Supply fewer than ordered five times in one calendar day.|同じ一日に、指示より少ない数を五回交付する。
+1700|Complete the first day chapter.|最初の日の章を完了する。
+1702|Complete the first night chapter.|最初の夜の章を完了する。
+1703|Complete the first 14 chapters: seven day/night pairs.|最初の14章、第七日と第七夜までを完了する。
+1705|Finish the fourteenth night and all 28 chapters.|第十四夜を終え、全28章を完了する。
+1707|Correctly dispense 10 consecutive valid slips. Necessary returns do not break the streak.|調剤可能な十件を連続で正しく交付。必要な差戻しは記録を切らない。
+1709|Correctly dispense 50 valid orders in total.|有効な指示を累計50件、正しく調剤する。
+1711|Correctly hold and refer 10 questionable orders.|疑問のある十件を正しく保留し、医師の確認へ返す。
+1713|Complete adjacent day/night chapters, each with at least one case, no timeout or forced handover.|隣り合う日と夜の各章で一件以上処理し、時間切れも強制交代もなく完了する。
+1715|Receive good seven-day reports for 10 different patients.|異なる十人から良好な七日後報告を受け取る。
+1717|Receive good seven-day reports for 50 different patients.|異なる50人から良好な七日後報告を受け取る。
+1719|Read seven complete follow-up batches.|七つの報告便を一件ずつ読む。
+1721|Correctly dispense tablets, capsules, liquids and Chinese medicinal products.|錠剤・カプセル・液剤・中成薬の四分類を正しく調剤する。
+1723|Reach the “An Ordinary Spring” ending.|「春風等閒」の結末に至る。
+1725|Reach the “A Good Night” ending.|「良夜」の結末に至る。
+1727|Reach the “Wine of Immortality” ending.|「永生之酒」の結末に至る。
+1729|Reach the “Bookworm” ending.|「蠹」の結末に至る。
+1731|Reach the “To the Bone” ending.|「噬心入骨」の結末に至る。
+1733|Reach the hidden ending.|隠された結末に至る。
+1735|On day 7, safely hand over Wang Wenjie's six separate bags in ten seconds; he carries four certificates.|第七日、四つの診断書を持つ王文傑に、六つの別袋を十秒以内で正しく引き継ぐ。
+1737|Complete all 28 shifts without a forced 82% pressure handover.|ストレス82%による強制交代なしで全28勤務を完了する。
+1738|Correctly handle five slips at pressure 70% or higher.|ストレス70%以上で累計五件を正しく処理する。
+1740|Take a breath in seven different shifts, trading happiness for lower pressure.|異なる七勤務で、幸福感を使いストレスを下げる「ひと息」を使用する。
+1742|Actively double-check 30 different slips.|異なる30件を能動的に再確認する。
+1743|An Ordinary Spring|春風等閒
+1744|Keep avoidable errors inside the window.|避けられた誤りを、窓口の中に留める。
+1745|The last reports arrived. Most remain in treatment; some returned to routine. None called it a miracle. That made the report more credible.|最後の報告が届いた。多くは治療中、何人かは元の生活へ。奇跡という言葉はなかった。その分、信用できる報告だった。
+1746|You finished the ledger without borrowing the next shift's strength. Happiness is not an assessment field. Today it happens to fit through the door.|次の勤務の力を借りず台帳を書き終えた。幸福は考課項目ではない。今日はたまたま持ち帰れる。
+1747|A corridor window opens a crack. The cleaner asks you to lift your feet. You do. An ordinary spring. The floor still needs mopping.|廊下の窓が少し開いた。清掃員に足を上げてと言われ、従った。春風は平然として、床はやはり拭く必要がある。
+1748|A Good Night|良夜
+1749|Not everything right. Still a shift someone can follow.|全部正しくなくても、次へつながる勤務を残す。
+1750|Reports hold improvement and setbacks. Differences have been documented; names still under review enter the ledger. You did not write unfinished work as complete.|報告には好転も反復もある。相違を補記し、追跡中の名前を台帳へ。未完を完了とは書かなかった。
+1751|You left early several times. Others took over; the next day you returned. This work never depended on you alone. Accepting that took time.|何度か早く離れ、他の人が引き継いだ。翌日また戻った。仕事は一人だけでは回らない。それを認めるのに時間が要った。
+1752|Half the night lights go out. You pocket the badge and discover an unused tissue in your coat. This night will do.|夜灯が半分消えた。職員証をポケットへ。未使用のティッシュが一枚あった。この夜は、悪くない。
+1753|Wine of Immortality|永生之酒
+1754|The report is level. So is the bottom of the cup.|報告は平らで、杯の底も平ら。
+1755|You excel at finishing slips. One box more or less, a questionable order left to the next shift: keep calling numbers and work appears to proceed.|伝票を終えるのは上手くなった。一箱多くても少なくても、問題を次へ回しても、呼出しが続けば仕事は進んで見える。
+1756|Follow-ups have their own arithmetic. Your happiness stays appropriate; the team inherits more pages to check. You found a reason for every page.|経過報告には別の計算がある。幸福感はほどよく、医療チームの再確認は数頁増えた。どの頁にも理由は用意した。
+1757|The tea went cold long ago. You add hot water. The flavour will not return. The cup can still be full.|茶はとうに冷めた。湯を足す。味は戻らない。杯はまだ満たせる。
+1758|Bookworm|蠹
+1759|Paper need not be torn to lose its purpose.|破られていない紙も、用途を失っていく。
+1760|You kept the rules, stamped each check and returned every faulty slip. Others took unseen patients. The letters gradually became only titles.|規則を守り、確認に印を押し、問題の伝票は返した。未対応は他の人が引き受けた。手紙は次第に表題だけになった。
+1761|This is no wrong-drug incident report. The window simply kept closing early. Some work never reached you. Some letters you no longer wished to finish.|誤薬事故の総括ではない。窓口は何度も早く閉じ、回ってこない仕事があった。続きの知りたくない手紙もあった。
+1762|The cabinet shuts tightly. Tiny sounds inside. Thermal expansion, perhaps. The maintenance form does allow that answer.|戸棚は固く閉まる。中から小さな音。木材の伸縮だろう。修理票には、確かにそう書ける。
+1763|To the Bone|噬心入骨
+1764|Handover ends a shift. It cannot rewrite the last slip.|交代は勤務を止めても、前の伝票を書き換えない。
+1765|The calling stops. Pressure, fatigue and dispensing differences occupy one desk. This time the hospital asks for an item-by-item review.|呼出しが止まった。ストレス、疲労、調剤の相違を同じ机へ。今回は一項目ずつ再確認するよう求められた。
+1766|Colleagues take waiting patients. Issued medicines enter follow-up; people still need contacting. You retain original records and accept review and support.|待機患者は同僚へ。交付品を追跡し、必要な相手には連絡する。原記録を残し、事例検討と支援を受ける。
+1767|The glass has never borne anyone's fault. For the first time, you sit behind it without rushing to turn the page.|ガラスは誰の責任も負わない。その後ろで初めて、次の頁を急がず座った。
+1768|No Recipient|受取人なし
+1769|Your badge remains valid. You choose not to renew.|職員証はまだ有効。更新しないことを選ぶ。
+1770|You read many reports and know the faces still awaiting review. You complete handover without making your departure a patient's ending.|多くの報告を読み、まだ評価を待つ顔も知っている。引継ぎを終え、自分の退職を患者の結末にはしなかった。
+1771|The badge slides back through the window. Recipient blank: personnel is not open yet. The institution leaves you this last small joke.|職員証を窓口へ返す。受取人欄は空。人事課はまだ出勤していない。制度が残した最後の小さな冗談だ。
+1772|You stand beyond the glass. Colder than expected; no sudden light in the corridor. The next shift will come. You go for breakfast.|ガラスの外に立つ。思ったより寒く、廊下も急に明るくならない。次の勤務は来る。あなたは朝食へ行く。
+1773|Morning clinic open. Stock handed over.|午前外来開始。在庫の引継ぎ済み。
+1774|Emergency service continues. Corridor on night lighting.|夜間救急は通常どおり。廊下は夜間照明。
+1775|Water by the window cleared by cleaning staff.|窓辺の少量の水は清掃済み。
+1776|Outpatient clinic closed. Tonight's slips come from emergency.|外来終了。今夜の伝票は救急から。
+1777|Handle slips in arrival order this shift.|到着順に伝票を処理する勤務。
+1778|Fewer waiting tonight. Handover papers delivered.|今夜は待機が少ない。引継ぎ資料到着。
+1779|Some patients collect with family.|一部の患者は家族同伴で受取り。
+1780|First seven-day reports archived.|最初の七日後報告を保存済み。
+1781|Regular outpatient schedule resumes.|外来は通常の勤務表に戻る。
+1782|Still raining. Waiting-area floor dried.|外はまだ雨。待合の床は拭き上げ済み。
+1783|Hospital announcement volume lowered.|院内放送の音量を下げた。
+1784|Only one light remains at the corridor's end.|廊下の端には一灯だけ残した。
+1785|Pre-noon consultation papers delivered.|午前の診察資料が窓口に到着。
+1786|First-half handover done. Continue against the slips.|前半の引継ぎ完了。伝票どおりに継続。
+1787|Waiting chairs replaced. Folders organised.|待合の椅子を戻し、資料を整理済み。
+1788|No unscheduled rota change tonight.|今夜の臨時交代はない。
+1789|Numbers called in order. Reception handles missed calls.|外来は順番に呼出し。過ぎた番号は案内で対応。
+1790|No additions to the handover book.|引継ぎ簿に追加事項なし。
+1791|Cleaning staff removed the boxes by the window.|窓口横の段ボールを清掃員が回収。
+1792|Night consultation slips delivered.|夜間の診察票が到着。
+1793|Previous follow-up papers filed in the ledger.|以前の経過資料を勤務簿に保存。
+1794|Corridor quiet. Emergency remains open.|廊下は静かに。救急は受付中。
+1795|Medicine stock handover completed.|薬の在庫引継ぎ完了。
+1796|The rain outside stopped for a while.|外の雨が少し止んだ。
+1797|Remaining shifts hand over as usual.|残りの勤務も通常どおり引継ぎ。
+1798|Night lighting remains unchanged.|夜間照明の明るさは変更なし。
+1799|Last day shift. Slips arrive in order.|最後の日勤。伝票は順番に届く。
+1800|Last night shift. Collate follow-ups after handover.|最後の夜勤。交代後に今回の経過報告を整理。

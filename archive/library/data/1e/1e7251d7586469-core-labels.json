@@ -1,0 +1,290 @@
+[
+  {
+    "inn": "sertraline",
+    "name": "舍曲林",
+    "enLabel": "SERTRALINE",
+    "strengthLabel": "50 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4da914d0-629e-4766-b57f-6119fa8283cf",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "escitalopram",
+    "name": "艾司西酞普兰",
+    "enLabel": "ESCITALOPRAM",
+    "strengthLabel": "10 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca5e4559-736b-478e-a9e2-be4d9ff8a148",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "fluoxetine",
+    "name": "氟西汀",
+    "enLabel": "FLUOXETINE",
+    "strengthLabel": "20 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea1c989b-3395-4e68-a300-f0f042969c4f",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "paroxetine",
+    "name": "帕罗西汀",
+    "enLabel": "PAROXETINE",
+    "strengthLabel": "20 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1ea4019-bb66-403c-a3d5-6ae056a59116",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "fluvoxamine",
+    "name": "马来酸氟伏沙明",
+    "enLabel": "FLUVOXAMINE MALEATE",
+    "strengthLabel": "50 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6eeb14df-6fcf-a737-5359-5744eb4accea",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "citalopram",
+    "name": "西酞普兰",
+    "enLabel": "CITALOPRAM",
+    "strengthLabel": "20 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=5dcf0419-355b-4751-bf4c-2d45b1be93a6",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "venlafaxine",
+    "name": "文拉法辛缓释胶囊",
+    "enLabel": "VENLAFAXINE ER",
+    "strengthLabel": "75 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a9e207a-aba5-4ecb-b7b6-7c1e38be5ac9",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "duloxetine",
+    "name": "度洛西汀肠溶胶囊",
+    "enLabel": "DULOXETINE DR",
+    "strengthLabel": "30 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a105a648-6a97-4151-b9de-d7eac90a8f79",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "mirtazapine",
+    "name": "米氮平",
+    "enLabel": "MIRTAZAPINE",
+    "strengthLabel": "15 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=741f6cb9-d990-bfd0-e053-2991aa0a7adc",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "bupropion",
+    "name": "盐酸安非他酮缓释片",
+    "enLabel": "BUPROPION HCL XL",
+    "strengthLabel": "150 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75b1e027-4c5d-46e5-98ee-033e67bd411c",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "trazodone",
+    "name": "盐酸曲唑酮",
+    "enLabel": "TRAZODONE HCL",
+    "strengthLabel": "50 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71961ab1-951d-1493-f76c-2ff25cca2a85",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "vortioxetine",
+    "name": "伏硫西汀",
+    "enLabel": "VORTIOXETINE",
+    "strengthLabel": "10 mg / 片",
+    "form": "carton",
+    "source": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=cb1e9df4-dd74-4073-9d78-bb55593dd000&type=pdf",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "amitriptyline",
+    "name": "盐酸阿米替林",
+    "enLabel": "AMITRIPTYLINE HCL",
+    "strengthLabel": "25 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98cc0bf3-ae5b-47cc-992f-9157fed7c3f4",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "clomipramine",
+    "name": "盐酸氯米帕明",
+    "enLabel": "CLOMIPRAMINE HCL",
+    "strengthLabel": "25 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9051b489-eba0-4ffa-a577-6dd9d918285d",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "risperidone",
+    "name": "利培酮",
+    "enLabel": "RISPERIDONE",
+    "strengthLabel": "1 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f9ea0cc-b86b-a11f-e063-6294a90a9620",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "olanzapine",
+    "name": "奥氮平",
+    "enLabel": "OLANZAPINE",
+    "strengthLabel": "5 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f4a2eaf-3a12-4ebe-b97f-0a7bfbc32572",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "quetiapine",
+    "name": "喹硫平",
+    "enLabel": "QUETIAPINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=face6c19-3dd9-b188-e053-6294a90a62d0",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "aripiprazole",
+    "name": "阿立哌唑",
+    "enLabel": "ARIPIPRAZOLE",
+    "strengthLabel": "10 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faa3032b-d9a1-45dd-88be-abb432223f13",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "paliperidone",
+    "name": "帕利哌酮缓释片",
+    "enLabel": "PALIPERIDONE ER",
+    "strengthLabel": "3 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e713556e-028e-0f4c-e053-2995a90a9e9f",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "ziprasidone",
+    "name": "齐拉西酮",
+    "enLabel": "ZIPRASIDONE",
+    "strengthLabel": "20 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0071a228-21cc-56a6-dcc9-a7a6ceea758c",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "clozapine",
+    "name": "氯氮平",
+    "enLabel": "CLOZAPINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5c8a456-6f3c-4963-b321-4ed746f690e4",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "haloperidol",
+    "name": "氟哌啶醇",
+    "enLabel": "HALOPERIDOL",
+    "strengthLabel": "2 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a1014d0-d917-40b7-bddd-9ac97df91ef4",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "agomelatine",
+    "name": "阿戈美拉汀",
+    "enLabel": "AGOMELATINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "blister",
+    "source": "https://mca.sps.nhs.uk/mca/agomelatine-25mg-tablets-zentiva-pharma-uk-ltd",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "amisulpride",
+    "name": "氨磺必利",
+    "enLabel": "AMISULPRIDE",
+    "strengthLabel": "200 mg / 片",
+    "form": "carton",
+    "source": "https://mca.sps.nhs.uk/mca/amisulpride-200mg-tablets-almus-pharmaceuticals-ltd",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "lithium",
+    "name": "碳酸鋰",
+    "enLabel": "LITHIUM CARBONATE",
+    "strengthLabel": "300 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=049902a9-3af1-4863-994e-15f36e7a9793",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "lamotrigine",
+    "name": "拉莫三嗪",
+    "enLabel": "LAMOTRIGINE",
+    "strengthLabel": "25 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7e3572d-56fe-4727-2bb4-013ccca22678",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "carbamazepine",
+    "name": "卡马西平",
+    "enLabel": "CARBAMAZEPINE",
+    "strengthLabel": "200 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e06995c-26c9-4ef3-9421-16a2360db628",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "valproic acid",
+    "name": "丙戊酸软胶囊",
+    "enLabel": "VALPROIC ACID",
+    "strengthLabel": "250 mg / 粒",
+    "form": "capsule",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ceb52870-76d0-4108-a1d4-ba7096fbacdd",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "lorazepam",
+    "name": "劳拉西泮",
+    "enLabel": "LORAZEPAM",
+    "strengthLabel": "1 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=59278102-8ac3-5fd2-e053-2991aa0a5ce2",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "buspirone",
+    "name": "盐酸丁螺环酮",
+    "enLabel": "BUSPIRONE HCL",
+    "strengthLabel": "10 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e80d83a6-7c2a-478e-bdf1-c481824fc301",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "zolpidem",
+    "name": "酒石酸唑吡坦",
+    "enLabel": "ZOLPIDEM TARTRATE",
+    "strengthLabel": "5 mg / 片",
+    "form": "blister",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0553e26c-f2aa-43aa-adf9-6eb951a501d3",
+    "verification": "source_checked"
+  },
+  {
+    "inn": "eszopiclone",
+    "name": "右佐匹克隆",
+    "enLabel": "ESZOPICLONE",
+    "strengthLabel": "2 mg / 片",
+    "form": "carton",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f74c884f-1ed8-41fe-bbea-b100636115ee",
+    "verification": "source_checked"
+  }
+]

@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path'),p=path.join(__dirname,'../outputs/night-window/dist/app.js');let s=fs.readFileSync(p,'utf8');s=s.replace('现行药品目录。\n真实监测','现行药品目录。<br>真实监测');fs.writeFileSync(p,s);

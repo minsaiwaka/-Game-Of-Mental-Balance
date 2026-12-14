@@ -1,0 +1,22 @@
+const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'../outputs/night-window/dist'),p=path.join(root,'app.js');let s=fs.readFileSync(p,'utf8');
+s=s.replaceAll('epiloguePanel','finalReportCompletion').replaceAll('C.beginEpilogue','C.beginFinalReport');
+const a=s.indexOf(' function finalReportCompletion(){'),b=s.indexOf(' function showEnding(){',a);if(a<0||b<0)throw Error('Final report target absent');
+s=s.slice(0,a)+" function finalReportCompletion(){if(s.pendingBatch)return reportPanel();unlock(C.finishCampaign(s));save();showEnding()}\n"+s.slice(b);
+s=s.replace("(night?'同一天的壓力會帶進夜班。':'新的工作日，壓力回到50%的基準。')","'每章各算一天。進入本章，壓力重置為50%的基準。'");
+s=s.replace("(s.chapter%2===0&&!f?'下一章仍是同一天的夜班，壓力不重置。':'進入下一工作日時，壓力重置為50%。')","'日章與夜章各算一天。下一章開始時，壓力重置為50%。'");
+s=s.replace('本日剩餘工作由同事接手；跳過的章節明確記錄，患者不被當成漏藥受害者。','本章剩餘工作由同事接手；下一章照常進入，不跳過任何章節。');
+s=s.replace("s.chapter>=28?'交班回訪尾聲'","s.chapter>=28?'28章已完成'");
+s=s.replace("C.label(s.chapter)+' · '+(phase==='日'?'白班':'夜班')","C.label(s.chapter)+' · 第'+s.day+'/28天'");
+s=s.replace("'<br>回訪日期：第'+result.record.dueDay+'日。七日回訪是早期情況，不是治癒判定。'","'<br>回訪：'+(result.record.dueDay<=28?C.label(result.record.dueDay-1)+'（第'+result.record.dueDay+'天）':'主線結束後，統一彙整七日回訪')+'。早期情況不等於治癒判定。'");
+s=s.replace("'DAY '+batch.day+' / 七日回訪'","(batch.final?'28章結束 / 終局回訪彙整':'DAY '+batch.day+' / 七日回訪')");
+// Literal content is in one template string expression; keep final aggregation distinct.
+s=s.replace("'<span class=\"result-tag\">DAY '+batch.day+' / 七日回訪</span>","'<span class=\"result-tag\">'+(batch.final?'28章結束 / 終局回訪彙整':'DAY '+batch.day+' / 七日回訪')+'</span>");
+s=s.replace("'<p class=\"modal-intro\">第'+batch.day+'日開始前，共'","'<p class=\"modal-intro\">'+(batch.final?'主線結束後，時間跳轉並一次收到所有尚待回訪的結果，共':'第'+batch.day+'天開始前，共')");
+s=s.replace("'FOLLOW-UP / 第'+batch.day+'日'","batch.final?'FINAL FOLLOW-UP / 不新增天數':'FOLLOW-UP / 第'+batch.day+'天'");
+s=s.replace("r.patientId+' · 第'+r.day+'日'+C.phaseOf(r.chapter)+' → 第'+o.day+'日'","r.patientId+' · '+C.label(r.chapter)+'（第'+r.day+'天） → '+(o.day<=28?C.label(o.day-1)+'（第'+o.day+'天）':'主線結束後的七日回訪')");
+s=s.replace("'最終結算包含第15—21日回訪尾聲。這不是醫療判決。'","'主線只有28章；結束後一次彙整所有任務結果，不新增關卡或可玩天數。'");
+s=s.replace('日夜共用壓力，次日P50。','每章各算一天，下一章壓力重置P50。');
+s=s.replace('第一日與第一夜的單據，第八日回訪。28章後以第15—21日交班尾聲結清最後一週，再判結局。','第一日是第1天，第一夜是第2天。單據相隔7章回訪；第一日的單據在第四夜（第8天）回訪。28章結束後一次結清全部任務結果，不增加天數。');
+s=s.replace("'<span>第'+r.day+'日'+C.phaseOf(r.chapter)+'</span>'","'<span>'+C.label(r.chapter)+'</span>'");
+s=s.replace("'第'+r.dueDay+'日回訪'","r.dueDay<=28?'第'+r.dueDay+'天回訪':'終局統一回訪'");
+fs.writeFileSync(p,s);

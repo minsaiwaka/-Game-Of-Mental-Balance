@@ -1,0 +1,18 @@
+from pathlib import Path
+p=Path(r'C:/Users/USER/Documents/Codex/2026-10-19/zuo/outputs/精神配平師-0.9')
+f=p/'dist/music.js';s=f.read_text(encoding='utf-8').replace("settings.rainVolume * 0.34 * (paused ? 0.10 : 1)","settings.rainVolume * 0.34 * (paused ? 0.10 : sceneKey==='selfNight' ? 0.35 : 1)");f.write_text(s,encoding='utf-8')
+f=p/'verify-music.cjs';s=f.read_text(encoding='utf-8').replace("'lastNight','spring'","'lastNight','selfNight','spring'").replace('new Set(profiles).size, 15','new Set(profiles).size, 16').replace('all fifteen scenes','all sixteen scenes').replace('15 distinct looping scores','16 distinct looping scores')
+s=s.replace('  music.setPaused(true);\n  assert.equal(harness.intervals.size, 0, \'pause', '''  music.setScene('selfNight');
+  const finalOffset=context.sources.length;harness.advance(6);const finalTones=context.sources.slice(finalOffset).filter(pitched);assert.ok(finalTones.some(v=>Math.abs(v.initialFrequency-329.63)<3));assert.ok(context.nodes.some(n=>n.kind==='delay'&&n.delayTime.value===1.43));assert.ok(context.nodes.some(n=>n.kind==='delay'&&n.delayTime.value===2.41));
+  const selfDefinition=harness.window.ADDITIONAL_SCORES.selfNight;assert.equal(selfDefinition.melody.length,16);assert.equal(selfDefinition.bpm,36);assert.equal(selfDefinition.drums[0],'- - - - - - - -');assert.equal(selfDefinition.atmosphere,'hollow');
+  music.setPaused(true);
+  assert.equal(harness.intervals.size, 0, 'pause''')
+s=s.replace('main().catch(error => {','module.exports={makeHarness};\nif(require.main===module)main().catch(error => {');f.write_text(s,encoding='utf-8')
+f=p/'verify-final-ui.cjs';s=f.read_text(encoding='utf-8');s=s.replace('let saved=0,finished=0,titles=0,options=0;',"let saved=0,finished=0,titles=0,options=0,painted=0,nextFrame=0;const frames=new Map(),audioCalls=[],motion={matches:false,addEventListener(_type,fn){this.change=fn}};const step=ts=>{const jobs=[...frames.values()];frames.clear();for(const fn of jobs)fn(ts)};")
+s=s.replace('runtime={window:{},document:',"runtime={window:{requestAnimationFrame(fn){const id=++nextFrame;frames.set(id,fn);return id},cancelAnimationFrame(id){frames.delete(id)},matchMedia(){return motion}},ClinicFace:{CYCLE:5200,paint(){painted++}},document:")
+s=s.replace('setPaused(){},setScene(){},playEffect(){}','setPaused(v){audioCalls.push([\'paused\',v])},setScene(v){audioCalls.push([\'scene\',v])},playEffect(){}')
+s=s.replace("assert.equal(s.finalNight.stage,'topics');", """assert.equal(s.finalNight.stage,'topics');assert.deepEqual(audioCalls.slice(0,2),[['scene','selfNight'],['paused',false]]);assert.equal(frames.size,1);for(let t=0;t<=6000;t+=16)step(t);assert.ok(s.finalNight.faceElapsed>=5900);assert.ok(painted>20);const phase=s.finalNight.faceElapsed;game.pause(true);assert.equal(frames.size,0);step(12000);assert.equal(s.finalNight.faceElapsed,phase);game.pause(false);assert.equal(frames.size,1);motion.matches=true;motion.change({matches:true});assert.equal(frames.size,0);motion.matches=false;motion.change({matches:false});assert.equal(frames.size,1);game.show(settings);assert.equal(frames.size,1);assert.equal(s.finalNight.faceElapsed,phase);""")
+s=s.replace("assert.equal(s.finalNight.stage,'prescription');", "assert.equal(s.finalNight.stage,'prescription');assert.equal(frames.size,0);")
+s=s.replace('and saved-stage recovery. No browser', 'saved-stage recovery, physician motion/pause/reduced-motion lifecycle and independent BGM entry. No browser')
+f.write_text(s,encoding='utf-8')
+f=p/'verify-all.cjs';s=f.read_text(encoding='utf-8').replace("'verify-final-ui.cjs',","'verify-final-ui.cjs','verify-clinic-face.cjs',");f.write_text(s,encoding='utf-8')

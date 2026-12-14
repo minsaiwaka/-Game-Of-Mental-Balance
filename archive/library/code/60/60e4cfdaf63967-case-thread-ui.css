@@ -1,0 +1,43 @@
+/* Received records, never a quest tracker or an illustration carrying live text. */
+#stage .thread-reference{display:inline;border:0;border-bottom:1px solid #000;padding:0 2px;background:#fff;color:#000;font-size:inherit;line-height:inherit;text-align:left;min-height:0;box-shadow:none}
+#stage .thread-reference span{font-size:.9em}
+#modal .thread-brief{border-top:1px solid currentColor;margin-top:20px;padding-top:18px;font-size:19px;line-height:1.75}
+#modal .thread-brief p{margin:0}
+#modal .thread-receipt,#modal .thread-packet,#modal .thread-report,#modal .thread-ledger{background:#fff;color:#000;min-width:0}
+#modal .thread-receipt{margin-top:22px;padding-top:18px;border-top:3px double #000}
+#modal .thread-receipt header,#modal .thread-packet header,#modal .thread-report header{display:flex;gap:20px;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+#modal .thread-receipt h3,#modal .thread-report h3{font-size:23px;font-weight:400;line-height:1.5;margin:0}
+#modal .thread-packet h2,#modal .thread-ledger h2{font-size:29px;font-weight:400;line-height:1.5;margin:0 0 18px}
+#modal .thread-receipt p,#modal .thread-packet p,#modal .thread-report p,#modal .thread-ledger p{font-size:18px;line-height:1.75;margin:8px 0;overflow-wrap:anywhere}
+#modal .thread-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:12px 0}
+#modal .thread-pair>section{border:1px solid #000;padding:12px 15px;min-width:0;background:#fff;color:#000}
+#modal .thread-pair>section>small{display:block;border-bottom:1px solid #000;padding-bottom:7px;margin-bottom:8px;font-size:15px}
+#modal .thread-stamps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+#modal .thread-stamps button{background:#fff;color:#000;border:1px solid #000;font-size:18px;line-height:1.55;min-height:54px;padding:8px 12px;overflow-wrap:anywhere}
+#modal .thread-stamps button.is-stamped{background:#000;color:#fff;border-color:#000}
+#modal .thread-status,#modal .thread-note{font-size:16px!important;border-left:2px solid #000;padding-left:12px}
+#modal .thread-report{margin:20px 0}
+#modal .thread-report article+article{border-top:2px solid #000;padding-top:20px;margin-top:22px}
+#modal .thread-ledger-list{max-height:560px;overflow:auto;overscroll-behavior:contain}
+#modal .thread-ledger-entry{border-top:1px solid #000;padding:15px 10px}
+#modal .thread-ledger-entry summary{font-size:21px;cursor:pointer;line-height:1.6;overflow-wrap:anywhere}
+#modal .thread-ledger-entry summary small{display:block;font-size:15px}
+html[lang=en] #modal .thread-stamps button{font-size:16px}
+
+#modal .thread-pair.single-paper{grid-template-columns:minmax(0,1fr)}
+
+#modal .thread-stamps button:not(:disabled):hover{background:#000;color:#fff}
+#modal .thread-stamps button:focus-visible,#stage .thread-reference:focus-visible{outline:3px double currentColor;outline-offset:3px}
+
+#stage .routing-form{width:100%;table-layout:fixed;border-collapse:collapse;background:#fff;color:#000;font-size:17px;line-height:1.45;text-align:left}
+#stage .routing-form caption{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 12px;background:#000;color:#fff;text-align:left;font-size:20px;overflow-wrap:anywhere}
+#stage .routing-form caption small{font-size:.8em}
+#stage .routing-form :is(th,td){border:1px solid #000;padding:8px 10px;vertical-align:top;overflow-wrap:anywhere;font-weight:400}
+#stage .routing-form th:first-child{width:25%}
+#stage .routing-form tbody tr:nth-child(2) td:last-child{border-left:4px double #000}
+#stage .routing-form tfoot td{border-top:3px double #000}
+#modal .thread-stamps button small{display:block;margin-top:3px;font-size:.8em}
+#final-night .routing-form{margin:0 0 18px}
+#final-night .routing-form caption{border:1px solid #fff}
+#modal .thread-ledger-filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+#modal .thread-ledger-filters button[aria-pressed=true]{color:#fff;background:#000}

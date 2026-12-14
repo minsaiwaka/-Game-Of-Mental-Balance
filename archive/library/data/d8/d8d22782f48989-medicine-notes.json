@@ -1,0 +1,353 @@
+{
+  "n03ae01": {
+    "zh": "突然停用氯硝西泮可能引起嚴重戒斷，甚至癲癇發作；調整需由醫師安排。",
+    "en": "Abrupt clonazepam withdrawal can cause severe reactions, including seizures. Changes need medical supervision.",
+    "ja": "クロナゼパムの急な中止は、けいれんなど重い離脱症状の原因になります。変更は医師に相談してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fb0807c-dccd-47a5-ada4-91418c4f47f5",
+    "checked": "2026-10-21"
+  },
+  "n03af01": {
+    "zh": "卡馬西平可引起嚴重皮膚反應；新出現皮疹、起泡或口腔潰瘍，應立即就醫。",
+    "en": "Carbamazepine can cause serious skin reactions. A new rash, blisters or mouth sores need urgent medical attention.",
+    "ja": "カルバマゼピンでは重い皮膚障害が起こることがあります。発疹、水ぶくれ、口内のただれは速やかに受診を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e06995c-26c9-4ef3-9421-16a2360db628",
+    "checked": "2026-10-21"
+  },
+  "n03ag01": {
+    "zh": "丙戊酸可能損傷肝臟，也有胎兒風險；肝功能監測與懷孕相關評估不能省略。",
+    "en": "Valproic acid can damage the liver and harm an unborn baby. Liver monitoring and pregnancy-related review matter.",
+    "ja": "バルプロ酸には肝障害と胎児へのリスクがあります。肝機能の確認と妊娠に関する相談が必要です。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ceb52870-76d0-4108-a1d4-ba7096fbacdd",
+    "checked": "2026-10-21"
+  },
+  "n03ax09": {
+    "zh": "拉莫三嗪開始治療或調整期間須特別留意皮疹；伴發燒或黏膜破損應立即就醫。",
+    "en": "Watch for rash when starting or adjusting lamotrigine. Fever or damaged mucous membranes need urgent assessment.",
+    "ja": "ラモトリギンの開始・変更時は発疹に注意。発熱や粘膜のただれを伴う場合は速やかに受診してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7e3572d-56fe-4727-2bb4-013ccca22678",
+    "checked": "2026-10-21"
+  },
+  "n05ad01": {
+    "zh": "氟哌啶醇可能引起肌肉僵硬、顫抖或不自主動作，這些變化需告知醫療團隊。",
+    "en": "Haloperidol may cause stiffness, tremor or involuntary movements. Report these changes to the care team.",
+    "ja": "ハロペリドールでは筋肉のこわばり、震え、不随意運動が起こることがあります。医療者に伝えてください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a1014d0-d917-40b7-bddd-9ac97df91ef4",
+    "checked": "2026-10-21"
+  },
+  "n05ae04": {
+    "zh": "齊拉西酮可延長 QT 間期；昏厥、心悸或既有心律問題，需要醫療評估。",
+    "en": "Ziprasidone can prolong the QT interval. Fainting, palpitations or an existing rhythm problem need medical review.",
+    "ja": "ジプラシドンは QT 間隔を延長することがあります。失神、動悸、不整脈の既往は医療者に相談してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0071a228-21cc-56a6-dcc9-a7a6ceea758c",
+    "checked": "2026-10-21"
+  },
+  "n05ae05": {
+    "zh": "葡萄柚會影響魯拉西酮的血中濃度；治療期間應避免葡萄柚及其果汁。",
+    "en": "Grapefruit can change lurasidone blood levels. Avoid grapefruit and its juice during treatment.",
+    "ja": "グレープフルーツはルラシドンの血中濃度に影響します。治療中は果実・ジュースを避けてください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76c055aa-d96a-42e5-a670-1db63b9c1dd6",
+    "checked": "2026-10-21"
+  },
+  "n05ah02": {
+    "zh": "氯氮平引起的便祕可能變得嚴重；持續腹痛、腹脹或排便明顯減少應儘快就醫。",
+    "en": "Clozapine-related constipation can become serious. Persistent abdominal pain, bloating or markedly fewer bowel movements need prompt care.",
+    "ja": "クロザピンによる便秘は重症化することがあります。続く腹痛、膨満、排便の著しい減少は早めに受診を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5c8a456-6f3c-4963-b321-4ed746f690e4",
+    "checked": "2026-10-21"
+  },
+  "n05ah03": {
+    "zh": "奧氮平可能增加食慾、體重與血糖；身體指標的追蹤也是治療的一部分。",
+    "en": "Olanzapine may increase appetite, weight and blood sugar. Physical-health monitoring is part of treatment.",
+    "ja": "オランザピンでは食欲・体重・血糖が増えることがあります。身体面の経過観察も治療の一部です。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f4a2eaf-3a12-4ebe-b97f-0a7bfbc32572",
+    "checked": "2026-10-21"
+  },
+  "n05ah04": {
+    "zh": "喹硫平可能在起身時造成頭暈或血壓下降，尤其開始治療或調整時須留意跌倒。",
+    "en": "Quetiapine may cause dizziness or a blood-pressure drop on standing, especially after starting or changing treatment. Watch for falls.",
+    "ja": "クエチアピンでは立ち上がる際にめまいや血圧低下が起こることがあります。開始・変更時は転倒に注意。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=face6c19-3dd9-b188-e053-6294a90a62d0",
+    "checked": "2026-10-21"
+  },
+  "n05al05": {
+    "zh": "氨磺必利可能升高泌乳激素；溢乳、月經改變或乳房不適應告知醫師。",
+    "en": "Amisulpride can raise prolactin. Report milk leakage, menstrual changes or breast discomfort.",
+    "ja": "アミスルプリドはプロラクチンを増やすことがあります。乳汁分泌、月経の変化、乳房の不調は医師に相談を。",
+    "source": "https://www.medicines.org.uk/emc/product/4526/smpc",
+    "checked": "2026-10-21"
+  },
+  "n05an01": {
+    "zh": "脫水、鹽分攝取改變或其他藥物可能影響鋰濃度；明顯顫抖、嘔吐或步態不穩需立即評估。",
+    "en": "Dehydration, salt-intake changes and other medicines can alter lithium levels. Marked tremor, vomiting or unsteady walking need urgent assessment.",
+    "ja": "脱水、塩分摂取の変化、併用薬はリチウム濃度に影響します。強い震え、嘔吐、ふらつきは速やかな診察を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=049902a9-3af1-4863-994e-15f36e7a9793",
+    "checked": "2026-10-21"
+  },
+  "n05ax08": {
+    "zh": "利培酮可能造成動作遲緩、僵硬或坐立不安；別把新的動作異常只當成原有病情。",
+    "en": "Risperidone may cause slowed movement, stiffness or restlessness. New movement problems should be reviewed.",
+    "ja": "リスペリドンでは動作の遅さ、こわばり、落ち着かなさが出ることがあります。新しい運動症状は相談を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f9ea0cc-b86b-a11f-e063-6294a90a9620",
+    "checked": "2026-10-21"
+  },
+  "n05ax12": {
+    "zh": "阿立哌唑可能伴隨難以控制的賭博、購物等衝動；新的強烈衝動應告知醫師。",
+    "en": "Aripiprazole may be linked to hard-to-control gambling, shopping or other urges. Report new strong urges.",
+    "ja": "アリピプラゾールでは賭博や買い物などの衝動が抑えにくくなることがあります。新たな強い衝動は医師へ。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faa3032b-d9a1-45dd-88be-abb432223f13",
+    "checked": "2026-10-21"
+  },
+  "n05ax13": {
+    "zh": "帕利哌酮緩釋片不可嚼碎或壓碎；糞便中偶見片殼，不代表藥物完全未釋放。",
+    "en": "Do not chew or crush paliperidone extended-release tablets. A tablet shell in stool does not mean no medicine was released.",
+    "ja": "パリペリドン徐放錠はかんだり砕いたりしないでください。便中の錠剤の殻は、薬が全く出なかった証拠ではありません。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e713556e-028e-0f4c-e053-2995a90a9e9f",
+    "checked": "2026-10-21"
+  },
+  "n05ax16": {
+    "zh": "布瑞哌唑可能引起靜坐不能，表現為難以安坐、總想走動；持續不適需回報。",
+    "en": "Brexpiprazole may cause akathisia: difficulty sitting still and an urge to move. Report persistent discomfort.",
+    "ja": "ブレクスピプラゾールでは座っていられず動きたくなるアカシジアが起こることがあります。続く場合は相談を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=993b584c-7fe6-4551-899f-39146c8508ac",
+    "checked": "2026-10-21"
+  },
+  "n05ba01": {
+    "zh": "地西泮及活性代謝物在體內停留較久；嗜睡可能延續，駕車前須確認藥物對自己的影響。",
+    "en": "Diazepam and its active metabolites remain in the body for a long time. Drowsiness may persist; know its effects before driving.",
+    "ja": "ジアゼパムと活性代謝物は体内に長く残ります。眠気が続くことがあるため、運転への影響に注意してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bdb8feda-01c6-45bd-bd66-97196ccce70c",
+    "checked": "2026-10-21"
+  },
+  "n05ba04": {
+    "zh": "奧沙西泮與酒精同用會加重鎮靜；「只喝一點」也不能當作安全保證。",
+    "en": "Alcohol can intensify oxazepam sedation. A small drink is not a guarantee of safety.",
+    "ja": "アルコールはオキサゼパムの鎮静作用を強めます。「少しだけ」でも安全とは限りません。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=03440821-831c-4085-98f9-faa88e98c503",
+    "checked": "2026-10-21"
+  },
+  "n05ba06": {
+    "zh": "勞拉西泮可能形成身體依賴；出現嗜睡或需要改變療程時，不應自行加量或突然停藥。",
+    "en": "Lorazepam can cause physical dependence. Do not increase it or stop suddenly on your own when drowsy or considering a change.",
+    "ja": "ロラゼパムは身体依存を生じることがあります。眠気や治療変更の相談時も、自己判断の増量・急な中止は避けてください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=59278102-8ac3-5fd2-e053-2991aa0a5ce2",
+    "checked": "2026-10-21"
+  },
+  "n05ba12": {
+    "zh": "阿普唑侖與阿片類止痛藥同用可造成嚴重呼吸抑制，所有合用藥都要主動告知。",
+    "en": "Alprazolam with opioid pain medicines can cause severe respiratory depression. Tell the care team about every medicine used.",
+    "ja": "アルプラゾラムとオピオイド鎮痛薬の併用は重い呼吸抑制を招くことがあります。併用薬はすべて伝えてください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8be0bc5e-3566-4fbd-a27d-634e64fd6d78",
+    "checked": "2026-10-21"
+  },
+  "n05bb01": {
+    "zh": "羥嗪雖也用於過敏，仍可能嗜睡並影響心律；已有 QT 延長者尤其要核對用藥。",
+    "en": "Hydroxyzine is also used for allergies, but can cause drowsiness and affect heart rhythm. Existing QT prolongation needs particular review.",
+    "ja": "ヒドロキシジンはアレルギーにも使われますが、眠気や心拍への影響があります。QT 延長のある方は特に確認を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6189074-e199-4f58-a78d-c04f131c13d9",
+    "checked": "2026-10-21"
+  },
+  "n05be01": {
+    "zh": "丁螺環酮不是即刻止住焦慮的急救藥；也應避免大量葡萄柚汁，以免改變藥物濃度。",
+    "en": "Buspirone is not an immediate rescue medicine for anxiety. Large amounts of grapefruit juice can also change its levels.",
+    "ja": "ブスピロンは不安を直ちに止める頓服用の救急薬ではありません。大量のグレープフルーツジュースにも注意。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e80d83a6-7c2a-478e-bdf1-c481824fc301",
+    "checked": "2026-10-21"
+  },
+  "n05cd07": {
+    "zh": "替馬西泮可能造成翌日昏沉和跌倒，夜間起身與年長患者尤其需要留意。",
+    "en": "Temazepam can cause next-day grogginess and falls. Take particular care with nighttime rising and in older adults.",
+    "ja": "テマゼパムは翌日の眠気や転倒につながることがあります。夜間の起立時や高齢の方は特に注意してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a4370eb4-b00d-4247-af8d-980e59fbbec6",
+    "checked": "2026-10-21"
+  },
+  "n05cf02": {
+    "zh": "唑吡坦可能引起夢遊、睡眠中駕車等複雜睡眠行為，發生後應停用並立即聯絡醫師。",
+    "en": "Zolpidem can cause complex sleep behaviours such as sleepwalking or sleep-driving. If these occur, stop it and contact a doctor immediately.",
+    "ja": "ゾルピデムは夢遊や睡眠中の運転などを起こすことがあります。起きた場合は中止して直ちに医師へ連絡を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0553e26c-f2aa-43aa-adf9-6eb951a501d3",
+    "checked": "2026-10-21"
+  },
+  "n05cf04": {
+    "zh": "右佐匹克隆可能留下苦味或異味，也可能影響翌日警覺；清醒感不等於反應已恢復。",
+    "en": "Eszopiclone may cause an unpleasant taste and impair next-day alertness. Feeling awake does not guarantee normal reactions.",
+    "ja": "エスゾピクロンは苦味・異味や翌日の注意力低下を起こすことがあります。目が覚めても反応が戻ったとは限りません。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f74c884f-1ed8-41fe-bbea-b100636115ee",
+    "checked": "2026-10-21"
+  },
+  "n06aa02": {
+    "zh": "丙米嗪可能造成排尿困難或尿滯留；既有排尿問題，應在核對病史時說明。",
+    "en": "Imipramine can cause difficulty urinating or urinary retention. Existing urinary problems belong in the medication review.",
+    "ja": "イミプラミンでは排尿困難や尿閉が起こることがあります。もともとの排尿症状も医療者に伝えてください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51d3b181-0d15-4782-a966-feb137972b18",
+    "checked": "2026-10-21"
+  },
+  "n06aa04": {
+    "zh": "氯米帕明可能影響性功能；這也是值得在複診時提出的不良反應，不必獨自忍受。",
+    "en": "Clomipramine can affect sexual function. This is a valid side effect to discuss at follow-up.",
+    "ja": "クロミプラミンは性機能に影響することがあります。副作用として再診時に相談してよい症状です。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9051b489-eba0-4ffa-a577-6dd9d918285d",
+    "checked": "2026-10-21"
+  },
+  "n06aa09": {
+    "zh": "阿米替林可能口乾、便祕或視力模糊；年長患者還須留意昏沉與跌倒。",
+    "en": "Amitriptyline may cause dry mouth, constipation or blurred vision. Older adults also need care with sedation and falls.",
+    "ja": "アミトリプチリンでは口の渇き、便秘、かすみ目が起こります。高齢の方は眠気や転倒にも注意を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98cc0bf3-ae5b-47cc-992f-9157fed7c3f4",
+    "checked": "2026-10-21"
+  },
+  "n06aa10": {
+    "zh": "去甲替林可能引起心跳加快或心悸；有心臟病史或新的心律不適，應主動告知。",
+    "en": "Nortriptyline can cause a fast heartbeat or palpitations. Report a cardiac history or new rhythm symptoms.",
+    "ja": "ノルトリプチリンは頻脈や動悸を起こすことがあります。心臓病の既往や新しい心拍の異常は伝えてください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=522d0cd8-d84d-4961-a525-4527fce44c3c",
+    "checked": "2026-10-21"
+  },
+  "n06aa12": {
+    "zh": "多塞平膠囊可能明顯嗜睡；在了解自身反應前，避免駕車及操作危險機械。",
+    "en": "Doxepin capsules may cause substantial sedation. Avoid driving and dangerous machinery until its effects are known.",
+    "ja": "ドキセピンのカプセルは強い眠気を起こすことがあります。影響がわかるまでは運転や危険な機械作業を避けてください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2a91b99-513d-4894-ad6d-02d2028a2290",
+    "checked": "2026-10-21"
+  },
+  "n06ab03": {
+    "zh": "氟西汀與活性代謝物可在停藥後持續數週；換藥時仍需核對交互作用。",
+    "en": "Fluoxetine and its active metabolite can persist for weeks after stopping. Interactions still matter when changing medicines.",
+    "ja": "フルオキセチンと活性代謝物は中止後も数週間残ることがあります。薬の切替時も相互作用の確認が必要です。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea1c989b-3395-4e68-a300-f0f042969c4f",
+    "checked": "2026-10-21"
+  },
+  "n06ab04": {
+    "zh": "西酞普蘭有 QT 延長風險；其他影響心律的藥與電解質異常也要一併評估。",
+    "en": "Citalopram carries a QT-prolongation risk. Other rhythm-affecting medicines and electrolyte disturbances also need review.",
+    "ja": "シタロプラムには QT 延長のリスクがあります。不整脈に関わる併用薬や電解質の異常も確認が必要です。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=5dcf0419-355b-4751-bf4c-2d45b1be93a6",
+    "checked": "2026-10-21"
+  },
+  "n06ab05": {
+    "zh": "帕羅西汀突然停用可能出現頭暈、麻刺感或其他停藥症狀；減藥應與醫師討論。",
+    "en": "Stopping paroxetine abruptly may cause dizziness, tingling or other withdrawal symptoms. Discuss reduction with a doctor.",
+    "ja": "パロキセチンの急な中止で、めまい、しびれ感などの離脱症状が起こることがあります。減薬は医師に相談を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1ea4019-bb66-403c-a3d5-6ae056a59116",
+    "checked": "2026-10-21"
+  },
+  "n06ab06": {
+    "zh": "舍曲林常見噁心、腹瀉等胃腸不適；口服濃縮液還需核對稀釋要求，不能當普通飲料。",
+    "en": "Sertraline can cause nausea and diarrhoea. Its oral concentrate also has dilution requirements; it is not an ordinary drink.",
+    "ja": "セルトラリンでは吐き気や下痢が起こります。経口濃縮液には希釈の指定があり、普通の飲料ではありません。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4da914d0-629e-4766-b57f-6119fa8283cf",
+    "checked": "2026-10-21",
+    "extraSource": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a58062b-e635-431a-908d-2651c6a4a21c"
+  },
+  "n06ab08": {
+    "zh": "氟伏沙明會影響多種藥物的代謝；與替扎尼定等藥物存在重要交互作用，須先核對。",
+    "en": "Fluvoxamine affects the metabolism of several medicines. Important interactions, including with tizanidine, must be checked.",
+    "ja": "フルボキサミンは複数の薬の代謝に影響します。チザニジンなどとの重要な相互作用を事前に確認してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6eeb14df-6fcf-a737-5359-5744eb4accea",
+    "checked": "2026-10-21"
+  },
+  "n06ab10": {
+    "zh": "艾司西酞普蘭可能造成低血鈉；新出現明顯無力、混亂或步態不穩，需要醫療評估。",
+    "en": "Escitalopram can cause low blood sodium. New marked weakness, confusion or unsteadiness needs medical assessment.",
+    "ja": "エスシタロプラムでは低ナトリウム血症が起こることがあります。強い脱力、混乱、ふらつきは受診を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca5e4559-736b-478e-a9e2-be4d9ff8a148",
+    "checked": "2026-10-21"
+  },
+  "n06af03": {
+    "zh": "苯乙肼與高酪胺食物可能引發高血壓危象；熟成乳酪等飲食限制須逐項確認。",
+    "en": "Phenelzine with high-tyramine foods can cause a hypertensive crisis. Check dietary restrictions, including aged cheeses.",
+    "ja": "フェネルジンとチラミンの多い食品は高血圧クリーゼを招くことがあります。熟成チーズなどの食事制限を確認を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa041652-fdde-4794-a8d2-279dd309e075",
+    "checked": "2026-10-21"
+  },
+  "n06af04": {
+    "zh": "反苯環丙胺除了飲食與合用藥限制，也可能造成姿勢性低血壓；起身昏厥須回報。",
+    "en": "Tranylcypromine has food and drug restrictions and may cause postural hypotension. Report fainting on standing.",
+    "ja": "トラニルシプロミンには食事・併用薬の制限があり、起立性低血圧も起こります。立つ際の失神は相談を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c14a558-2df4-4d93-97dd-640dec6ee785",
+    "checked": "2026-10-21"
+  },
+  "n06ax05": {
+    "zh": "曲唑酮罕見但可引起持續勃起；勃起持續超過四小時應立即就醫。",
+    "en": "Trazodone can rarely cause priapism. An erection lasting over four hours needs immediate medical care.",
+    "ja": "トラゾドンはまれに持続勃起を起こします。勃起が4時間を超えて続く場合は直ちに受診してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71961ab1-951d-1493-f76c-2ff25cca2a85",
+    "checked": "2026-10-21"
+  },
+  "n06ax11": {
+    "zh": "米氮平可能增加食慾、體重，也常見嗜睡；睡得更久不等於所有症狀都已改善。",
+    "en": "Mirtazapine may increase appetite and weight and often causes drowsiness. More sleep alone does not establish recovery.",
+    "ja": "ミルタザピンは食欲・体重を増やし、眠気も起こします。長く眠れたことだけで回復とは判断できません。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=741f6cb9-d990-bfd0-e053-2991aa0a7adc",
+    "checked": "2026-10-21"
+  },
+  "n06ax12": {
+    "zh": "安非他酮有癲癇發作風險；緩釋片不可壓碎，也不能因漏服而自行補成雙倍。",
+    "en": "Bupropion carries a seizure risk. Do not crush extended-release tablets or double a dose to make up for one missed.",
+    "ja": "ブプロピオンにはけいれんのリスクがあります。徐放錠を砕いたり、飲み忘れを倍量で補ったりしないでください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75b1e027-4c5d-46e5-98ee-033e67bd411c",
+    "checked": "2026-10-21"
+  },
+  "n06ax16": {
+    "zh": "文拉法辛可能升高血壓；既有高血壓及治療中的血壓變化都需要追蹤。",
+    "en": "Venlafaxine can raise blood pressure. Existing hypertension and changes during treatment need monitoring.",
+    "ja": "ベンラファキシンは血圧を上げることがあります。高血圧の既往と治療中の血圧変化を確認してください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a9e207a-aba5-4ecb-b7b6-7c1e38be5ac9",
+    "checked": "2026-10-21"
+  },
+  "n06ax21": {
+    "zh": "度洛西汀可能造成肝損傷；大量飲酒或已有肝病者，須在開始前讓醫師評估。",
+    "en": "Duloxetine can cause liver injury. Substantial alcohol use or existing liver disease needs assessment before treatment.",
+    "ja": "デュロキセチンは肝障害を起こすことがあります。多量飲酒や肝疾患がある場合は開始前に医師の評価を。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a105a648-6a97-4151-b9de-d7eac90a8f79",
+    "checked": "2026-10-21"
+  },
+  "n06ax22": {
+    "zh": "阿戈美拉汀需要肝功能追蹤；深色尿、眼白變黃或不明疲倦，應立即聯絡醫師。",
+    "en": "Agomelatine requires liver-function monitoring. Dark urine, yellow eyes or unexplained fatigue need immediate medical advice.",
+    "ja": "アゴメラチンでは肝機能の経過観察が必要です。濃い尿、白目の黄ばみ、原因不明の疲労は直ちに医師へ。",
+    "source": "https://www.medicines.org.uk/emc/product/9875/smpc",
+    "checked": "2026-10-21"
+  },
+  "n06ax23": {
+    "zh": "去甲文拉法辛突然停用可能造成停藥症狀；緩釋片應整片吞服，不可壓碎。",
+    "en": "Abrupt desvenlafaxine withdrawal can cause discontinuation symptoms. Swallow extended-release tablets whole; do not crush them.",
+    "ja": "デスベンラファキシンの急な中止は離脱症状の原因になります。徐放錠は砕かず、そのまま飲んでください。",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd203d2-477e-4d12-a875-cb8009f42410",
+    "checked": "2026-10-21"
+  },
+  "n06ax26": {
+    "zh": "伏硫西汀常見噁心；與其他影響血清素的藥物合用，還須留意血清素症候群風險。",
+    "en": "Nausea is common with vortioxetine. Other serotonergic medicines also raise the concern of serotonin syndrome.",
+    "ja": "ボルチオキセチンでは吐き気がよくみられます。他のセロトニン作動薬との併用はセロトニン症候群にも注意。",
+    "source": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=cb1e9df4-dd74-4073-9d78-bb55593dd000&type=pdf",
+    "checked": "2026-10-21"
+  },
+  "tcm-anshen-bunao": {
+    "zh": "安神補腦液也有胃腸不適、嗜睡及肝功能指標異常的報告；中成藥同樣需要觀察不良反應。",
+    "en": "Anshen Bunao Ye has reports of stomach upset, drowsiness and abnormal liver tests. Adverse effects still need attention.",
+    "ja": "安神補脳液にも胃腸症状、眠気、肝機能検査値異常の報告があります。中成薬でも副作用の観察は必要です。",
+    "source": "https://www.lunan.com.cn/Product/Product/instruction/id/78.html",
+    "checked": "2026-10-21"
+  },
+  "tcm-wuling": {
+    "zh": "烏靈膠囊的安全性監測中有口乾報告；不適持續時應回報，不能把中成藥當作沒有副作用。",
+    "en": "Dry mouth has been reported in Wuling capsule safety monitoring. Report persistent symptoms; herbal products are not free of adverse effects.",
+    "ja": "烏霊膠囊の安全性調査には口の渇きの報告があります。続く不調は相談を。中成薬でも副作用は起こります。",
+    "source": "https://www.zuoli.com/civilization_detail.aspx?id=827&k1=2&k2=17",
+    "checked": "2026-10-21"
+  },
+  "tcm-shugan-jieyu": {
+    "zh": "舒肝解鬱膠囊含貫葉金絲桃；說明書記載噁心、頭暈等反應，合用其他藥時需先核對。",
+    "en": "Shugan Jieyu contains St John’s wort. Its leaflet reports nausea and dizziness; check other medicines before combining them.",
+    "ja": "舒肝解鬱膠囊にはセイヨウオトギリソウが含まれます。吐き気・めまい等の記載があり、併用薬の確認が必要です。",
+    "source": "https://www.cnkh.com/productnew/17147.htm",
+    "checked": "2026-10-21"
+  },
+  "tcm-tianmeng": {
+    "zh": "甜夢口服液含製馬錢子，不宜多服久服；孕婦禁用，不能因名稱溫和便忽略禁忌。",
+    "en": "Tianmeng oral liquid contains processed nux-vomica and should not be overused or used for prolonged periods. It is contraindicated in pregnancy.",
+    "ja": "甜夢口服液には加工したマチンシが含まれ、過量・長期使用を避ける注意があります。妊婦には禁忌です。",
+    "source": "https://www.rongchang.com/index.php?cid=14&id=322&v=show",
+    "checked": "2026-10-21"
+  }
+}

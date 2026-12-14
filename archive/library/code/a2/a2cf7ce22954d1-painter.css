@@ -1,0 +1,142 @@
+/* Generated texture under the active fields of the staff photo terminal. */
+#modal:has(#employee-form) {
+ width: 1180px;
+ max-height: 955px;
+ color: #e0ebdf;
+ background: #132227;
+ border: 1px solid #51696d;
+ outline: 0;
+ box-shadow: 0 18px 48px #061015da;
+}
+#modal:has(#employee-form) #dialog-timer {display: none}
+#modal:has(#employee-form) .modal-title {
+ margin: 0 0 15px;
+ color: #d9e8e1;
+ font-size: 28px;
+}
+#modal:has(#employee-form) #modal-content {padding: 18px 24px 24px}
+#modal #employee-form .employee-editor {
+ display: grid;
+ grid-template-columns: 37.6% minmax(0,1fr);
+ gap: 0;
+ min-height: 623px;
+ padding: 0;
+ background: #253b3b url('./assets/characters/registration-console.png') center / 100% 100% no-repeat;
+ border: 0;
+ box-shadow: 0 8px 12px #051013ba;
+}
+#modal #employee-form .identity-preview {
+ position: relative;
+ align-self: stretch;
+ min-width: 0;
+ padding: 0;
+ background: transparent;
+ border: 0;
+ box-shadow: none;
+ color: #e7eee4;
+}
+#modal #identity-canvas {
+ position: absolute;
+ inset: 17% auto auto 54%;
+ display: block;
+ width: 75%;
+ height: 54%;
+ object-fit: contain;
+ object-position: bottom;
+ transform: translateX(-50%);
+ image-rendering: pixelated;
+ filter: drop-shadow(2px 3px 5px #06111398);
+}
+#modal .identity-camera {
+ position: absolute;
+ top: 70.6%;
+ left: 54%;
+ width: 66%;
+ transform: translateX(-50%);
+ display: grid;
+ grid-template-columns: 1fr 1.45fr 1fr;
+ gap: 5px;
+}
+#modal #employee-form .identity-proof {
+ position: absolute;
+ inset: 80.4% 13% auto 21%;
+ min-height: 42px;
+ padding: 4px 8px;
+ display: flex;
+ align-items: center;
+ gap: 9px;
+ background: #ddd5b8;
+ border: 1px solid #f5e8c4;
+ box-shadow: 1px 3px 3px #121714c2;
+ color: #222d2a;
+ transform: rotate(-.45deg);
+ text-align: left;
+}
+#modal #employee-form #identity-proof-photo {width: 32px;height: 39px;flex: none;image-rendering: pixelated}
+#modal #employee-form .identity-proof div {min-width: 0}
+#modal #employee-form .identity-proof span {display: block;font-size: 11px}
+#modal #employee-form .identity-proof strong {
+ display: block;
+ margin-top: 2px;
+ font-size: 16px;
+ overflow-wrap: anywhere;
+}
+#modal #employee-form .identity-fields {
+ min-width: 0;
+ align-self: center;
+ padding: 20px 9% 21px 8%;
+ background: transparent;
+ border: 0;
+ box-shadow: none;
+ color: #e6ede3;
+}
+#modal #employee-form .identity-components {gap: 5px;padding: 8px 0 0}
+#modal #employee-form .identity-components > div {
+ grid-template-columns: 108px 37px minmax(0,1fr) 37px;
+ min-height: 32px;
+ gap: 5px;
+}
+#modal #employee-form .identity-components output {
+ display: grid;
+ place-items: center;
+ min-height: 31px;
+ padding: 3px 6px;
+ color: #e4eee5;
+ background: #1b2c31 url('./assets/characters/readout.png') center / 100% 100% no-repeat;
+ border: 1px solid #526a6a;
+ box-shadow: inset 0 1px 3px #071013a8;
+ text-align: center;
+}
+#modal #employee-form :is(button,.identity-species select) {
+ min-height: 31px;
+ padding: 3px 8px;
+ color: #e9eee3;
+ background: #394f53 url('./assets/characters/key-steel.png') center / 100% 100% no-repeat;
+ border: 1px solid #6c8580;
+ border-bottom-color: #162931;
+ box-shadow: 1px 2px #091719;
+}
+#modal #employee-form .breed-grid button {min-height: 47px}
+#modal #employee-form input.nickname-input {
+ min-height: 39px;
+ color: #e4ece2;
+ background: #15292d url('./assets/characters/readout.png') center / 100% 100% no-repeat;
+ border: 1px solid #78938c;
+ box-shadow: inset 0 2px 4px #0b1417ad;
+}
+#modal #employee-form .nickname-meta {margin: 4px 0 0;color: #c2d3cc}
+#modal #employee-form #nickname-error {color: #f5c9a2}
+#modal #employee-form #nickname-error:empty {display: none}
+#modal #employee-form :is(.identity-sex,.identity-species) {
+ min-height: 36px;
+ padding-block: 5px;
+ border-color: #6a8b895e;
+}
+#modal #employee-form :is(button[aria-pressed=true],button:hover,button:focus-visible,button[type=submit]) {
+ color: #282c24;
+ background: #d3c5a4 url('./assets/characters/key-brass.png') center / 100% 100% no-repeat;
+ outline: 1px solid #f1e6c9;
+ outline-offset: -2px;
+}
+#modal #employee-form .modal-actions {margin: 12px 0 0}
+#modal #employee-form .modal-actions button {min-height: 37px;padding-inline: 13px}

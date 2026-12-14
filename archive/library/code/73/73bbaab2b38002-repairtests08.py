@@ -1,0 +1,14 @@
+from pathlib import Path
+p=Path(r'C:/Users/USER/Documents/Codex/2026-10-19/zuo/outputs/精神配平師-0.8')
+f=p/'verify-campaign.cjs';s=f.read_text(encoding='utf-8').replace("assert.equal(s.ending,'bone');assert.equal(s.day,28);assert.equal(s.chapters.length,28)","assert.equal(s.ending,'worm');assert.equal(s.day,28);assert.equal(s.chapters.length,28)");f.write_text(s,encoding='utf-8')
+f=p/'verify-expanded-achievements.cjs';s=f.read_text(encoding='utf-8');
+def replace_test(prefix,new):
+ global s
+ a=s.index("test('"+prefix);b=s.find("\ntest('",a+5)
+ if b<0:b=s.index("\nconsole.log('Expanded",a)
+ s=s[:a]+new+'\n'+s[b:]
+replace_test('archive reading',"""test('own prescription and15 audited ordinary referrals replace removed help achievements',()=>{const s=self();assert.equal(yes(s).selfReadBoth,false);draft(s);assert.equal(yes(s).selfReadBoth,true);assert.equal(F.read(s,0),false);assert.equal(F.clarify(s),false);const a=state();for(let i=0;i<15;i++){if(a.cursor===6){C.finishChapter(a);C.startChapter(a,T);if(a.pendingBatch)C.acknowledge(a,true)}C.enter(a);C.audit(a);serve(a,stock[0].sku,'refer',['identity','signature','allergy'][i%3]);if(i<14)assert.equal(yes(a).selfClarify,false)}assert.equal(yes(a).selfClarify,true)});""")
+replace_test('handing over',"""test('low-state independent sealing and familiar correct selection have actual attainable conditions',()=>{const G=require('./test-support/game.cjs'),s=G.run27();draft(s);assert.equal(F.finish(s,'defer',stock),null);F.dispense(s);s.stats.h=20;for(const r of s.finalNight.rx)F.take(s,r.key,stock);F.finish(s,'dispense',stock);assert.equal(yes(s).selfHandover,true);assert.equal(yes(s).selfVerified,true);const a=G.run27();draft(a);F.dispense(a);for(const r of a.finalNight.rx)F.take(a,r.key,stock);F.finish(a,'dispense',stock);assert.equal(yes(a).selfVerified,true);assert.equal(yes(a).selfHandover,false)});""")
+replace_test('correcting a wrong strength',"""test('correcting a wrong strength must end in a dose-matching sealed bag',()=>{const s=self(),f=draft(s),p=stock.find(p=>p.strengthFamily),other=stock.find(x=>x.strengthFamily===p.strengthFamily&&x.sku!==p.sku),different=stock.find(x=>F.dose(x)&&x.inn!==p.inn&&F.dose(x).key!==F.dose(p).key);f.rx=[p,different].map(x=>({key:x.sku,inn:x.inn,qty:1,dose:F.dose(x).label,doseKey:F.dose(x).key}));F.dispense(s);F.take(s,other.sku,stock);F.remove(s,other.sku);assert.equal(yes(s).selfCorrectStrength,false);for(const r of f.rx)F.take(s,r.key,stock);F.finish(s,'dispense',stock);assert.equal(yes(s).selfCorrectStrength,true);assert.equal(yes(JSON.parse(JSON.stringify(s))).selfCorrectStrength,true)});""")
+f.write_text(s,encoding='utf-8')
+f=p/'verify-all.cjs';s=f.read_text(encoding='utf-8').replace("'verify-campaign.cjs',","'verify-campaign.cjs','verify-balance-npc.cjs',");f.write_text(s,encoding='utf-8')

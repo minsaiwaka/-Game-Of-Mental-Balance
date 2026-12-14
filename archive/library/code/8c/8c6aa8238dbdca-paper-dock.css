@@ -1,0 +1,15 @@
+/* Two large paper heads, no extra tool strip; all final text stays unscaled. */
+#stage .documents{overflow:hidden}
+#stage .paper.paper-dock{align-self:stretch}
+#stage .paper-dock-content{min-width:0}
+#stage .paper.paper-dock-shut{height:72px!important;min-height:72px!important;max-height:72px!important;padding:0!important;align-self:start;overflow:hidden!important;cursor:grab;background-size:100% 440px!important;background-repeat:no-repeat!important;background-position:top center}
+#stage .paper-dock-handle{display:flex;align-items:center;justify-content:flex-start;position:relative;width:100%;height:72px;min-height:72px;box-sizing:border-box;padding:14px 28px 17px 36px;text-align:left;background:transparent;color:#000;border:0;font-size:21px;line-height:1.5;touch-action:none;cursor:grab;user-select:none}
+#stage .paper-dock-handle:after{content:'';position:absolute;width:34px;height:3px;bottom:8px;left:calc(50% - 17px);background:#000;box-shadow:0 4px 0 #000}
+#stage .paper-dock-handle:active{cursor:grabbing}
+#stage .paper-dock-handle:hover{background:transparent;color:#000;outline:3px double #000;outline-offset:-7px}
+#stage .paper-dock-handle:focus-visible{outline:3px double #000;outline-offset:-7px}
+#stage .paper.paper-dock-idle{visibility:hidden;pointer-events:none}
+#stage .paper.paper-dock-opening{animation:paper-dock-draw .15s steps(3,end)}
+@keyframes paper-dock-draw{from{clip-path:inset(0 0 calc(100% - 72px) 0);transform:translateY(-6px)}to{clip-path:inset(0);transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){#stage .paper.paper-dock-opening{animation:none}}
+html[lang=en] #stage .paper-dock-handle{font-size:18px}

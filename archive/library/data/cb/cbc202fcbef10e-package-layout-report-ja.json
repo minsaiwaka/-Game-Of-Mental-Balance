@@ -1,0 +1,6175 @@
+[
+  {
+    "id": "n03ae01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クロナゼパム",
+        "fontSize": 14,
+        "lines": [
+          "クロナゼパム"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.5 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "0.5 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          87,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03af01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "カルバマゼピン",
+        "fontSize": 14,
+        "lines": [
+          "カルバマゼピン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          127,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CARBAMAZEPINE",
+        "fontSize": 10,
+        "lines": [
+          "CARBAMAZEPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "200 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "200 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          88,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ag01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "バルプロ酸軟カプセル",
+        "fontSize": 14,
+        "lines": [
+          "バルプロ酸軟カプセル"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          183,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VALPROIC ACID",
+        "fontSize": 10,
+        "lines": [
+          "VALPROIC ACID"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          118,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "250 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "250 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          132,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N03AG01",
+        "fontSize": 9,
+        "lines": [
+          "N03AG01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ax09",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ラモトリギン",
+        "fontSize": 14,
+        "lines": [
+          "ラモトリギン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LAMOTRIGINE",
+        "fontSize": 10,
+        "lines": [
+          "LAMOTRIGINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N03AX09",
+        "fontSize": 9,
+        "lines": [
+          "N03AX09"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ad01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ハロペリドール",
+        "fontSize": 14,
+        "lines": [
+          "ハロペリドール"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "HALOPERIDOL",
+        "fontSize": 10,
+        "lines": [
+          "HALOPERIDOL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          108,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AD01",
+        "fontSize": 9,
+        "lines": [
+          "N05AD01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ae04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ジプラシドン",
+        "fontSize": 14,
+        "lines": [
+          "ジプラシドン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ZIPRASIDONE",
+        "fontSize": 10,
+        "lines": [
+          "ZIPRASIDONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AE04",
+        "fontSize": 9,
+        "lines": [
+          "N05AE04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ae05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ルラシドン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "ルラシドン塩酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LURASIDONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "LURASIDONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          111,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クロザピン",
+        "fontSize": 14,
+        "lines": [
+          "クロザピン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          99,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLOZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "CLOZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          82,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "オランザピン",
+        "fontSize": 14,
+        "lines": [
+          "オランザピン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "OLANZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "OLANZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          88,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クエチアピン",
+        "fontSize": 14,
+        "lines": [
+          "クエチアピン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05al05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アミスルプリド",
+        "fontSize": 14,
+        "lines": [
+          "アミスルプリド"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AMISULPRIDE",
+        "fontSize": 10,
+        "lines": [
+          "AMISULPRIDE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "200 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "200 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          102,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AL05",
+        "fontSize": 9,
+        "lines": [
+          "N05AL05"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05an01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "炭酸リチウム",
+        "fontSize": 14,
+        "lines": [
+          "炭酸リチウム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LITHIUM CARBONATE",
+        "fontSize": 10,
+        "lines": [
+          "LITHIUM CARBONATE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          142,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "300 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "300 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          132,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AN01",
+        "fontSize": 9,
+        "lines": [
+          "N05AN01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax08",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "リスペリドン",
+        "fontSize": 14,
+        "lines": [
+          "リスペリドン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "RISPERIDONE",
+        "fontSize": 10,
+        "lines": [
+          "RISPERIDONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          89,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX08",
+        "fontSize": 9,
+        "lines": [
+          "N05AX08"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アリピプラゾール",
+        "fontSize": 14,
+        "lines": [
+          "アリピプラゾール"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax13",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "パリペリドン徐放錠",
+        "fontSize": 14,
+        "lines": [
+          "パリペリドン徐放錠"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          169,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PALIPERIDONE ER",
+        "fontSize": 10,
+        "lines": [
+          "PALIPERIDONE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          130,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "3 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "3 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX13",
+        "fontSize": 9,
+        "lines": [
+          "N05AX13"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax16",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ブレクスピプラゾール",
+        "fontSize": 14,
+        "lines": [
+          "ブレクスピプラゾール"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          183,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BREXPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "BREXPIPRAZOLE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          120,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          89,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX16",
+        "fontSize": 9,
+        "lines": [
+          "N05AX16"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ジアゼパム",
+        "fontSize": 14,
+        "lines": [
+          "ジアゼパム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DIAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "DIAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          90,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA01",
+        "fontSize": 9,
+        "lines": [
+          "N05BA01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "オキサゼパム",
+        "fontSize": 14,
+        "lines": [
+          "オキサゼパム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "OXAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "OXAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          91,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          125,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA04",
+        "fontSize": 9,
+        "lines": [
+          "N05BA04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba06",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ロラゼパム",
+        "fontSize": 14,
+        "lines": [
+          "ロラゼパム"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          99,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LORAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "LORAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          83,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          75,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アルプラゾラム",
+        "fontSize": 14,
+        "lines": [
+          "アルプラゾラム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "0.25 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          107,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05bb01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ヒドロキシジン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "ヒドロキシジン塩酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          169,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "HYDROXYZINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "HYDROXYZINE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          117,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05be01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ブスピロン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "ブスピロン塩酸塩"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          155,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BUSPIRONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "BUSPIRONE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          95,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BE01",
+        "fontSize": 9,
+        "lines": [
+          "N05BE01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cd07",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "テマゼパム",
+        "fontSize": 14,
+        "lines": [
+          "テマゼパム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TEMAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "TEMAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          97,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          125,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05CD07",
+        "fontSize": 9,
+        "lines": [
+          "N05CD07"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cf02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ゾルピデム酒石酸塩",
+        "fontSize": 14,
+        "lines": [
+          "ゾルピデム酒石酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          155,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ZOLPIDEM TARTRATE",
+        "fontSize": 10,
+        "lines": [
+          "ZOLPIDEM TARTRATE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          129,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cf04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "エスゾピクロン",
+        "fontSize": 14,
+        "lines": [
+          "エスゾピクロン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ESZOPICLONE",
+        "fontSize": 10,
+        "lines": [
+          "ESZOPICLONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          108,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05CF04",
+        "fontSize": 9,
+        "lines": [
+          "N05CF04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "イミプラミン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "イミプラミン塩酸塩"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          169,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "IMIPRAMINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "IMIPRAMINE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          123,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA02",
+        "fontSize": 9,
+        "lines": [
+          "N06AA02"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クロミプラミン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "クロミプラミン塩酸塩"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          183,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLOMIPRAMINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "CLOMIPRAMINE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          136,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA04",
+        "fontSize": 9,
+        "lines": [
+          "N06AA04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa09",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アミトリプチリン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "アミトリプチリン塩酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          183,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AMITRIPTYLINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "AMITRIPTYLINE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          127,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa10",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ノルトリプチリン",
+        "fontSize": 14,
+        "lines": [
+          "ノルトリプチリン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          155,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "NORTRIPTYLINE",
+        "fontSize": 10,
+        "lines": [
+          "NORTRIPTYLINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / カプセル\n（ノルトリプチリンとして）",
+        "fontSize": 8,
+        "lines": [
+          "25 mg / カプセル",
+          "（ノルトリプチリンとして）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          147,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA10",
+        "fontSize": 9,
+        "lines": [
+          "N06AA10"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ドキセピン",
+        "fontSize": 14,
+        "lines": [
+          "ドキセピン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DOXEPIN",
+        "fontSize": 10,
+        "lines": [
+          "DOXEPIN"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          84,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / カプセル\n（ドキセピンとして）",
+        "fontSize": 8,
+        "lines": [
+          "10 mg / カプセル",
+          "（ドキセピンとして）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          123,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA12",
+        "fontSize": 9,
+        "lines": [
+          "N06AA12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "フルオキセチン",
+        "fontSize": 14,
+        "lines": [
+          "フルオキセチン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "FLUOXETINE",
+        "fontSize": 10,
+        "lines": [
+          "FLUOXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB03",
+        "fontSize": 9,
+        "lines": [
+          "N06AB03"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "シタロプラム",
+        "fontSize": 14,
+        "lines": [
+          "シタロプラム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CITALOPRAM",
+        "fontSize": 10,
+        "lines": [
+          "CITALOPRAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB04",
+        "fontSize": 9,
+        "lines": [
+          "N06AB04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "パロキセチン",
+        "fontSize": 14,
+        "lines": [
+          "パロキセチン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PAROXETINE",
+        "fontSize": 10,
+        "lines": [
+          "PAROXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB05",
+        "fontSize": 9,
+        "lines": [
+          "N06AB05"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "セルトラリン",
+        "fontSize": 14,
+        "lines": [
+          "セルトラリン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab08",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "フルボキサミンマレイン酸塩",
+        "fontSize": 14,
+        "lines": [
+          "フルボキサミンマレイン酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          211,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "FLUVOXAMINE MALEATE",
+        "fontSize": 10,
+        "lines": [
+          "FLUVOXAMINE MALEATE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          141,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab10",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "エスシタロプラム",
+        "fontSize": 14,
+        "lines": [
+          "エスシタロプラム"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ESCITALOPRAM",
+        "fontSize": 10,
+        "lines": [
+          "ESCITALOPRAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          100,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06af03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "フェネルジン",
+        "fontSize": 14,
+        "lines": [
+          "フェネルジン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PHENELZINE",
+        "fontSize": 10,
+        "lines": [
+          "PHENELZINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          88,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / 錠\n（フェネルジンとして）",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / 錠",
+          "（フェネルジンとして）"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          139,
+          181
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06af04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "トラニルシプロミン",
+        "fontSize": 14,
+        "lines": [
+          "トラニルシプロミン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          169,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRANYLCYPROMINE",
+        "fontSize": 10,
+        "lines": [
+          "TRANYLCYPROMINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          132,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 錠\n（トラニルシプロミンとして）",
+        "fontSize": 8,
+        "lines": [
+          "10 mg / 錠",
+          "（トラニルシプロミンとして）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          155,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AF04",
+        "fontSize": 9,
+        "lines": [
+          "N06AF04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "トラゾドン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "トラゾドン塩酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ミルタザピン",
+        "fontSize": 14,
+        "lines": [
+          "ミルタザピン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ブプロピオン塩酸塩徐放錠",
+        "fontSize": 12,
+        "lines": [
+          "ブプロピオン塩酸塩徐放錠"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          187,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BUPROPION HCL XL",
+        "fontSize": 10,
+        "lines": [
+          "BUPROPION HCL XL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          136,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "150 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "150 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX12",
+        "fontSize": 9,
+        "lines": [
+          "N06AX12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax16",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ベンラファキシン徐放カプセル",
+        "fontSize": 10,
+        "lines": [
+          "ベンラファキシン徐放カプセル"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          183,
+          95
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VENLAFAXINE ER",
+        "fontSize": 10,
+        "lines": [
+          "VENLAFAXINE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          125,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "75 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "75 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX16",
+        "fontSize": 9,
+        "lines": [
+          "N06AX16"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax21",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "デュロキセチン腸溶カプセル",
+        "fontSize": 12,
+        "lines": [
+          "デュロキセチン腸溶カプセル"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          199,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DULOXETINE DR",
+        "fontSize": 10,
+        "lines": [
+          "DULOXETINE DR"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "30 mg / カプセル",
+        "fontSize": 10,
+        "lines": [
+          "30 mg / カプセル"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX21",
+        "fontSize": 9,
+        "lines": [
+          "N06AX21"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax22",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アゴメラチン",
+        "fontSize": 14,
+        "lines": [
+          "アゴメラチン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AGOMELATINE",
+        "fontSize": 10,
+        "lines": [
+          "AGOMELATINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          94,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax23",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "デスベンラファキシン徐放錠",
+        "fontSize": 12,
+        "lines": [
+          "デスベンラファキシン徐放錠"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          199,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DESVENLAFAXINE ER",
+        "fontSize": 10,
+        "lines": [
+          "DESVENLAFAXINE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          143,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 錠\n（デスベンラファキシンとして）",
+        "fontSize": 8,
+        "lines": [
+          "50 mg / 錠",
+          "（デスベンラファキシンとして）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          163,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX23",
+        "fontSize": 9,
+        "lines": [
+          "N06AX23"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax26",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ボルチオキセチン",
+        "fontSize": 14,
+        "lines": [
+          "ボルチオキセチン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          155,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VORTIOXETINE",
+        "fontSize": 10,
+        "lines": [
+          "VORTIOXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          113,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          95,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX26",
+        "fontSize": 9,
+        "lines": [
+          "N06AX26"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax08-oral-solution",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "リスペリドン内服液",
+        "fontSize": 14,
+        "lines": [
+          "リスペリドン内服液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          186,
+          86
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "RISPERIDONE ORAL SOLUTION",
+        "fontSize": 10,
+        "lines": [
+          "RISPERIDONE ORAL",
+          "SOLUTION"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          153,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / mL",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / mL"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          108,
+          157
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-oral-concentrate",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "セルトラリン内服濃縮液",
+        "fontSize": 12,
+        "lines": [
+          "セルトラリン内服濃縮液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          192,
+          84
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE ORAL CONCENTRATE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE ORAL",
+          "CONCENTRATE"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          148,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / mL\n（セルトラリンとして）",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / mL",
+          "（セルトラリンとして）"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          170,
+          171
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ag01-oral-solution",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "バルプロ酸内服液（ナトリウム塩）",
+        "fontSize": 12,
+        "lines": [
+          "バルプロ酸内服液（ナト",
+          "リウム塩）"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          192,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VALPROIC ACID ORAL SOLUTION (AS SODIUM SALT)",
+        "fontSize": 10,
+        "lines": [
+          "VALPROIC ACID ORAL",
+          "SOLUTION (AS SODIUM",
+          "SALT)"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          169,
+          140
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "250 mg / 5 mL\n（バルプロ酸として）",
+        "fontSize": 10,
+        "lines": [
+          "250 mg / 5 mL",
+          "（バルプロ酸として）"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          160,
+          171
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-anshen-bunao",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "安神補脳液",
+        "fontSize": 14,
+        "lines": [
+          "安神補脳液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          130,
+          86
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ANSHEN BUNAO ORAL LIQUID",
+        "fontSize": 10,
+        "lines": [
+          "ANSHEN BUNAO ORAL",
+          "LIQUID"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          160,
+          129
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mL / 本",
+        "fontSize": 10,
+        "lines": [
+          "10 mL / 本"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          113,
+          158
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-wuling",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "烏霊カプセル",
+        "fontSize": 14,
+        "lines": [
+          "烏霊カプセル"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "WULING CAPSULES",
+        "fontSize": 10,
+        "lines": [
+          "WULING CAPSULES"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          131,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.33 g / カプセル\n（製剤充填量）",
+        "fontSize": 8,
+        "lines": [
+          "0.33 g / カプセル",
+          "（製剤充填量）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          114,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "TCM-WULING",
+        "fontSize": 9,
+        "lines": [
+          "TCM-WULING"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          119,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-shugan-jieyu",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "舒肝解鬱カプセル",
+        "fontSize": 14,
+        "lines": [
+          "舒肝解鬱カプセル"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          155,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SHUGAN JIEYU CAPSULES",
+        "fontSize": 10,
+        "lines": [
+          "SHUGAN JIEYU CAPSULES"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          166,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.36 g / カプセル\n（製剤充填量）",
+        "fontSize": 8,
+        "lines": [
+          "0.36 g / カプセル",
+          "（製剤充填量）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          114,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "TCM-SHUGAN-JIEYU",
+        "fontSize": 9,
+        "lines": [
+          "TCM-SHUGAN-JIEYU"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          149,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-tianmeng",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "甜夢内服液",
+        "fontSize": 14,
+        "lines": [
+          "甜夢内服液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          130,
+          86
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TIANMENG ORAL LIQUID",
+        "fontSize": 10,
+        "lines": [
+          "TIANMENG ORAL LIQUID"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          175,
+          117
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mL / 本",
+        "fontSize": 10,
+        "lines": [
+          "10 mL / 本"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          113,
+          158
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-strength-25mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "セルトラリン",
+        "fontSize": 14,
+        "lines": [
+          "セルトラリン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06 / 25mg",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06 / 25mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          139,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "セルトラリン",
+        "fontSize": 14,
+        "lines": [
+          "セルトラリン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06 / 100mg",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06 / 100mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11-strength-30mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ミルタザピン",
+        "fontSize": 14,
+        "lines": [
+          "ミルタザピン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "30 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "30 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11-strength-45mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "ミルタザピン",
+        "fontSize": 14,
+        "lines": [
+          "ミルタザピン"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "45 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "45 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "トラゾドン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "トラゾドン塩酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          87,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05-strength-150mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "トラゾドン塩酸塩",
+        "fontSize": 14,
+        "lines": [
+          "トラゾドン塩酸塩"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "150 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "150 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          87,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04-strength-50mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クエチアピン",
+        "fontSize": 14,
+        "lines": [
+          "クエチアピン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04 / 50mg",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04 / 50mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          139,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クエチアピン",
+        "fontSize": 14,
+        "lines": [
+          "クエチアピン"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04 / 100mg",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04 / 100mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12-strength-5mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アリピプラゾール",
+        "fontSize": 14,
+        "lines": [
+          "アリピプラゾール"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12-strength-15mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アリピプラゾール",
+        "fontSize": 14,
+        "lines": [
+          "アリピプラゾール"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          141,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ae01-strength-1mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クロナゼパム",
+        "fontSize": 14,
+        "lines": [
+          "クロナゼパム"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          75,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ae01-strength-2mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "クロナゼパム",
+        "fontSize": 14,
+        "lines": [
+          "クロナゼパム"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / 錠"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12-strength-0p5mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アルプラゾラム",
+        "fontSize": 14,
+        "lines": [
+          "アルプラゾラム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.5 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "0.5 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12 / 0.5mg",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12 / 0.5mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12-strength-1mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "アルプラゾラム",
+        "fontSize": 14,
+        "lines": [
+          "アルプラゾラム"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 錠",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 錠"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          89,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12 / 1mg",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12 / 1mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          134,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  }
+]

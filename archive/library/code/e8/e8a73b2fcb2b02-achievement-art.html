@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>精神配平師 · 全成就解鎖展示</title><link rel="stylesheet" href="/game/fonts.css"><style>html,body{margin:0;background:#000;color:#fff}canvas{display:block;width:100%;height:auto;image-rendering:pixelated}</style></head><body><canvas id="achievement-art" width="1920" height="2425" aria-label="精神配平師，32項成就全部解鎖展示"></canvas><a id="export" download="mental-balance-all-achievements.png" style="position:fixed;right:16px;bottom:16px;background:white;color:black;padding:10px;border:2px solid black">下載PNG</a><script src="/game/one-bit.js"></script><script src="/game/pixel-art.js"></script><script src="/game/story-content.js"></script><script>
+document.fonts.load('24px BestTenDOT','精神配平師黑夜給了我黑色的眼睛');document.fonts.load('24px ArkPixel','精神配平師黑夜給了我黑色的眼睛');
+document.fonts.ready.then(()=>{
+ const cv=document.querySelector('canvas'),c=cv.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#000';c.fillRect(0,0,1920,2425);c.fillStyle='#fff';
+ const text=(s,x,y,size=24)=>{c.font=size+'px BestTenDOT,ArkPixel,monospace';c.textBaseline='top';c.fillText(s,x,y)};
+ const line=(x,y,w,h=2)=>c.fillRect(x,y,w,h);
+ line(64,64,1792,2);line(64,70,1792,2);line(64,236,1792,2);text('精神配平師',64,116,56);text('成就檔案 / 全部解鎖展示',64,190,24);text('32 / 32',1540,112,64);text('MENTAL BALANCE · ACHIEVEMENTS',1410,193,18);
+ function wrap(s,max){let rows=[],row='';for(const ch of s){if(row&&c.measureText(row+ch).width>max){rows.push(row);row=ch}else row+=ch}if(row)rows.push(row);return rows}
+ for(const [i,a]of STORY_CONTENT.achievements.entries()){
+  const x=64+(i%4)*452,y=270+Math.floor(i/4)*254,w=436;c.strokeStyle='#fff';c.lineWidth=2;c.strokeRect(x+1,y+1,w-2,236);
+  const icon=document.createElement('canvas');icon.width=72;icon.height=72;PixelArt.icon(icon,a.icon);c.drawImage(icon,x+24,y+24);c.strokeRect(x+23,y+23,74,74);
+  c.textAlign='right';text(String(a.number).padStart(2,'0'),x+w-24,y+26,24);text('已解鎖 / UNLOCKED',x+w-24,y+66,16);c.textAlign='left';c.font='24px BestTenDOT,ArkPixel,monospace';const rows=wrap(a.title,w-48);rows.forEach((s,j)=>text(s,x+24,y+148+j*36,24));
+ }
+ line(64,2320,1792,2);text('臨港精神衛生中心 · 07號窗口',64,2350,20);c.textAlign='right';text('展示狀態 / v0.5',1856,2350,20);cv.dataset.ready='true';cv.dataset.count=STORY_CONTENT.achievements.length;document.querySelector('#export').href=cv.toDataURL('image/png');
+});
+</script></body></html>

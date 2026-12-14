@@ -1,0 +1,59 @@
+/* Separate paper, enamel and glass so type and artwork keep their own contrast. */
+body {
+ --room-black: #081e23;
+ --room-frame: #173b3f;
+ --room-enamel: #275156;
+ --room-edge: #648f8a;
+ --room-light: #edf4e8;
+ --room-paper: #f0e7cd;
+ --room-ink: #1d362d;
+ --frame-dark: #102c34;
+ --frame-lit: #1d4750;
+ --frame-edge: #527b7c;
+ --frame-paper: #e6e8d8;
+ --frame-text: #16382e;
+}
+#stage #title-screen::before {
+ background-image: linear-gradient(116deg,#123c3690,#091e2eaa),url('./assets/workroom/worktop.png');
+}
+#stage #title-screen .title-chart {
+ border-left-color: #a8ae81;
+ background-image: linear-gradient(131deg,#fff5d798,#d4dbad43),var(--depth-case,none);
+}
+#stage #title-screen .title-menus button:is(:hover,:focus-visible) {background: #d3dfb4}
+#stage #game .workspace {background: linear-gradient(155deg,#0d3038,#345953)}
+#stage #game .window-scene {border-color: #669a94}
+#stage #game .workstation {background-color: #203e3d}
+#stage #game.night-duty .workstation {background-color: #1d2e45}
+#stage #game #documents #dossier {
+ background-image: linear-gradient(140deg,#ffedca75,#f2e7b430),var(--depth-case,none);
+}
+#stage #game #documents #prescription {
+ background-image: linear-gradient(140deg,#fff4d18a,#edf2cf55),var(--depth-rx,none);
+}
+#modal.docked:has(.medical-sheet) {
+ background-image: linear-gradient(130deg,#fff2d588,#e6e8af39),var(--depth-case,none);
+}
+#stage #game .desk-actions .dispense-button {
+ background: #cfdfaa;
+ color: #1e382e;
+ border-color: #acc691;
+}
+#stage #game .vitals #happiness-bar {background: #9bcf9d}
+#stage #game .vitals #pressure-bar {background: #d6a07d}
+#stage #game .vitals #morality-bar {background: #a6b6e6}
+#modal.docked:has(.hospital-round) {background: #14343b}
+#modal .hospital-destinations button[aria-current=location] {background: #c8ddb9;color: #153628}
+#modal .hospital-footer .primary {background: #cddfb9;color: #223b2f}
+.hospital-plate {filter: saturate(1.29) sepia(.08) contrast(1.03)}
+.hospital-round[data-night=true] .hospital-plate {filter: brightness(.78) saturate(1.32)}
+#modal:has(#employee-form) {
+ background: #102e32;
+ border-color: #497876;
+}
+#modal:has(#employee-form)::backdrop {
+ background: radial-gradient(ellipse at 47% 48%,#17433cb0,#091920ed);
+}
+#modal #employee-form .identity-proof {background: #ece1b6;color: #293b2d}
+#modal #employee-form .identity-fields label {color: #deefdc}
+#modal #employee-form .identity-components output {color: #ddf0db}

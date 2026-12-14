@@ -1,0 +1,28 @@
+const fs=require('fs'),path=require('path'),base='outputs/精神配平師-0.13.0/';
+const read=f=>fs.readFileSync(base+f,'utf8'),write=(f,s)=>fs.writeFileSync(base+f,s);
+let app=read('dist/app.js');
+const bad=`$$('[id^="patient-"]').forEach(n=>{if(n.tagName!=='CANVAS')n.textContent=''})`;
+if(!app.includes(bad))throw Error('clear branch not found');
+app=app.replace(bad,`for(const id of ['patient-id','patient-name','patient-meta','patient-dept','patient-occupation','patient-marital','patient-complaint','patient-illness','patient-diagnosis','patient-allergy','patient-extra','patient-story'])$('#'+id).textContent=''`);
+app=app.replace(`$('#patient-meta').textContent=c.fox?'？？？ / ？？？ / ？？？':(c.fox?'？？？ / ？？？ / ？？？':c.gender+' / '+c.age+'歲 / '+c.region);`,`$('#patient-meta').textContent=c.fox?'？？？ / ？？？ / ？？？':c.gender+' / '+c.age+'歲 / '+c.region;$('#patient-dept').textContent=c.fox?'？？？':'精神科 · 普通門診';`);
+app=app.replace(`const n=$('#intro-queue');if(n)n.textContent=C.PER`,`const n=$('#intro-queue');if(n){const step=Math.floor(Date.now()/720),ticket=String((Math.imul(s.seed^step^s.chapter,1664525)>>>0)%999+1).padStart(3,'0');if(n.textContent!==ticket)n.textContent=ticket}`);
+app=app.replace(`<b id="intro-queue">0</b>`,`<b id="intro-queue" aria-live="off">007</b>`);
+app=app.replace(`paused=settingsPaused;if(paused){MusicDirector.setPaused(true);return pausePanel()}const back=settingsBack;settingsBack=null;if(back){back();return}`,`paused=settingsPaused;const back=settingsBack;settingsBack=null;if(back){back();return}if(paused){MusicDirector.setPaused(true);return pausePanel()}`);
+write('dist/app.js',app);
+let css=read('dist/experience.css');
+css=css.replace(/\.brand-mark(?=[ {])/g,'#brand-splash .brand-signature').replace('#brand-splash.ready .brand-mark','#brand-splash.ready .brand-signature').replace(/\.brand-mark svg/g,'#brand-splash .brand-signature svg').replace(/\.brand-mark p/g,'#brand-splash .brand-signature p');
+// Remove the legacy picture-only override: labels must remain readable at 1080p.
+css=css.replace('#stage .medicine>b,#stage .medicine>small{display:none}','#stage .medicine>b,#stage .medicine>small{display:block}');
+css+=`\n#brand-splash .brand-signature{width:auto;height:auto;border:0;background:transparent;box-shadow:none;color:#fff;line-height:1.5;transform:none}\n#title-screen .title-studio{position:absolute;left:58px;bottom:40px;width:190px;border:0;background:transparent;color:#fff;padding:0;display:flex;flex-direction:column;align-items:center;gap:16px}\n#title-screen .title-studio svg{display:block;width:170px;height:112px;filter:invert(1)}\n#title-screen .title-studio span{font-size:18px;letter-spacing:2px}\n#stage .medicine{min-height:181px;padding:6px 5px 9px;justify-content:flex-start;gap:4px}\n#stage .medicine .package-thumb{height:111px;width:100%;margin:0;flex-shrink:0}\n#stage .medicine>b{font-size:16px;line-height:1.4;min-height:23px;margin:0;font-weight:400;overflow-wrap:anywhere}\n#stage .medicine>small{font-size:15px;line-height:1.4;min-height:21px;overflow-wrap:anywhere}\n#stage .medicine>small.dosage-form{display:none}\n#intro-queue{display:inline-block;width:3ch;text-align:right;font-variant-numeric:tabular-nums;animation:ticket-pulse 720ms step-end infinite}\n@keyframes ticket-pulse{0%,83%,100%{opacity:1}84%,93%{opacity:.25}}\n@media(prefers-reduced-motion:reduce){#intro-queue{animation:none}}\n`;
+write('dist/experience.css',css);
+let html=read('dist/index.html');html=html.replace('<div class="brand-mark"><svg viewBox=','<div class="brand-signature"><svg viewBox=');
+html=html.replace('id="brand-splash" aria-label="Passeriformes"','id="brand-splash" role="button" tabindex="0" aria-label="Passeriformes · Enter"');
+const logo=html.match(/<svg viewBox="1052 600 500 330"[\s\S]*?<\/svg>/)[0];
+html=html.replace('<div class="title-fluorescent"></div>','<button type="button" class="title-studio" id="title-studio" aria-label="Passeriformes">'+logo+'<span data-l10n-keep>Passeriformes</span></button><div class="title-fluorescent"></div>');write('dist/index.html',html);
+write('dist/splash.js',`/* Supplied right-hand bird mark. The logo page waits for a deliberate input. */
+(function(){'use strict';const splash=document.getElementById('brand-splash'),stage=document.getElementById('stage');if(!splash||!stage)return;let done=false;
+function finish(e){if(e?.type==='keydown'&&!['Enter',' ','Escape'].includes(e.key))return;if(done)return;done=true;e?.preventDefault();e?.stopImmediatePropagation();splash.hidden=true;stage.inert=false;document.getElementById('title-start')?.focus();document.removeEventListener('keydown',finish,true)}
+function show(){done=false;splash.hidden=false;stage.inert=true;document.addEventListener('keydown',finish,true);splash.focus({preventScroll:true})}
+splash.addEventListener('click',finish);document.getElementById('title-studio')?.addEventListener('click',show);show();Promise.all([document.fonts.ready,...[...splash.querySelectorAll('image')].map(n=>new Promise(resolve=>{const i=new Image();i.onload=i.onerror=resolve;i.src=n.getAttribute('href')}))]).then(()=>splash.classList.add('ready'));window.BrandSplash={finish,show,get active(){return !done}}})();\n`);
+let offline=read('build-offline.cjs');offline=offline.replace("html=html.replace(/<script src=",`html=html.replace(/href="(assets\\/brand\\/[^"\\s]+\\.png)"/g,(_,file)=>'href="data:image/png;base64,'+fs.readFileSync(path.join(dist,file)).toString('base64')+'"');\nhtml=html.replace(/<script src=`);write('build-offline.cjs',offline);
+console.log('Fixed document teardown, restored cabinet labels, waiting serial, scoped/persistent logo and panel recovery');

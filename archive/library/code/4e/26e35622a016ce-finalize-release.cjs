@@ -1,0 +1,9 @@
+const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'../outputs/night-window');
+function edit(file,fn){const p=path.join(root,file);fs.writeFileSync(p,fn(fs.readFileSync(p,'utf8')))}
+edit('dist/app.js',s=>s.replace('records:showRecords,open,close,notify,suspend:freeze','records:showRecords,open,close,notify,persist:save,suspend:freeze'));
+edit('dist/menu.js',s=>s.replace('catch{}fit()}','catch{}fit();NightGame.persist()}').replace('audioLabel()};','audioLabel();NightGame.persist()};').replace("textContent=e.target.value+'%'}","textContent=e.target.value+'%';NightGame.persist()}"));
+edit('THIRD-PARTY.md',s=>s.replace(/另保留可選的 WinForms\/WebView2[\s\S]+?藥物標籤資料/,'藥物標籤資料'));
+edit('package.json',s=>{const p=JSON.parse(s);delete p.scripts['build:webview2'];return JSON.stringify(p,null,2)+'\n'});
+edit('VALIDATION.md',s=>s.replace('共20組','共22組').replace('14段JavaScript','15段JavaScript').replace('查看詳情時倒計時由60持續至48秒','0.3時查看詳情由60持續至48秒；0.4已實測45秒開始').replace(/## 離線與發布[\s\S]*?## 科普範圍/,'## 桌面與離線\n\nWindows x64便攜EXE已建構，內嵌Electron43.5.0；不依賴本地HTTP伺服器。受限執行環境中，Electron渲染子進程啟動失敗，錯誤launch-failed / 0xC0000135；交叉使用微軟WebView2主機也遇到渲染子進程LaunchFailed。這些結果不能證明使用者桌面正常啟動，也不能確認缺少DLL；仍待在一般Windows桌面直接啟動驗收。未關閉作業系統或Chromium安全保護。\n\n`verify-native-save.cjs`驗證原子寫入、章節備份、損壞回退、格式和大小限制。音量與選項另納入原生存檔，在解包目錄改變後可恢復。\n\n單檔HTML作開發備份，15段JavaScript、67張包裝與字體均內嵌，語法和引用檢查通過。\n\n## 科普範圍'));
+edit('VALIDATION.md',s=>s+'\n## 0.4追加驗收\n\n暱稱中文8／9字、英文20／21字邊界：單元測試及介面阻擋通過；英文20字重載後保留。患者小檔案及放大檢視頭像在左、身份資料同行靠右。退回6類原因及錯誤理由的數值已覆蓋；介面從首單正確發藥到次單過敏衝突退回，無需勾工作臺核對框，回執顯示道德值+2.5、第四夜回訪且未發藥。\n\n醫院環境音3種波形不相同、12–24秒首次排程、日班28–65秒間隔、無連續重複／重疊、獨立音量、暫停靜音釋放已驗證。介面環境音試聽無控制臺錯誤；試聽按鈕不換行。主線22組、動畫11組、圖示與包裝邊界、音樂生命週期、原生存檔和離線資產驗證均通過。\n\n成就「無人安眠」由完成第一夜的實際操作觸發，畫面保存於附帶成就解鎖示例PNG；非靜態示意合成。\n');
+console.log('Release docs and persistent desktop settings updated.');

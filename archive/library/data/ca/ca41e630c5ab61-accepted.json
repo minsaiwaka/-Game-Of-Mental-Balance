@@ -1,0 +1,30 @@
+{
+  "source": "C:\\Users\\USER\\Documents\\Codex\\2026-10-19\\zuo\\outputs\\精神配平师-中文文案审稿-0.13.0\\06-成就与历史记录.md",
+  "sourceSHA256": "dfcd786ad57b91c2f45fa3b6d90dd8f06d3e936b784c893af2ec85cc2ae637ad",
+  "accepted": [
+    {
+      "id": "AC-0018",
+      "before": "新世界",
+      "after": "美丽新世界",
+      "gameText": "美麗新世界"
+    },
+    {
+      "id": "AC-0027",
+      "before": "这样的生活真的有意义吗？",
+      "after": "何意味？",
+      "gameText": "何意味？"
+    },
+    {
+      "id": "AC-0054",
+      "before": "上四休三的设想",
+      "after": "休三的设想",
+      "gameText": "休三的設想"
+    }
+  ],
+  "files": [
+    "dist/story-content.js",
+    "dist/locale-data.js"
+  ],
+  "endingTextUnchanged": true,
+  "exeRebuilt": false
+}

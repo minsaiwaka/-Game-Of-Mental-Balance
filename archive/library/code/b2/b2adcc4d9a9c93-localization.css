@@ -1,0 +1,33 @@
+/* Longer translated labels wrap instead of hiding drug names or quantities. */
+html[lang=en] #stage .chart-title{font-size:48px;letter-spacing:1px}
+html[lang=en] #stage .title-menus button{letter-spacing:1px;font-size:22px}
+html[lang=en] #stage .chart-hospital{letter-spacing:1px;font-size:17px}
+html[lang=en] #stage .history>div{grid-template-columns:92px minmax(0,1fr)}
+html[lang=en] #stage .history dd{font-size:13px;line-height:1.5}
+html[lang=en] #stage .rx-line strong{font-size:16px;line-height:1.4}
+html[lang=en] #stage .dense-rx .rx-line>div{grid-template-columns:minmax(0,1fr)}
+html[lang=en] #stage .dense-rx .rx-line strong{grid-column:1;line-height:18px;font-size:14px}
+html[lang=en] #stage .dense-rx .rx-spec{grid-column:1;grid-row:2}
+html[lang=en] #stage .dense-rx .rx-en{display:none}
+html[lang=en] #stage .desk-actions button{font-size:15px;padding-inline:10px}
+html[lang=en] #stage .vitals span{font-size:14px}
+html[lang=en] #stage .scene-light-label{font-size:14px}
+html[lang=en] #stage .medicine b{font-size:13px;line-height:1.35}
+html[lang=en] #stage .medicine small.dosage-form{font-size:10px}
+html[lang=en] #stage .tray-chip{font-size:13px}
+html[lang=en] #stage .fn-medicine b{font-size:15px;line-height:1.5}
+html[lang=en] #stage .fn-header h1{font-size:32px;letter-spacing:0}
+html[lang=en] #stage .fn-choices button{font-size:22px}
+html[lang=en] #stage .fn-response{font-size:24px;line-height:1.8}
+html[lang=en] #stage .ending-page-story{font-size:21px;line-height:1.8}
+html[lang=en] #modal .option-row{font-size:18px}
+html[lang=en] #modal .option-row select{max-width:52%;font-size:17px}
+html[lang=en] #modal .identity-components>div>span{font-size:15px}
+html[lang=en] #modal .identity-components output{font-size:14px;overflow-wrap:anywhere}
+html[lang=en] #modal .reason-options label{font-size:17px}
+html[lang=en] #modal .modal-actions{flex-wrap:wrap}
+html[lang=en] #modal .modal-actions button{font-size:17px;white-space:normal}
+html[lang=ja] #stage .medicine b{font-size:14px}
+html[lang=ja] #stage .rx-line strong{font-size:17px}
+html[lang=en] .signature,html[lang=ja] .signature{gap:12px;flex-wrap:wrap}
+#language-option{min-width:240px}

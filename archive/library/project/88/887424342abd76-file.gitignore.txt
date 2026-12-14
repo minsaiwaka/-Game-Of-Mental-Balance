@@ -1,0 +1,10 @@
+.godot/
+.build-temp/
+.test-user/
+*.exe
+*.pck
+*.zip
+*.tmp
+*.backup
+__pycache__/
+tests/rendered/

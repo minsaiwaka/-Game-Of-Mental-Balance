@@ -1,0 +1,9 @@
+from pathlib import Path
+import shutil
+p=Path(r'C:/Users/USER/Documents/Codex/2026-10-19/zuo/outputs/精神配平師-0.9.1')
+f=p/'dist/ui-library.js';s=f.read_text(encoding='utf-8').replace(' function form(p)'," function signature(c){return{doctor:String(c?.doctor||'').trim()||'—',status:c?.issue==='signature'?'簽名：________':'已簽名'}}\n function form(p)").replace('const api={esc,form,','const api={esc,signature,form,');f.write_text(s,encoding='utf-8')
+f=p/'dist/index.html';s=f.read_text(encoding='utf-8').replace('<b id="rx-doctor">陳醫師</b>','<b id="rx-doctor"></b>').replace('<span id="rx-signature">已電子簽名</span>','<span id="rx-signature"></span>').replace('版本 0.9<','版本 0.9.1<').replace('class="version" hidden>0.9<','class="version" hidden>0.9.1<');f.write_text(s,encoding='utf-8')
+f=p/'dist/app.js';s=f.read_text(encoding='utf-8').replace("$('#rx-signature').textContent=c.issue==='signature'?'簽名：________':c.doctor+' · 已簽名'", "const signature=GameUI.signature(c);$('#rx-doctor').textContent=signature.doctor;$('#rx-signature').textContent=signature.status").replace("['rx-number','rx-date','rx-signature','rx-note']", "['rx-number','rx-date','rx-doctor','rx-signature','rx-note']").replace("['醫師簽名',c.issue==='signature'?'簽名：________':c.doctor+' · 已簽名']", "['開單醫師',GameUI.signature(c).doctor],['簽名狀態',GameUI.signature(c).status]");f.write_text(s,encoding='utf-8')
+for name in ['package.json','build-desktop.cjs','verify-desktop.cjs','desktop/PortableLauncher.cs','dist/menu.js','campaign-metadata.cjs']:
+ f=p/name;s=f.read_text(encoding='utf-8').replace('0.9.0.0','0.9.1.0').replace('0.9.0','0.9.1').replace('精神配平師-0.9.exe','精神配平師-0.9.1.exe').replace('MentalBalance-09-','MentalBalance-091-');f.write_text(s,encoding='utf-8')
+f=p/'verify-all.cjs';s=f.read_text(encoding='utf-8').replace("'verify-ui-data.cjs',","'verify-ui-data.cjs','verify-prescription-signature.cjs',");f.write_text(s,encoding='utf-8')

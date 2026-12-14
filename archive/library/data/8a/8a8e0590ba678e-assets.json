@@ -1,0 +1,159 @@
+{
+  "checks": 703,
+  "failures": [],
+  "packageImages": 201,
+  "sceneScores": 16,
+  "waveFiles": 30,
+  "waves": [
+    {
+      "file": "bone.wav",
+      "seconds": 24.615374149659864,
+      "sha256": "e27284a69d12a7caa29e6ee1cdf14b29bf1a18f9d8c940fa5f1c7dfc2cb68446"
+    },
+    {
+      "file": "day.wav",
+      "seconds": 26.666666666666668,
+      "sha256": "ec0e970676c176021cfd405981e420d268e05bae1afc775018c9ddf045704d5d"
+    },
+    {
+      "file": "deepDay.wav",
+      "seconds": 34.285714285714285,
+      "sha256": "293fb792001880ca1ccba4e671b97bf9d345275beb4904610075aff98efefdba"
+    },
+    {
+      "file": "deepNight.wav",
+      "seconds": 41.73913832199546,
+      "sha256": "707b8a6634fdda8e3b9742417ddb7996178cb834d89e2889bbbe9552005e3c88"
+    },
+    {
+      "file": "endingNight.wav",
+      "seconds": 29.09092970521542,
+      "sha256": "bb263009df17b2f493210b2ad835ddd852ffdf8dbd09bfd23832c385b7cc5000"
+    },
+    {
+      "file": "fog.wav",
+      "seconds": 73.84616780045351,
+      "sha256": "60a115b6c91d3175f1cde26be880c1b0b36b1acde2fc434c186aad2bf298ca50"
+    },
+    {
+      "file": "fx_achievement.wav",
+      "seconds": 1.1,
+      "sha256": "61c77ec499148eb91c8a565f5d47654939e96b6de721b919381cf43f67661229"
+    },
+    {
+      "file": "fx_arrival.wav",
+      "seconds": 1.2,
+      "sha256": "b290c1b9a087fb1e8a4a41491c853b327acee2fff4d222607bad47117dff8811"
+    },
+    {
+      "file": "fx_bed.wav",
+      "seconds": 6.5,
+      "sha256": "734e7d70a23b8910cab6fd82f0c0311b5061ce9396ce8107d3011c0addd715ce"
+    },
+    {
+      "file": "fx_cabinetClose.wav",
+      "seconds": 0.16997732426303855,
+      "sha256": "88d5ebd8b47e789a671e62eb70a9c3bce0a5f46922e4f703db3455ad0c701c40"
+    },
+    {
+      "file": "fx_cabinetOpen.wav",
+      "seconds": 0.24997732426303854,
+      "sha256": "8634e43405412f07cc0fdf27935596df245f48eea37075b84014e0a16e19dd3c"
+    },
+    {
+      "file": "fx_crying.wav",
+      "seconds": 5.2,
+      "sha256": "e97bfed27394ad7ec6bee18e9651ebcff7e31d58906883b2e980681468a03fbd"
+    },
+    {
+      "file": "fx_footsteps.wav",
+      "seconds": 4.9,
+      "sha256": "781f3a64bc854b1b98bd980e2aef6bea374126bd42b939827e3ffd675a8377a8"
+    },
+    {
+      "file": "fx_ghost.wav",
+      "seconds": 4.8,
+      "sha256": "f788b3798c71750b8d54ed21a811f81a856d8f3b79bde9452a5a91a704b67e53"
+    },
+    {
+      "file": "fx_laughter.wav",
+      "seconds": 3.8,
+      "sha256": "2ac99b95147e2e37e62dbd9eeaec47a44559560b2ddd4ca9e83bd7382f373202"
+    },
+    {
+      "file": "fx_paper.wav",
+      "seconds": 0.18997732426303854,
+      "sha256": "9128fc1b428d59595bcbf1a8614396279bd2d1b91e95954e95f5dab569081091"
+    },
+    {
+      "file": "fx_rain.wav",
+      "seconds": 12.0,
+      "sha256": "7cc3cd48f1468cf5d4db014f1f678bdfde15ea21dcfd227ab3c32f194be7d89a"
+    },
+    {
+      "file": "fx_return.wav",
+      "seconds": 0.12,
+      "sha256": "be35aa9291059fe5e9796da8d3348ad67492c0c9f8e05f9c0057f321d1ce9220"
+    },
+    {
+      "file": "fx_take.wav",
+      "seconds": 0.10997732426303855,
+      "sha256": "d3f0d414851a1bcc6e0411da198e3422072ba8e1a5e3d3452b9f366aa6424044"
+    },
+    {
+      "file": "fx_telephone.wav",
+      "seconds": 3.6,
+      "sha256": "d453d113f439d498ee7f57377ef5e2a645c6439e86651e6401ed5971d893af02"
+    },
+    {
+      "file": "lastDay.wav",
+      "seconds": 38.4,
+      "sha256": "a0a2f709dbbe8206fb6c73e31683b1ab073ecbf87a7b330bf442b48143910d1f"
+    },
+    {
+      "file": "lastNight.wav",
+      "seconds": 48.0,
+      "sha256": "49a6ff1600c7ac72cadc009e34140871e9259adf6ca18c43043b968cb4dc0a62"
+    },
+    {
+      "file": "lateDay.wav",
+      "seconds": 30.0,
+      "sha256": "92ce6964f565e22c0226fcb9bb4a36011ff08d1247e4d71edcf6d35b47af5af6"
+    },
+    {
+      "file": "lateNight.wav",
+      "seconds": 38.4,
+      "sha256": "f8d670163ff986e9413d7dd2dd85a358c5a66d3218c64d3b255e3cd97f17ca65"
+    },
+    {
+      "file": "menu.wav",
+      "seconds": 32.0,
+      "sha256": "9ff7a3126a0f560fab59685b410ad394fbccd9674b7a9ac5523286dbb78a09f5"
+    },
+    {
+      "file": "night.wav",
+      "seconds": 35.55555555555556,
+      "sha256": "261d9326bc45e4a7ee96dfdd0297a9d602115f9d509770da57e029793f00eb92"
+    },
+    {
+      "file": "selfNight.wav",
+      "seconds": 106.66666666666667,
+      "sha256": "1a2e6656ba5aafb9ee03cfbf74d7f1b51d7506cff4cf9ae114e32ad34688ab8b"
+    },
+    {
+      "file": "spring.wav",
+      "seconds": 24.615374149659864,
+      "sha256": "282dafa452f5bdc766ed092b029dc22a5ab7a67dac723e08f1ff4dfa1246ecdc"
+    },
+    {
+      "file": "wine.wav",
+      "seconds": 29.09092970521542,
+      "sha256": "481af31b2216ddf354bab197346a0f1bff6293078291faa1715218c430a2f632"
+    },
+    {
+      "file": "worm.wav",
+      "seconds": 45.714285714285715,
+      "sha256": "24b59d8f98576f3e2069ccd1b2dda549b15242f19269c18ef6e838277ae59297"
+    }
+  ]
+}

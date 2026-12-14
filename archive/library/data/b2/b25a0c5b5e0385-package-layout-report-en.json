@@ -1,0 +1,6181 @@
+[
+  {
+    "id": "n03ae01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Clonazepam",
+        "fontSize": 14,
+        "lines": [
+          "Clonazepam"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          100,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.5 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "0.5 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          106,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03af01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Carbamazepine",
+        "fontSize": 14,
+        "lines": [
+          "Carbamazepine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          121,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CARBAMAZEPINE",
+        "fontSize": 10,
+        "lines": [
+          "CARBAMAZEPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "200 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "200 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          107,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ag01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Valproic acid soft capsules",
+        "fontSize": 12,
+        "lines": [
+          "Valproic acid soft capsules"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          202,
+          96
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VALPROIC ACID",
+        "fontSize": 10,
+        "lines": [
+          "VALPROIC ACID"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          118,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "250 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "250 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N03AG01",
+        "fontSize": 9,
+        "lines": [
+          "N03AG01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ax09",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Lamotrigine",
+        "fontSize": 14,
+        "lines": [
+          "Lamotrigine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          120,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LAMOTRIGINE",
+        "fontSize": 10,
+        "lines": [
+          "LAMOTRIGINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N03AX09",
+        "fontSize": 9,
+        "lines": [
+          "N03AX09"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ad01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Haloperidol",
+        "fontSize": 14,
+        "lines": [
+          "Haloperidol"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          118,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "HALOPERIDOL",
+        "fontSize": 10,
+        "lines": [
+          "HALOPERIDOL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          108,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          109,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AD01",
+        "fontSize": 9,
+        "lines": [
+          "N05AD01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ae04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Ziprasidone",
+        "fontSize": 14,
+        "lines": [
+          "Ziprasidone"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          119,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ZIPRASIDONE",
+        "fontSize": 10,
+        "lines": [
+          "ZIPRASIDONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AE04",
+        "fontSize": 9,
+        "lines": [
+          "N05AE04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ae05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Lurasidone hydrochloride",
+        "fontSize": 14,
+        "lines": [
+          "Lurasidone hydrochloride"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          195,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LURASIDONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "LURASIDONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          111,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Clozapine",
+        "fontSize": 14,
+        "lines": [
+          "Clozapine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          91,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLOZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "CLOZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          82,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Olanzapine",
+        "fontSize": 14,
+        "lines": [
+          "Olanzapine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          98,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "OLANZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "OLANZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          88,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          95,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Quetiapine",
+        "fontSize": 14,
+        "lines": [
+          "Quetiapine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          112,
+          98
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05al05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Amisulpride",
+        "fontSize": 14,
+        "lines": [
+          "Amisulpride"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          119,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AMISULPRIDE",
+        "fontSize": 10,
+        "lines": [
+          "AMISULPRIDE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "200 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "200 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          121,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AL05",
+        "fontSize": 9,
+        "lines": [
+          "N05AL05"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05an01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Lithium carbonate",
+        "fontSize": 14,
+        "lines": [
+          "Lithium carbonate"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          162,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LITHIUM CARBONATE",
+        "fontSize": 10,
+        "lines": [
+          "LITHIUM CARBONATE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          142,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "300 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "300 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AN01",
+        "fontSize": 9,
+        "lines": [
+          "N05AN01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax08",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Risperidone",
+        "fontSize": 14,
+        "lines": [
+          "Risperidone"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          119,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "RISPERIDONE",
+        "fontSize": 10,
+        "lines": [
+          "RISPERIDONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          108,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX08",
+        "fontSize": 9,
+        "lines": [
+          "N05AX08"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Aripiprazole",
+        "fontSize": 14,
+        "lines": [
+          "Aripiprazole"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          111,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          100,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax13",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Paliperidone ER tablets",
+        "fontSize": 14,
+        "lines": [
+          "Paliperidone ER tablets"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          203,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PALIPERIDONE ER",
+        "fontSize": 10,
+        "lines": [
+          "PALIPERIDONE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          130,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "3 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "3 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          109,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX13",
+        "fontSize": 9,
+        "lines": [
+          "N05AX13"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax16",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Brexpiprazole",
+        "fontSize": 14,
+        "lines": [
+          "Brexpiprazole"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          133,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BREXPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "BREXPIPRAZOLE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          120,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          108,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX16",
+        "fontSize": 9,
+        "lines": [
+          "N05AX16"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Diazepam",
+        "fontSize": 14,
+        "lines": [
+          "Diazepam"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          100,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DIAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "DIAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          90,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          109,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA01",
+        "fontSize": 9,
+        "lines": [
+          "N05BA01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Oxazepam",
+        "fontSize": 14,
+        "lines": [
+          "Oxazepam"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          101,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "OXAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "OXAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          91,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          119,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA04",
+        "fontSize": 9,
+        "lines": [
+          "N05BA04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba06",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Lorazepam",
+        "fontSize": 14,
+        "lines": [
+          "Lorazepam"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          94,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LORAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "LORAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          83,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          94,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Alprazolam",
+        "fontSize": 14,
+        "lines": [
+          "Alprazolam"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "0.25 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          126,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05bb01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Hydroxyzine hydrochloride",
+        "fontSize": 14,
+        "lines": [
+          "Hydroxyzine hydrochloride"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          202,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "HYDROXYZINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "HYDROXYZINE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          117,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05be01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Buspirone hydrochloride",
+        "fontSize": 14,
+        "lines": [
+          "Buspirone hydrochloride"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          202,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BUSPIRONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "BUSPIRONE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          114,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BE01",
+        "fontSize": 9,
+        "lines": [
+          "N05BE01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cd07",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Temazepam",
+        "fontSize": 14,
+        "lines": [
+          "Temazepam"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          109,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TEMAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "TEMAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          97,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          119,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05CD07",
+        "fontSize": 9,
+        "lines": [
+          "N05CD07"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cf02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Zolpidem tartrate",
+        "fontSize": 14,
+        "lines": [
+          "Zolpidem tartrate"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          148,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ZOLPIDEM TARTRATE",
+        "fontSize": 10,
+        "lines": [
+          "ZOLPIDEM TARTRATE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          129,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          95,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cf04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Eszopiclone",
+        "fontSize": 14,
+        "lines": [
+          "Eszopiclone"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          119,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ESZOPICLONE",
+        "fontSize": 10,
+        "lines": [
+          "ESZOPICLONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          108,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          109,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05CF04",
+        "fontSize": 9,
+        "lines": [
+          "N05CF04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Imipramine hydrochloride",
+        "fontSize": 12,
+        "lines": [
+          "Imipramine hydrochloride"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          185,
+          96
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "IMIPRAMINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "IMIPRAMINE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          123,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA02",
+        "fontSize": 9,
+        "lines": [
+          "N06AA02"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Clomipramine hydrochloride",
+        "fontSize": 12,
+        "lines": [
+          "Clomipramine hydrochloride"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          197,
+          96
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLOMIPRAMINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "CLOMIPRAMINE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          136,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA04",
+        "fontSize": 9,
+        "lines": [
+          "N06AA04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa09",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Amitriptyline hydrochloride",
+        "fontSize": 14,
+        "lines": [
+          "Amitriptyline hydrochloride"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          214,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AMITRIPTYLINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "AMITRIPTYLINE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          127,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa10",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Nortriptyline",
+        "fontSize": 14,
+        "lines": [
+          "Nortriptyline"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          132,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "NORTRIPTYLINE",
+        "fontSize": 10,
+        "lines": [
+          "NORTRIPTYLINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / capsule\n(as nortriptyline)",
+        "fontSize": 9,
+        "lines": [
+          "25 mg / capsule",
+          "(as nortriptyline)"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          130,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA10",
+        "fontSize": 9,
+        "lines": [
+          "N06AA10"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Doxepin",
+        "fontSize": 14,
+        "lines": [
+          "Doxepin"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          92,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DOXEPIN",
+        "fontSize": 10,
+        "lines": [
+          "DOXEPIN"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          84,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / capsule\n(as doxepin)",
+        "fontSize": 9,
+        "lines": [
+          "10 mg / capsule",
+          "(as doxepin)"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          117,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA12",
+        "fontSize": 9,
+        "lines": [
+          "N06AA12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Fluoxetine",
+        "fontSize": 14,
+        "lines": [
+          "Fluoxetine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          112,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "FLUOXETINE",
+        "fontSize": 10,
+        "lines": [
+          "FLUOXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB03",
+        "fontSize": 9,
+        "lines": [
+          "N06AB03"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Citalopram",
+        "fontSize": 14,
+        "lines": [
+          "Citalopram"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CITALOPRAM",
+        "fontSize": 10,
+        "lines": [
+          "CITALOPRAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB04",
+        "fontSize": 9,
+        "lines": [
+          "N06AB04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Paroxetine",
+        "fontSize": 14,
+        "lines": [
+          "Paroxetine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PAROXETINE",
+        "fontSize": 10,
+        "lines": [
+          "PAROXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB05",
+        "fontSize": 9,
+        "lines": [
+          "N06AB05"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Sertraline",
+        "fontSize": 14,
+        "lines": [
+          "Sertraline"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          112,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab08",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Fluvoxamine maleate",
+        "fontSize": 14,
+        "lines": [
+          "Fluvoxamine maleate"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          162,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "FLUVOXAMINE MALEATE",
+        "fontSize": 10,
+        "lines": [
+          "FLUVOXAMINE MALEATE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          141,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab10",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Escitalopram",
+        "fontSize": 14,
+        "lines": [
+          "Escitalopram"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ESCITALOPRAM",
+        "fontSize": 10,
+        "lines": [
+          "ESCITALOPRAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          100,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          100,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06af03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Phenelzine",
+        "fontSize": 14,
+        "lines": [
+          "Phenelzine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          98,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PHENELZINE",
+        "fontSize": 10,
+        "lines": [
+          "PHENELZINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          88,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / tablet\n(as phenelzine)",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / tablet",
+          "(as phenelzine)"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          102,
+          179
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06af04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Tranylcypromine",
+        "fontSize": 14,
+        "lines": [
+          "Tranylcypromine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          148,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRANYLCYPROMINE",
+        "fontSize": 10,
+        "lines": [
+          "TRANYLCYPROMINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          132,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / tablet\n(as tranylcypromine)",
+        "fontSize": 9,
+        "lines": [
+          "10 mg / tablet",
+          "(as tranylcypromine)"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          141,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AF04",
+        "fontSize": 9,
+        "lines": [
+          "N06AF04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Trazodone hydrochloride",
+        "fontSize": 14,
+        "lines": [
+          "Trazodone hydrochloride"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          189,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Mirtazapine",
+        "fontSize": 14,
+        "lines": [
+          "Mirtazapine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          105,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          100,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Bupropion hydrochloride SR tablets",
+        "fontSize": 10,
+        "lines": [
+          "Bupropion hydrochloride SR",
+          "tablets"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          173,
+          105
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BUPROPION HCL XL",
+        "fontSize": 10,
+        "lines": [
+          "BUPROPION HCL XL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          136,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "150 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "150 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX12",
+        "fontSize": 9,
+        "lines": [
+          "N06AX12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax16",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Venlafaxine ER capsules",
+        "fontSize": 14,
+        "lines": [
+          "Venlafaxine ER capsules"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          204,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VENLAFAXINE ER",
+        "fontSize": 10,
+        "lines": [
+          "VENLAFAXINE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          125,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "75 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "75 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX16",
+        "fontSize": 9,
+        "lines": [
+          "N06AX16"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax21",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Duloxetine delayed-release capsules",
+        "fontSize": 10,
+        "lines": [
+          "Duloxetine delayed-release",
+          "capsules"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          170,
+          105
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DULOXETINE DR",
+        "fontSize": 10,
+        "lines": [
+          "DULOXETINE DR"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "30 mg / capsule",
+        "fontSize": 10,
+        "lines": [
+          "30 mg / capsule"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX21",
+        "fontSize": 9,
+        "lines": [
+          "N06AX21"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax22",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Agomelatine",
+        "fontSize": 14,
+        "lines": [
+          "Agomelatine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          106,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AGOMELATINE",
+        "fontSize": 10,
+        "lines": [
+          "AGOMELATINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          94,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax23",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Desvenlafaxine ER tablets",
+        "fontSize": 12,
+        "lines": [
+          "Desvenlafaxine ER tablets"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          193,
+          96
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DESVENLAFAXINE ER",
+        "fontSize": 10,
+        "lines": [
+          "DESVENLAFAXINE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          143,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / tablet\n(as desvenlafaxine)",
+        "fontSize": 9,
+        "lines": [
+          "50 mg / tablet",
+          "(as desvenlafaxine)"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          136,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX23",
+        "fontSize": 9,
+        "lines": [
+          "N06AX23"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax26",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Vortioxetine",
+        "fontSize": 14,
+        "lines": [
+          "Vortioxetine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          126,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VORTIOXETINE",
+        "fontSize": 10,
+        "lines": [
+          "VORTIOXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          113,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          114,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX26",
+        "fontSize": 9,
+        "lines": [
+          "N06AX26"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax08-oral-solution",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Risperidone oral solution",
+        "fontSize": 14,
+        "lines": [
+          "Risperidone oral",
+          "solution"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          170,
+          100
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "RISPERIDONE ORAL SOLUTION",
+        "fontSize": 10,
+        "lines": [
+          "RISPERIDONE ORAL",
+          "SOLUTION"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          153,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / mL",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / mL"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          108,
+          157
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-oral-concentrate",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Sertraline oral concentrate",
+        "fontSize": 14,
+        "lines": [
+          "Sertraline oral",
+          "concentrate"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          163,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE ORAL CONCENTRATE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE ORAL",
+          "CONCENTRATE"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          148,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / mL\n(as sertraline)",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / mL",
+          "(as sertraline)"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          133,
+          169
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ag01-oral-solution",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Valproic acid oral solution (sodium salt)",
+        "fontSize": 12,
+        "lines": [
+          "Valproic acid oral",
+          "solution (sodium salt)"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          189,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VALPROIC ACID ORAL SOLUTION (AS SODIUM SALT)",
+        "fontSize": 10,
+        "lines": [
+          "VALPROIC ACID ORAL",
+          "SOLUTION (AS SODIUM",
+          "SALT)"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          169,
+          140
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "250 mg / 5 mL\n(as valproic acid)",
+        "fontSize": 10,
+        "lines": [
+          "250 mg / 5 mL",
+          "(as valproic acid)"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          147,
+          169
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-anshen-bunao",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Anshen Bunao oral liquid",
+        "fontSize": 14,
+        "lines": [
+          "Anshen Bunao oral",
+          "liquid"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          180,
+          100
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ANSHEN BUNAO ORAL LIQUID",
+        "fontSize": 10,
+        "lines": [
+          "ANSHEN BUNAO ORAL",
+          "LIQUID"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          160,
+          129
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mL / vial",
+        "fontSize": 10,
+        "lines": [
+          "10 mL / vial"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          121,
+          157
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-wuling",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Wuling capsules",
+        "fontSize": 14,
+        "lines": [
+          "Wuling capsules"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          146,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "WULING CAPSULES",
+        "fontSize": 10,
+        "lines": [
+          "WULING CAPSULES"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          131,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.33 g / capsule\n(fill weight)",
+        "fontSize": 9,
+        "lines": [
+          "0.33 g / capsule",
+          "(fill weight)"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          122,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "TCM-WULING",
+        "fontSize": 9,
+        "lines": [
+          "TCM-WULING"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          119,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-shugan-jieyu",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Shugan Jieyu capsules",
+        "fontSize": 14,
+        "lines": [
+          "Shugan Jieyu capsules"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          190,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SHUGAN JIEYU CAPSULES",
+        "fontSize": 10,
+        "lines": [
+          "SHUGAN JIEYU CAPSULES"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          166,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.36 g / capsule\n(fill weight)",
+        "fontSize": 9,
+        "lines": [
+          "0.36 g / capsule",
+          "(fill weight)"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          122,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "TCM-SHUGAN-JIEYU",
+        "fontSize": 9,
+        "lines": [
+          "TCM-SHUGAN-JIEYU"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          149,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-tianmeng",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Tianmeng oral liquid",
+        "fontSize": 14,
+        "lines": [
+          "Tianmeng oral",
+          "liquid"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          151,
+          100
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TIANMENG ORAL LIQUID",
+        "fontSize": 10,
+        "lines": [
+          "TIANMENG ORAL LIQUID"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          175,
+          117
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mL / vial",
+        "fontSize": 10,
+        "lines": [
+          "10 mL / vial"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          121,
+          157
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-strength-25mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Sertraline",
+        "fontSize": 14,
+        "lines": [
+          "Sertraline"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          112,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06 / 25mg",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06 / 25mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          139,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Sertraline",
+        "fontSize": 14,
+        "lines": [
+          "Sertraline"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          112,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06 / 100mg",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06 / 100mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11-strength-30mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Mirtazapine",
+        "fontSize": 14,
+        "lines": [
+          "Mirtazapine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          105,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "30 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "30 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11-strength-45mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Mirtazapine",
+        "fontSize": 14,
+        "lines": [
+          "Mirtazapine"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          105,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "45 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "45 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          101,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Trazodone hydrochloride",
+        "fontSize": 14,
+        "lines": [
+          "Trazodone hydrochloride"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          189,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          106,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05-strength-150mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Trazodone hydrochloride",
+        "fontSize": 14,
+        "lines": [
+          "Trazodone hydrochloride"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          189,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "150 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "150 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          106,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04-strength-50mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Quetiapine",
+        "fontSize": 14,
+        "lines": [
+          "Quetiapine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          112,
+          98
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04 / 50mg",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04 / 50mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          139,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Quetiapine",
+        "fontSize": 14,
+        "lines": [
+          "Quetiapine"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          112,
+          98
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04 / 100mg",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04 / 100mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12-strength-5mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Aripiprazole",
+        "fontSize": 14,
+        "lines": [
+          "Aripiprazole"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          111,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          95,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12-strength-15mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Aripiprazole",
+        "fontSize": 14,
+        "lines": [
+          "Aripiprazole"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          111,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          100,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ae01-strength-1mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Clonazepam",
+        "fontSize": 14,
+        "lines": [
+          "Clonazepam"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          100,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          94,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ae01-strength-2mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Clonazepam",
+        "fontSize": 14,
+        "lines": [
+          "Clonazepam"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          100,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / tablet"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          95,
+          167
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12-strength-0p5mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Alprazolam",
+        "fontSize": 14,
+        "lines": [
+          "Alprazolam"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.5 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "0.5 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          120,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12 / 0.5mg",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12 / 0.5mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12-strength-1mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "Alprazolam",
+        "fontSize": 14,
+        "lines": [
+          "Alprazolam"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / tablet",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / tablet"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          108,
+          155
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12 / 1mg",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12 / 1mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          134,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  }
+]

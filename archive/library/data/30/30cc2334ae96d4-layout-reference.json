@@ -1,0 +1,41 @@
+{
+  "baseline": "Electron 0.12.0 packaged game and same-version UI source",
+  "logicalViewport": [
+    1920,
+    1080
+  ],
+  "topbarHeight": 88,
+  "stationBarHeight": 36,
+  "windowHeight": 276,
+  "cabinetWidth": 500,
+  "paperWidths": [
+    651,
+    703
+  ],
+  "generalDialogWidth": 1160,
+  "generalDialogMaxHeight": 940,
+  "dockedDialogWidth": 1300,
+  "employeePreview": [
+    256,
+    320
+  ],
+  "employeeControls": "species select; gender radio group; eight arrow steppers; confirmation",
+  "cabinetColumns": 3,
+  "finalRackColumns": 4,
+  "saveColumns": 2,
+  "slotsPerPage": 5,
+  "slotCount": 20,
+  "exceptions": [
+    "Image-only medicine shelf cells requested later",
+    "Clock moved to independent wall area to avoid overlapping a patient"
+  ],
+  "sourceFiles": {
+    "dist/menu.js": "cd345c6791644fb275d1c6db6a9c77bec460c7cd3bb074e8da10f4ac11501d4b",
+    "dist/monochrome.css": "ca9c321fe984a162939dc0cc1bd32ef68d4e83e449a1b96f9facac979c7864b8",
+    "dist/revision.css": "563a3ba4bbdfe32878aeec42cefc7d777825505ff29b2d94a1f6e75426b887e1",
+    "dist/final-night-ui.js": "9bd6b6f230f09f4cc93f414f336ece8b1ddf9d6c4d072bed449acc8d9523ac14",
+    "dist/final-night.css": "196c27399b87a6baea7baa4ecb1b744b18c7523fea832cf9ad2d8d721900755f",
+    "dist/ending-screen.js": "b623b424fcfd647d40523a65f72a030e8695599d491372aeadbda656b9c397fd",
+    "dist/ending-screen.css": "8a99d7fb0d6f12cd82c6fc68021298e9acbd83a8b81e4e1999d70914095312a3"
+  }
+}

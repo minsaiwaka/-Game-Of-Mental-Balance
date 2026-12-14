@@ -1,0 +1,22 @@
+{
+  "tool": "built-in image_gen",
+  "type": "logo-brand",
+  "prompt": "Use case: logo-brand. Asset type: a production game emblem and Windows application icon for the black-and-white pixel-art game Mental Balance (精神配平師). Create ONE centered emblem, no text. Subject: an old-fashioned pharmacist's balance scale, viewed straight on, with a strong upright central post, compact sturdy foot, a horizontal balanced crossbeam, and two clearly separate suspended shallow pans. In the LEFT pan are several loosely scattered medicine tablets and two-part capsules, mixed small shapes resting at different angles. In the RIGHT pan is one recognizable human brain, simple paired lobes and a few broad folds. The whole emblem should feel cold, restrained, institutional, slightly ominous. Style: authentic medium-coarse monochrome pixel art, effectively a 128-by-128-pixel drawing enlarged by nearest-neighbor, visible square pixel clusters, restrained detail and strong negative spaces, no smooth curves, no gradients, no tiny etching or photoreal texture. Pure white ink and pure black only. Present the white scale, pills and brain on a compact square black tile with subtly stepped pixel corners; outside that tile is actual transparent alpha. Generous safe margins within the tile. Clear central symmetry of scale structure, while contents remain asymmetric; both pans at the same height. Make the left-hand pills and right-hand brain unambiguous at small app-icon sizes. No letters, no game title, no medical cross, no extra objects, no surrounding scene, no mockup, no watermark, no decorative border.",
+  "originalFilename": "exec-fde99180-dee1-4881-9b36-8dc82ee35416.png",
+  "exports": [
+    "dist/assets/brand/mental-balance-logo-source.png",
+    "dist/assets/brand/mental-balance-logo.png",
+    "desktop/icon.png",
+    "desktop/icon.ico"
+  ],
+  "exportProcess": "Original RGBA composition and alpha preserved; nearest-neighbor downscale to128px and standard Windows icon mip export. Game UI displays monochrome contrast with pixelated sampling.",
+  "iconSizes": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    128,
+    256
+  ]
+}

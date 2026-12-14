@@ -1,0 +1,20 @@
+const fs=require('node:fs'),path=require('node:path'),p=path.join(__dirname,'../outputs/night-window/dist/app.js');let s=fs.readFileSync(p,'utf8');
+const oldCore=" const core=preferred.map(x=>meds.get(x)).filter(Boolean),storage='night-dispensary-v1';";
+if(!s.includes(oldCore))throw Error('Core target absent');
+s=s.replace(oldCore," const packageList=window.PACKAGES||[],stock=new Map(packageList.map(p=>[p.sku,p]));\n const core=preferred.map(x=>stock.get(x)).filter(Boolean).concat(packageList.filter(p=>p.scope==='core'&&p.sku!==p.inn)),storage='night-dispensary-v1';");
+s=s.replace(" const category=m=>m.atc.startsWith('N06A')?'抗抑郁':m.atc.startsWith('N05A')&&m.inn!=='lithium'?'抗精神病':'其他';"," const category=m=>m.category==='中成藥'?'中成藥':m.form==='liquid'||m.form==='oral-liquid'||m.form==='dropper'?'液體':m.atc.startsWith('N06A')?'抗抑郁':m.atc.startsWith('N05A')&&m.inn!=='lithium'?'抗精神病':'其他';");
+s=s.replace(" const medName=inn=>meds.get(inn)?.name||inn;"," const medName=inn=>stock.get(inn)?.name||meds.get(inn)?.name||inn;\n const pack=key=>stock.get(key);\n const packImg=m=>'<img class=\"drug-preview\" src=\"'+esc(m.image)+'\" alt=\"'+esc(m.name)+' '+esc(m.strengthLabel)+' 像素包裝示意\">';");
+const begin=s.indexOf("  $('#rx-lines').innerHTML="),end=s.indexOf("  $('#rx-note')",begin);
+if(begin<0||end<0)throw Error('Rx target absent');
+s=s.slice(0,begin)+`  $('#rx-lines').innerHTML=c.rx.map((r,i)=>{const p=pack(r.key||r.inn);return '<div class="rx-line"><span>'+String(i+1).padStart(2,'0')+'</span><div><strong>'+esc(medName(r.key||r.inn))+'</strong><small>'+esc(p?.enLabel||r.inn)+'</small><small>'+esc(p?.strengthLabel||'規格待核證')+' · '+esc(p?.formLabel||'包裝示意')+'</small></div><span>'+(r.unclear?'___':r.qty)+' '+(p?.unit||'盒')+'</span></div>'}).join('');\n`+s.slice(end);
+const shelfStart=s.indexOf("  $('#shelves').innerHTML="),shelfEnd=s.indexOf("  $('#shelf-caption')",shelfStart);
+if(shelfStart<0||shelfEnd<0)throw Error('Shelf target absent');
+s=s.slice(0,shelfStart)+`  $('#shelves').innerHTML=list.length?groups.map(g=>'<div class="shelf-group">'+g.map(m=>'<button class="medicine" data-inn="'+esc(m.sku)+'" title="'+esc(m.name)+' / '+esc(m.enLabel)+' / '+esc(m.strengthLabel)+' · 點擊取一'+esc(m.unit)+'"><img class="package-thumb" src="'+esc(m.image)+'" alt="'+esc(m.name)+' 像素包裝"><b>'+esc(m.name)+'</b><small>'+esc(m.strengthLabel)+'</small></button>').join('')+'</div>').join(''):'<p class="shelf-empty">沒有匹配藥品。可在資料室查看擴展條目。</p>';\n`+s.slice(shelfEnd);
+const detailMark='<dl class="detail-table">';
+s=s.replace(detailMark,'${packageList.filter(p=>p.ingredientId===m.id||p.id===m.id).map(p=>`<div class="package-detail">${packImg(p)}<div><b>${esc(p.name)}</b><p>${esc(p.enLabel)}</p><p>${esc(p.strengthLabel)}</p><small>${p.verification===\'source_checked\'?\'規格來源已核對\':\'規格與劑型待核證\'} / 包裝為原創示意圖</small><br><a class="detail-source" href="${esc(p.source)}" target="_blank" rel="noopener">包裝規格來源 ↗</a></div></div>`).join(\'\')}'+detailMark);
+// Include compound preparations in the archive without counting them as single ingredients.
+s=s.replace("const list=catalog.filter(m=>", "const archiveEntries=catalog.concat(packageList.filter(p=>!p.ingredientId).map(p=>({...p,note:p.note||'中成藥製劑，與單一成分分開計數。',inn:p.inn||p.enLabel})));const list=archiveEntries.filter(m=>");
+s=s.replace("drugDetail(catalog.find(m=>m.id===b.dataset.drug))", "drugDetail(catalog.find(m=>m.id===b.dataset.drug)||packageList.find(m=>m.id===b.dataset.drug))");
+s=s.replace("<option value=\"archive\">扩展资料</option>","<option value=\"TCM\">中成藥製劑</option><option value=\"archive\">扩展资料</option>");
+s=s.replace("<option value=\"core\">教学药柜 · 32种</option>","<option value=\"core\">教學藥櫃與製劑示例</option>");
+fs.writeFileSync(p,s);

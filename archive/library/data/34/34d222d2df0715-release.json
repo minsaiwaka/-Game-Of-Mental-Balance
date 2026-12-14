@@ -1,0 +1,32 @@
+{
+  "file": "精神配平師-Godot-0.1.0.exe",
+  "sha256": "5bbd624ae30c406fdfa4ad9aff55773cffcac4e5d618c5f4fdee46a0c6521519",
+  "bytes": 115378424,
+  "architecture": "Windows x64",
+  "subsystem": "Windows GUI",
+  "embeddedPCK": true,
+  "engine": "Godot 4.6.3 stable",
+  "resolutions": [
+    {
+      "resolution": "960x540",
+      "exitCode": 0,
+      "errors": []
+    },
+    {
+      "resolution": "1280x720",
+      "exitCode": 0,
+      "errors": []
+    },
+    {
+      "resolution": "1920x1080",
+      "exitCode": 0,
+      "errors": []
+    }
+  ],
+  "physicianGPUDifferenceBounds": [
+    313,
+    372,
+    414,
+    478
+  ]
+}

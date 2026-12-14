@@ -1,0 +1,103 @@
+{
+  "sampleRate": 22050,
+  "scores": [
+    {
+      "id": "menu",
+      "bpm": 60,
+      "seconds": 32.0,
+      "notes": 30
+    },
+    {
+      "id": "day",
+      "bpm": 72,
+      "seconds": 26.666666666666668,
+      "notes": 37
+    },
+    {
+      "id": "night",
+      "bpm": 54,
+      "seconds": 35.55555555555556,
+      "notes": 22
+    },
+    {
+      "id": "spring",
+      "bpm": 78,
+      "seconds": 24.615384615384617,
+      "notes": 41
+    },
+    {
+      "id": "bone",
+      "bpm": 78,
+      "seconds": 24.615384615384617,
+      "notes": 35
+    },
+    {
+      "id": "fog",
+      "bpm": 52,
+      "seconds": 73.84615384615384,
+      "notes": 14
+    },
+    {
+      "id": "selfNight",
+      "bpm": 36,
+      "seconds": 106.66666666666667,
+      "notes": 17
+    },
+    {
+      "id": "lateDay",
+      "bpm": 64,
+      "seconds": 30.0,
+      "notes": 31
+    },
+    {
+      "id": "lateNight",
+      "bpm": 50,
+      "seconds": 38.4,
+      "notes": 21
+    },
+    {
+      "id": "deepDay",
+      "bpm": 56,
+      "seconds": 34.285714285714285,
+      "notes": 26
+    },
+    {
+      "id": "deepNight",
+      "bpm": 46,
+      "seconds": 41.73913043478261,
+      "notes": 18
+    },
+    {
+      "id": "lastDay",
+      "bpm": 50,
+      "seconds": 38.4,
+      "notes": 23
+    },
+    {
+      "id": "lastNight",
+      "bpm": 40,
+      "seconds": 48.0,
+      "notes": 17
+    },
+    {
+      "id": "endingNight",
+      "bpm": 66,
+      "seconds": 29.09090909090909,
+      "notes": 36
+    },
+    {
+      "id": "wine",
+      "bpm": 66,
+      "seconds": 29.09090909090909,
+      "notes": 39
+    },
+    {
+      "id": "worm",
+      "bpm": 42,
+      "seconds": 45.714285714285715,
+      "notes": 16
+    }
+  ],
+  "effects": 14,
+  "note": "Original score transcribed to native PCM assets; synthesized timbre is not sample-identical to Web Audio."
+}

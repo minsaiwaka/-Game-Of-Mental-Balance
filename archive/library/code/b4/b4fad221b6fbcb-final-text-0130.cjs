@@ -1,0 +1,13 @@
+'use strict';const fs=require('fs'),path=require('path'),r=path.resolve(__dirname,'../outputs/精神配平師-0.13.0');
+function edit(file,a,b){const p=path.join(r,file),s=fs.readFileSync(p,'utf8');if(!s.includes(a))throw Error(file+' '+a.slice(0,30));fs.writeFileSync(p,s.replace(a,b))}
+edit('dist/narrative-content.js','窗口外已經有人。黑色外套的袖口平放在玻璃下，兩隻手都沒有動。檔案上，姓名是王文傑。其餘幾欄印著相同的問號。','候診椅上已經有人。黑色外套的袖口搭在膝上，兩隻手都沒有動。送進來的檔案上，姓名是王文傑。其餘幾欄印著相同的問號。');
+edit('dist/narrative-content.js','Someone is already outside. Dark cuffs lie flat beneath the glass. Neither hand moves. The file names Wang Wenjie. Several other fields carry the same question marks.','Someone is already waiting. Dark cuffs rest on his knees. Neither hand moves. The delivered file names Wang Wenjie. Several other fields carry the same question marks.');
+edit('dist/narrative-content.js','窓口の外には、もう人がいた。黒い袖口がガラスの下に揃い、両手は動かない。氏名は王文傑。他のいくつかの欄には、同じ疑問符が並んでいる。','待合椅子には、もう人がいた。黒い袖口が膝に揃い、両手は動かない。届いた資料の氏名はWang Wenjie。他のいくつかの欄には、同じ疑問符が並んでいる。');
+edit('dist/narrative-content.js','他沒有指空欄。他把六個紙袋沿著窗口的邊線排好，袋口朝向你，等你接下一份單據。','他沒有指空欄。六個紙袋整齊放在膝上，袋口朝向同一邊。他低頭看了一眼手裡的號碼，等著叫號。');
+edit('dist/narrative-content.js','He does not point at the empty fields. He arranges six paper bags along the edge of the counter, openings facing you, and waits.','He does not point at the empty fields. Six paper bags lie neatly across his knees, openings facing the same way. He looks down at his ticket and waits to be called.');
+edit('dist/narrative-content.js','空欄は指ささない。六つの紙袋を窓口の線に沿わせ、口をこちらに向けて、待っている。','空欄は指ささない。六つの紙袋が膝の上に揃い、口が同じ方を向いている。番号札を一度見て、呼ばれるのを待っている。');
+edit('dist/narrative-continuation.js','依本輪實際調配、退回或轉交記錄列示。下方為原始處置，不使用歸檔副本覆寫。','調配、退回及轉交按經手時點記錄。原聯隨附件保管。');
+edit('dist/narrative-continuation.js','Shows actual dispensing, return or transfer in this run. Original handling appears below; the archive copy does not overwrite it.','Record dispensing, return and transfer at the time of handling. Retain the original with attachments.');
+edit('dist/narrative-continuation.js','この周回で実際に行った調剤、差し戻し、引き継ぎを記載。下欄は元の処置で、記録室の写しによる上書きはない。','調剤、差し戻し、引き継ぎは取扱時点で記載。原票は添付として保管。');
+const css=path.join(r,'dist/narrative.css');fs.appendFileSync(css,'\n#modal .story-stamps{display:flex;gap:28px;margin-top:24px;justify-content:flex-end}\n#modal .story-stamps canvas{width:144px;height:96px;image-rendering:pixelated;transform:rotate(-2deg)}\n#modal .story-packed{font-size:17px!important;line-height:1.6!important;border-bottom:1px dotted #000;padding-bottom:10px}\n');
+const verify=path.join(r,'verify-all.cjs');fs.writeFileSync(verify,fs.readFileSync(verify,'utf8').replace("'verify-save-menu.cjs'];","'verify-save-menu.cjs','verify-narrative.cjs'];"));

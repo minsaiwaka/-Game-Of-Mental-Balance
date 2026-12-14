@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'../outputs/night-window');
+function edit(f,fn){const p=path.join(root,f);fs.writeFileSync(p,fn(fs.readFileSync(p,'utf8')))}
+edit('dist/app.js',s=>s.replace('每有效操作1秒，值班時鐘前進1分鐘；暫停時停表。','現實1分鐘＝遊戲6分鐘；僅累計有效操作時間，暫停時停表。').replace('起，每有效操作1秒前進1分鐘；暫停時停表。','起，現實1分鐘＝遊戲6分鐘；暫停時停表。日班在18:00前結束。'));
+edit('verify-campaign.cjs',s=>s.replace(/test\('shift clock advances[\s\S]*?\n\}\);/,`test('shift clock uses six game minutes per real minute, persists across orders, pauses and finishes day shift before18:00',()=>{
+ const s=make(77);assert.equal(C.SHIFT_CLOCK_RATE,6);assert.equal(C.shiftClock(s).text,'09:00');C.enter(s);s.timer.remaining=45000;assert.equal(C.shiftClock(s).text,'09:01');assert.equal(C.shiftClock(s,40000).text,'09:02');const snapshot=JSON.stringify(s);assert.equal(C.shiftClock(JSON.parse(snapshot)).text,'09:01');assert.equal(JSON.stringify(s),snapshot);
+ const c=C.patient(s);C.settle(s,c,{action:'dispense',tray:exact(c),checks:check,elapsed:15000},T,stock);assert.equal(C.shiftClock(s).text,'09:01');C.afterReceipt(s);assert.equal(C.shiftClock(s).text,'09:01');assert.equal(C.shiftClock(s,55000).text,'09:02');C.finishChapter(s);C.startChapter(s,T);assert.equal(C.shiftClock(s).text,'21:00');assert.equal(s.day,2);
+ const latest=make(78);latest.records=Array.from({length:6},()=>({chapter:0,elapsed:C.LIMIT}));assert.equal(C.shiftClock(latest).text,'09:36');assert.ok(C.shiftClock(latest).minutes<18*60);latest.chapter=1;latest.records=latest.records.map(r=>({...r,chapter:1}));assert.equal(C.shiftClock(latest).text,'21:36');assert.equal(C.shiftClock(latest).rolledOver,false);assert.equal(C.shiftClock(latest).text,'21:36');
+});`));
+edit('VALIDATION.md',s=>s.replace('1秒有效操作＝1遊戲分鐘，跨訂單累計、回執不重複計時、存檔恢復、無操作時固定、下一章重置、夜間跨午夜；跨午夜不增加章節或回訪日。','現實1分鐘有效操作＝6遊戲分鐘，跨訂單累計、回執不重複計時、存檔恢復、暫停固定、下一章重置；日班6單全部耗滿60秒也僅到09:36，保證18:00前結束。時鐘不增加章節或回訪日。'));
+edit('FORMULAS-0.3.md',s=>s.replace('## 3. 「多／少」的計量單位','值班時鐘與單據倒計時分開：日班從09:00、夜班從21:00起算。`遊戲分鐘＝floor(本章已提交有效毫秒＋當前單據有效毫秒)×6/60000`，實作取整範圍為整個比值。固定現實1分鐘＝遊戲6分鐘；暫停、標題與回執不計時，讀檔保留有效經過時間，跨訂單不重置。本章最多6單且每單不超過60秒，因此日班最晚09:36，必定早於18:00；時鐘不推動主線日數或七日回訪。\n\n## 3. 「多／少」的計量單位'));
+edit('campaign-metadata.cjs',s=>s.replace("secondsPerOrder:60,","secondsPerOrder:60,shiftClock:{realMinuteToGameMinutes:6,dayStart:'09:00',nightStart:'21:00',latestDayEndWithSixOrders:'09:36',dayEndBefore:'18:00',pausesWithGame:true},"));
+console.log('Clock corrected to 1:6; day-shift upper bound09:36.');

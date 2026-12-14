@@ -1,0 +1,14 @@
+BestTen DOT / BestTen CRT
+FLOP DESIGN / M+ Font Project
+
+Original font metadata, preserved without modifying the OTF files:
+Copyright (C) 2013 M+ Font Project. FLOP DESIGN
+
+Author's distribution and usage statement:
+https://flopdesign.booth.pm/items/2747965
+
+作者說明允許商業／非商業的印刷與數位內容使用，以及程式嵌入。
+BestTen以M+ BITMAP FONTS衍生的PixelMplus10補充部分字形。
+請保留原字體檔案與作者資訊；本文件不改寫或擴張上游授權。
+
+Font credit: ベストテンFONT / FLOP DESIGN

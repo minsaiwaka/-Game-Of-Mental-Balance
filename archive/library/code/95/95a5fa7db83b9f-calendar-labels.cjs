@@ -1,0 +1,11 @@
+const fs=require('node:fs'),path=require('node:path'),p=path.join(__dirname,'../outputs/night-window/dist/app.js');let s=fs.readFileSync(p,'utf8');
+s=s.replace("第'+batch.day+'日開始前，共","'+(batch.final?'主線結束後，一次收到全部任務結果，共':'第'+batch.day+'天開始前，共')+'");
+s=s.replace("r.patientId+' · 第'+r.day+'日'+C.phaseOf(r.chapter)+' → 第'+o.day+'日","r.patientId+' · '+C.label(r.chapter)+'（第'+r.day+'天） → '+(o.day<=28?C.label(o.day-1)+'（第'+o.day+'天）':'終局彙整的七日回訪')+'");
+s=s.replace("<span>第'+r.day+'日'+C.phaseOf(r.chapter)+'","<span>'+C.label(r.chapter)+'");
+fs.writeFileSync(p,s);
+const t=path.join(__dirname,'../outputs/night-window/verify-campaign.cjs');let v=fs.readFileSync(t,'utf8');v=v.replaceAll('C.beginEpilogue','C.beginFinalReport').replaceAll('C.nextEpilogue(s,T)','C.finishCampaign(s)');v=v.replace("assert.equal(C.dayOf(27),14)","assert.equal(C.dayOf(27),28)");v=v.replace("assert.equal(s.day,21)","assert.equal(s.day,28)");
+const start=v.indexOf("test('day/night share pressure"),end=v.indexOf("test('same transaction candle",start);v=v.slice(0,start)+`test('each day and night is one calendar day; every chapter resets pressure',()=>{const s=make(2);C.enter(s);const c=C.patient(s);C.settle(s,c,{action:'dispense',tray:exact(c),checks:check,elapsed:1000},T,stock);C.afterReceipt(s);C.finishChapter(s);assert.equal(s.dayHistory.length,1);C.startChapter(s,T);assert.equal(s.day,2);assert.equal(s.stats.p,50);assert.equal(C.label(s.chapter),'第1夜');});\n`+v.slice(end);
+v=v.replace("assert.equal(s.chapter,2);assert.equal(s.chapters[1].skipped,true)","assert.equal(s.chapter,1);assert.equal(s.chapters.length,1)");
+v=v.replace("s.chapter=28;s.epilogueDay=21;C.collect(s,21,T);","s.chapter=28;C.beginFinalReport(s,T);");
+v=v.replace("Math.abs(Object.values(one.weights).reduce((a,b)=>a+b,0)-1)<.021","Math.abs(Object.values(one.weights).reduce((a,b)=>a+b,0)-1)<1e-12");
+fs.writeFileSync(t,v);

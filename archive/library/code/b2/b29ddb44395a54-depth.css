@@ -1,0 +1,119 @@
+#stage{--depth-ink:#1b282d;--depth-mat:#cdd7d4;--depth-edge:#708188;--depth-paper:#e4e8df;--depth-shadow:#152129}
+#stage #title-screen:before{background:radial-gradient(ellipse,transparent,#05090d 84%),var(--depth-night,var(--art-window-night)) center/cover no-repeat;image-rendering:auto}
+#stage .title-chart{background:#dce3dc;border:1px solid #f2f2e5;box-shadow:3px 9px #0a1014,0 14px 35px #0009;padding:40px 48px}
+#stage .chart-footer{background:transparent;margin:0}
+#stage .chart-menu,#stage .chart-title,#stage .chart-hospital{color:var(--depth-ink)}
+#stage #game .station-bar,#stage #game .desk-topline{display:none}
+#stage #game .bottom-bar{background:#172025;color:#dfebe8;border-color:#455359;min-height:28px}
+#stage #game .brand span:not(.brand-mark),#stage #score-label,#stage .order-countdown small{display:none}
+#stage #game .topbar{background:#10191e;color:#e7eeea;border-color:#47545a}
+#stage .workstation .window-scene{background:#283139;border:1px solid #4b5d65;box-shadow:0 5px 0 #11181c}
+#stage .window-scene>#scene{image-rendering:auto}
+#stage .window-scene .window-frame{background:none;box-shadow:inset 0 3px 4px #070c11a8;pointer-events:none}
+#stage .window-scene .scene-light-label{background:#1b272db3;color:#e6ede8;border:1px solid #8a9b9f44;min-height:0;padding:5px 10px;font-size:15px;text-shadow:0 1px #0b1016;box-shadow:none}
+#stage .scene-clock{right:17px;top:8px;width:76px;height:76px;background:transparent;filter:drop-shadow(1px 3px 2px #101a21aa)}
+#stage .window-sill{background:transparent;text-shadow:0 1px #000;color:#e7efea;pointer-events:none}
+#stage .workstation .desk{grid-template-rows:60px minmax(0,1fr) 46px;background:linear-gradient(168deg,#425359,#232f35 81%);border-color:#5d6c6b;box-shadow:inset 0 2px #7c9092}
+#stage #game .vitals{background:#1e2d32;color:#e9efeb;box-shadow:inset 0 1px #516665;border:1px solid #526167;padding:8px 12px}
+#stage #game .vitals :is(i, .order-countdown div){background:#304349}
+#stage #game .vitals :is(em, #timer-fill){background:#a2bbc1}
+#stage #game .order-countdown #order-timer.urgent{color:#f4d2be}
+#stage .paper,#stage #dossier,#stage #prescription{
+ background:linear-gradient(112deg,#f2f3e8,#e8ebe1 60%,#d2d9d0) center/100% 100% no-repeat;color:#11191d;
+ background-color:#e8ebe1;
+ border:1px solid #f8f8ec;box-shadow:2px 3px #a4afab,4px 7px #1b252bb0,inset 0 2px #fff8;
+ padding:18px 23px 20px;scroll-padding:14px
+}
+#stage :is(.paper-tab,.paper-heading,.patient-data,.history,.patient-memo,.rx-lines,.rx-note,.signature,#checklist){background:transparent;color:#142025}
+#stage .paper-tab{border-color:#87958f}
+#stage .paper-tab>span,#stage #patient-dept,#stage .cabinet-caption{display:none}
+#stage #portrait{box-shadow:1px 3px #89948f;border:1px solid #647a81}
+#stage #checklist label{border-color:#778881;background:#edf0e6;color:#1c2526}
+#stage #checklist label:has(input:checked){background:#2d424a;color:#fff}
+#stage .paper .paper-detail,#stage .paper .paper-inquiry,#stage .thread-reference{background:#e7eee7;color:#152528;border-color:#798988}
+#stage .cabinet{background:#263239;border:1px solid #43585f;box-shadow:inset 0 2px #a0b2b254,3px 4px #151e23;color:#e1ebe9;padding:12px 14px}
+#stage .cabinet:before{background:#33444d var(--depth-cabinet) center/100% 100% no-repeat;image-rendering:auto}
+#stage .cabinet-title{margin:0 4px 8px;background:#142126d9;color:#e5eee9;min-height:34px;border:0;padding:0 10px;box-shadow:inset 0 1px #9eb4b473}
+#stage .cabinet-title h2{font-size:20px}
+#stage #shelves{border:1px solid #526a71;background:#18252a}
+#stage #shelves:has(.cabinet-door){border:0;background:transparent}
+#stage .cabinet-door>button,#stage .cabinet-toggle{background:#17262c;color:#f0f6f0;border:1px solid #789095;box-shadow:inset 0 1px #9eb4b44f,2px 3px #10171a}
+#stage .shelf-group{background:#27373e;gap:8px;padding:6px}
+#stage .medicine,#stage #final-night .fn-medicine{
+ background:linear-gradient(155deg,#b7c7c5,#dce4e1 47%,#b1c0bf 49%,#9bb0b3 100%);color:#132125;
+ background-color:#b7c7c5;
+ border:1px solid #7d9398;box-shadow:inset 0 1px #edf3ea,1px 2px #101a1e;min-width:0
+}
+#stage .medicine .package-thumb,#stage #final-night .fn-medicine img{
+ background:transparent;image-rendering:auto
+}
+#stage .medicine .medicine-label{background:none;color:#132125}
+#stage .medicine:hover,#stage .medicine:focus-visible,#stage #final-night .fn-medicine:hover{outline:3px solid #e6f0ed;outline-offset:-4px;background-color:#d7e4df;color:#142125}
+#stage .cabinet .tray,#stage #final-night .fn-tray{
+ background:linear-gradient(171deg,#364b51 2%,#131e23 17%,#293b41 86%,#52696d 88%,#32454a);
+ border:2px solid #6e8385;box-shadow:inset 0 5px 10px #080e1599,0 3px #111b20;color:#ecf0e9
+}
+#stage .cabinet .tray-label,#stage #tray-items,#stage #clear-tray,#stage .cabinet .tray-chip{background:transparent;color:#eaf0eb}
+#stage .cabinet-functions{background:#152329e3;color:#e4ece7}
+#stage .cabinet-functions button{font-size:15px;min-height:30px}
+#stage #final-night .fn-room canvas{border:1px solid #5a737b;box-shadow:0 4px #162229;image-rendering:auto}
+#stage #final-night .fn-dialogue{background:#132127;color:#e0ece8;border:1px solid #536b73}
+#stage #final-night .fn-paper{background:linear-gradient(155deg,#eef0e8,#dce3db);background-color:#dce3db;color:#141c1d;box-shadow:3px 5px #85918e,5px 9px #1b272c}
+#stage #final-night .fn-paper>*{background:transparent}
+#modal .document-large{background:#edf0e7;padding:26px 32px}
+#modal .document-large>div,#modal .document-large>dl,#modal .document-large>p{background:transparent}
+#modal .welcome-copy:empty{display:none}
+
+:is(#modal,#final-night) .routing-form{width:100%;table-layout:fixed;border-collapse:collapse;background:#e9efea;color:#142125;font-size:17px;line-height:1.4;text-align:left}
+:is(#modal,#final-night) .routing-form caption{display:flex;justify-content:space-between;gap:12px;padding:8px 12px;background:#26383d;color:#e7eeeb;text-align:left;overflow-wrap:anywhere}
+:is(#modal,#final-night) .routing-form :is(th,td){border:1px solid #758786;padding:6px 9px;vertical-align:top;overflow-wrap:anywhere;font-weight:400}
+:is(#modal,#final-night) .routing-form th:first-child{width:25%}
+:is(#modal,#final-night) .routing-form tbody tr:nth-child(2) td:last-child{border-left:3px double #333f3e}
+#modal .onboarding-practice{border:1px solid #657a80;padding:10px 12px}
+#modal .onboarding-practice summary{cursor:pointer}
+#modal #practice-desk:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+#modal #practice-desk p{flex-basis:100%;margin:4px 0}
+#modal .onboarding-copy{min-height:140px}
+
+#modal:has(.service-hall){left:50%;width:1360px;max-height:925px;background:#142127;color:#f0f4ee;border:1px solid #607379}
+#modal:has(.service-hall) #modal-content{padding:14px}
+.service-hall{position:relative;isolation:isolate;background:#172329}
+.hall-scene{position:relative;aspect-ratio:16/9;background:#26353c var(--depth-junction,url('assets/depth/junction.png')) center/cover no-repeat}
+.service-hall[data-hall-night=true] .hall-scene{box-shadow:inset 0 0 200px 65px #060b1699}
+.service-hall[data-hall-view=tray] .hall-scene{background-size:155%;background-position:left 54%}
+.service-hall[data-hall-view=speaker] .hall-scene{background-size:155%;background-position:right 55%}
+@media(prefers-reduced-motion:no-preference){.service-hall:not([data-hall-view=junction]) .hall-scene{animation:hall-adjust .24s ease-out}@keyframes hall-adjust{from{filter:brightness(.7)}to{filter:brightness(1)}}}
+#modal .hall-hotspot,#modal #hall-back{position:absolute;min-height:49px;background:#1a252cce;color:#edf3ee;border:1px solid #a8bab9;box-shadow:2px 4px #0d151a99}
+#modal .hall-hotspot:hover,#modal .hall-hotspot:focus-visible{background:#dbe7dd;color:#1d2c32}
+#modal .hall-hotspot[data-hall-route=tray]{left:8%;top:47%}
+#modal .hall-hotspot[data-hall-route=speaker]{right:7%;top:36%}
+#modal #hall-back{bottom:14px;right:15px}
+.hall-evidence{position:absolute;left:4%;bottom:16px;width:min(600px,70%);padding:16px 20px;background:#e0e9e1;color:#18262c;border:1px solid #fff;box-shadow:5px 6px #142127a3}
+.hall-evidence p{margin:10px 0 14px;font-size:21px;line-height:1.5}
+.hall-evidence small{font-size:16px}
+#modal .hall-evidence button{min-height:42px}
+
+#stage .title-heading .game-logo,#stage .brand-mark img{filter:none;image-rendering:auto}
+#stage .title-chart{background-image:var(--depth-case);background-size:100% 100%;background-repeat:no-repeat}
+#stage .scene-clock{width:94px;height:94px;right:13px;top:8px;filter:drop-shadow(3px 5px 4px #101a21b0)}
+#stage #dossier{background-image:var(--depth-case,linear-gradient(112deg,#f2f3e8,#d2d9d0))}
+#stage #prescription{background-image:var(--depth-rx,linear-gradient(112deg,#f2f3e8,#d2d9d0))}
+#modal .document-large:has(#detail-portrait),#modal .story-document,#modal .onboarding-sheet{
+ background-image:var(--depth-case);background-size:100% 100%;background-repeat:no-repeat
+}
+#modal .document-large:not(:has(#detail-portrait)),#stage #final-night .fn-paper{
+ background-image:var(--depth-rx);background-size:100% 100%;background-repeat:no-repeat
+}
+#stage .cabinet .tray,#stage #final-night .fn-tray{
+ background-image:var(--depth-tray,linear-gradient(171deg,#364b51,#131e23 36%,#293b41));background-size:100% 100%;background-repeat:no-repeat
+}
+#stage .employee-badge,#modal .employee-badge,#modal .identity-preview{
+ background-color:#dbe4df;background-image:var(--depth-badge);
+ background-size:100% 100%;background-repeat:no-repeat;color:#172729
+}
+#stage #ending-screen{background:radial-gradient(ellipse at 34% 44%,#253a41,#10191e 72%);color:#e4ece7;border:1px solid #344b53}
+#stage .ending-picture{padding:6px;background:#17242b;border:1px solid #809494;box-shadow:0 7px 22px #060e13a6}
+#stage .ending-picture canvas{image-rendering:auto}
+#achievement-toast{filter:none!important;background:#1b2b32;color:#e8efea}
+#modal .achievement-card{background:#e3ebe3;border-color:#8fa5a3;color:#1b2b2e}
+#modal .achievement-card p{color:#344a4e}

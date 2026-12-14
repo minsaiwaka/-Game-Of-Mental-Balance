@@ -1,0 +1,7 @@
+/* Game emblem: generated pixel scales; live title text remains localisable. */
+#stage .title-heading{display:flex;align-items:center;gap:16px;margin:0 0 20px;min-width:0}
+#stage .title-heading>div{min-width:0;flex:1}
+#stage .title-heading .game-logo{width:80px;height:80px;object-fit:contain;flex:0 0 80px;image-rendering:pixelated;filter:grayscale(1) contrast(100)}
+#stage .title-heading .chart-title-en{margin:4px 0 0;letter-spacing:4px}
+#stage .brand-mark{display:block;padding:0;border:0;background:transparent;box-shadow:none}
+#stage .brand-mark img{display:block;width:44px;height:44px;object-fit:contain;image-rendering:pixelated;filter:grayscale(1) contrast(100)}

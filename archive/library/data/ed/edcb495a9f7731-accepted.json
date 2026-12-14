@@ -1,0 +1,170 @@
+{
+  "source": "C:\\Users\\USER\\Documents\\Codex\\2026-10-19\\zuo\\outputs\\精神配平师-中文文案审稿-0.13.0\\07-界面手册与提示.md",
+  "sourceSHA256": "95fe038948e6e3e003572e9aca42c7ac03feb0240dd38b488353e11a450de0df",
+  "accepted": [
+    {
+      "id": "UI-0093",
+      "before": "本班整理积存单据，留意日期。纸张可以留很久，有效期不行。",
+      "after": "本班整理积存单据，留意日期。",
+      "gameText": "本班整理積存單據，留意日期。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0095",
+      "before": "留意过敏记录与本次调配品项。未发出的药袋仍来得及退回。",
+      "after": "留意过敏记录与本次调配品项。",
+      "gameText": "留意過敏記錄與本次調配品項。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0097",
+      "before": "字迹不清时，留白仍然是留白。药房没有代填这一项。",
+      "after": "药房没有代填这一项。",
+      "gameText": "藥房沒有代填這一項。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0101",
+      "before": "把差异写进交班簿。下一位同事不会自动知道你知道的事。",
+      "after": "为值班人考虑。请仔细核对。",
+      "gameText": "為值班人考慮。請仔細核對。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0107",
+      "before": "证件在袋子里。挂号时登记的是这个名字。",
+      "after": "证件在袋子里。",
+      "gameText": "證件在袋子裡。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0109",
+      "before": "我把带来的纸都放在档案袋里了。缺不缺，我不敢保证。",
+      "after": "我把带来的纸都放在档案袋里了。",
+      "gameText": "我把帶來的紙都放在檔案袋裡了。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0120",
+      "before": "交班簿仍有差异。下一班不会替这一班改写记录。",
+      "after": "交班簿仍有差异。请仔细核对。",
+      "gameText": "交班簿仍有差異。請仔細核對。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0121",
+      "before": "上次说要规律生活。我的生活很规律地不听话。",
+      "after": "我的生活很规律地不听话。",
+      "gameText": "我的生活很規律地不聽話。",
+      "sourceFiles": [
+        "dist/npc.js",
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0122",
+      "before": "白天总怕自己睡着，晚上总怕自己睡不着。",
+      "after": "我过的是地球另一端的作息。",
+      "gameText": "我過的是地球另一端的作息。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0123",
+      "before": "最近起床慢一些。不是闹钟的责任，我试过换一个。",
+      "after": "不想起床。",
+      "gameText": "不想起床。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0125",
+      "before": "有时候仍觉得广播在说我。医师请我把出现的时候记下来。",
+      "after": "感觉有脑控，这是真的。",
+      "gameText": "感覺有腦控，這是真的。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0127",
+      "before": "回访自述：今天自己走到楼下买了早餐。先记这一件。",
+      "after": "回访自述：久违的吃了早饭。",
+      "gameText": "回訪自述：久違的吃了早飯。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0128",
+      "before": "回访自述：仍会担心，但有一件事只检查了一遍。",
+      "after": "回访自述：强迫症感觉快好了。",
+      "gameText": "回訪自述：強迫症感覺快好了。",
+      "sourceFiles": [
+        "dist/shift-design.js"
+      ]
+    },
+    {
+      "id": "UI-0289",
+      "before": "；个案危机团队随访已安排（虚构情节）",
+      "after": "；个案危机团队随访已安排",
+      "gameText": "；個案危機團隊隨訪已安排",
+      "sourceFiles": [
+        "dist/balance.js",
+        "dist/campaign.js"
+      ]
+    }
+  ],
+  "files": [
+    "dist/shift-design.js",
+    "dist/npc.js",
+    "dist/balance.js",
+    "dist/campaign.js",
+    "data/locales/en.json",
+    "data/locales/ja.json"
+  ],
+  "shorterOrEqual": 14,
+  "sourceHashes": {
+    "dist/shift-design.js": {
+      "before": "44b6689d0ddda1a05cec134837c11e9c0f6dc31218d788eef40f7bf78c430161",
+      "after": "4c27efb2ddf7e1e6c6b2baf4b69eccd4239d6cc7d32e081d7a6d18b2d1071c6b"
+    },
+    "dist/npc.js": {
+      "before": "d931920bdfed7e1374013644813a429b432ea3d6d032017cef61f057df410335",
+      "after": "4d1ab436321dfbe57352a1faa244aec2347ecd833696fa853d6e70f6ac5ce052"
+    },
+    "dist/balance.js": {
+      "before": "c71e15d775b9e68ebc66e67e1d307652eba621df91d5ef06336b466d36f3315b",
+      "after": "08c995607abb7b58941624c2105a09f930de15563fd69d73fba0ac3c890a0fc6"
+    },
+    "dist/campaign.js": {
+      "before": "93471e3695ceee8e8a877a9b4292d92c52ff784ffd486311f5a436c0e4c794a7",
+      "after": "175748445cb64bbd80a5c0532b8e729308d9cc0de61390694ebd1deb135dfbb9"
+    },
+    "data/locales/en.json": {
+      "before": "fe6b7d08003bdc19a8c95f59957cd18f6a4dcb482036f5b143ce4b3e40b2ce6f",
+      "after": "6bd43758581fe9da8ca7c4564e6343d1086e71dfe7ec49db8b09d27c0a1d5a0b"
+    },
+    "data/locales/ja.json": {
+      "before": "1be73ab84efcbc2438bd415c90def4a3a51effb8e3bf4e266f3c56b38fbc8191",
+      "after": "c3e0570a9b3fe7141f4f1af1c74465385ed197351a4da3737e47b6d80367a6bc"
+    }
+  },
+  "exeRebuilt": false
+}

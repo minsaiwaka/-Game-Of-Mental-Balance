@@ -1,0 +1,1 @@
+{"name":"mental-balance","version":"0.3.0","private":true,"description":"Black and white pixel pharmacy educational game","scripts":{"dev":"node serve.cjs","verify":"node verify.cjs && node verify-campaign.cjs && node verify-art.cjs && node verify-music.cjs && node verify-animation.cjs","offline":"node build-offline.cjs && node verify-offline.cjs"}}

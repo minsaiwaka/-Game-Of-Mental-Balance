@@ -1,0 +1,1 @@
+const fs=require('fs'),p='outputs/night-window/dist/app.js';let s=fs.readFileSync(p,'utf8');s=s.replace("$$('.medicine').forEach(b=>b.onclick=()=>", "$$('.medicine').forEach(b=>{b.onclick=()=>");fs.writeFileSync(p,s);

@@ -1,0 +1,13 @@
+{
+  "kind": "offline previews from production drawing and scheduled score events; not native recordings",
+  "faceFrames": 80,
+  "facePreviewSeconds": 20.8,
+  "scoreBpm": 36,
+  "scorePhraseSeconds": 106.66666666666667,
+  "audioPreviewSeconds": 60,
+  "audioPeak": 0.72,
+  "audioRMS": 0.14094275414923677,
+  "gameMixNote": "preview peak-normalised; game music/rain/master levels remain user-controlled",
+  "art": "精神配平師-0.9-會診醫師變化預覽.gif",
+  "audio": "精神配平師-0.9-終夜BGM試聽60秒.wav"
+}

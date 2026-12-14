@@ -1,0 +1,6 @@
+const fs=require('node:fs'),path=require('node:path');const root=__dirname,dist=path.join(root,'dist');
+let html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
+html=html.replace(/<link rel="stylesheet" href="([^"]+)">/g,(_,name)=>{let css=fs.readFileSync(path.join(dist,name),'utf8');css=css.replace(/url\(['"]?(\.\/assets\/[^)'"\s]+)['"]?\)/g,(full,file)=>{const type=file.endsWith('woff2')?'font/woff2':'font/otf';return `url(data:${type};base64,${fs.readFileSync(path.join(dist,file)).toString('base64')})`});return '<style>'+css+'</style>'});
+html=html.replace(/<script src="([^"]+)"><\/script>/g,(_,name)=>{let script=fs.readFileSync(path.join(dist,name),'utf8');if(name==='packages.js')script=script.replace(/"image":"([^"]+)"/g,(full,image)=>'"image":"data:image/png;base64,'+fs.readFileSync(path.join(dist,image)).toString('base64')+'"');return '<script>'+script.replace(/<\/script/gi,'<\\/script')+'</script>'});
+fs.mkdirSync(path.join(root,'release-assets'),{recursive:true});
+for(const name of ['精神配平師-離線版.html']){const out=path.join(root,'release-assets',name);fs.writeFileSync(out,html);console.log('Offline: '+out+' ('+Math.round(Buffer.byteLength(html)/1024/1024*10)/10+' MB)')}

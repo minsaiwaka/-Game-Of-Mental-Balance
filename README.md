@@ -1,21 +1,18 @@
 # 精神配平師 · Mental Balance
 
-**0.24.0　复诊名单**　·　原名《夜班藥窗》　·　Windows / Web　·　繁體中文、English、日本語
-
-
 ![0.24.0 的前台与复诊记录](docs/screenshots/reception-0240.png)
 
-[从第一版开始读](#从夜班藥窗到精神配平師) · [完整更新记录](CHANGELOG.md) · [玩法和按键](PLAYER-GUIDE.md) · [开发与构建](docs/DEVELOPMENT.md) · [Git 托管](docs/PUBLISH.md)
+[完整更新记录](CHANGELOG.md) · [玩法和按键](PLAYER-GUIDE.md) · [开发与构建](docs/DEVELOPMENT.md) · [历代源码与素材](docs/PUBLISH.md)
 
 ## 从《夜班藥窗》到《精神配平師》
 
-第一版原型只有四个夜班。每晚八位来客，玩家隔着一道灰白的玻璃窗读病历、看药盒、听人讲话。0.2 版把一次接诊的后果推迟了七天。等到回信送来，桌上已经换了好几拨人。
+第一版原型只有四个夜班。每晚八位来客，玩家隔着一道灰白的玻璃窗读病历、看药盒、听人讲话。0.2 版把一次接诊的后果推迟了七天。
 
 | 初版 0.1.0 | 0.2.0 |
 | --- | --- |
 | ![第一版窗口](docs/screenshots/night-window-01.jpg) | ![第二版窗口](docs/screenshots/night-window-02.jpg) |
 
-从 0.3.0 开始，游戏改名为《精神配平師》。后来窗口外多了前台、档案室和病区。你交出去的原联会出现在别人手里，副联上的字可能已经变了。
+从 0.3.0 开始，游戏改名为《精神配平師》。窗口外多了前台、档案室和病区。
 
 | 版本 | 这一阶段做了什么 |
 | --- | --- |
@@ -30,31 +27,22 @@
 | [0.23.0](docs/releases/0.23.0.md) | 从 07-C／018 入手，用六次交班查对同一批文件。 |
 | [0.24.0](docs/releases/0.24.0.md) | 新周目进入复诊取消案，旧存档保留原路线。 |
 
-[完整变更记录](CHANGELOG.md)按版保留了当时的规则、修订和验证范围。这里归档的是 0.24.0 源码及历史资料。Git 历史从本次归档开始，旧版安装包和中间构建目录未收录。
-
 ## 本地运行
 
-在仓库根目录使用 Node.js 22 或更高版本，执行以下命令。
+在项目目录下使用 Node.js 22 或更高版本运行以下命令，然后打开 [游戏窗口](http://127.0.0.1:4173/)。
 
 ~~~sh
 node serve.cjs
 ~~~
 
-浏览器打开 [127.0.0.1:4173](http://127.0.0.1:4173/)。按 Ctrl+C 关闭服务。网页预览和 Windows 程序各自保存进度。预览无需安装桌面依赖。
-
 | 用途 | 命令 |
 | --- | --- |
 | 运行自动检查 | `node verify-all.cjs` |
-| 安装桌面开发依赖 | `npm install` |
-| 启动桌面版 | `npm start` |
-| 在 Windows 构建与校验 | `npm run build:desktop`，随后 `npm run verify:desktop` |
+| 启动桌面版 | `npm install` 后运行 `npm start` |
+| Windows 打包 | `npm run build:desktop` |
 
-## 源码和素材
+## 历代源码与素材
 
-- `dist/` 保存游戏逻辑、界面、人物、场景、字体和本地词库。它是运行所需的源码目录。
-- `data/` 保存病例、科普资料和来源，`desktop/` 负责窗口、存档和桌面封装。
-- `test-support/archive/` 保存 0.13.0、0.14.1 和 0.15.1 的必要回归样本，供本版检查旧记录与存档迁移。
-- `docs/` 收录玩法变迁、原始版本说明、截图和开发记录。大型 EXE、个人存档、安装依赖与测试输出不进仓库。
+[版本清单](archive/manifests/)收录《夜班藥窗》初版、历代《精神配平師》和 Godot 试验版。按[恢复步骤](docs/PUBLISH.md)可以取出某一版工程，也可以单独取出原画。
 
-游戏中的医院、人物与病例均为虚构。游戏规则不能用作现实用药指导。字库及素材来源见[第三方声明](THIRD-PARTY.md)和 [licenses](licenses/)。项目未指定统一开源许可证。
-
+[图像](archive/library/images/) · [音频](archive/library/audio/) · [字体](archive/library/fonts/) · [第三方声明](THIRD-PARTY.md)

@@ -1,0 +1,31 @@
+{
+  "source": "C:\\Users\\USER\\Documents\\Codex\\2026-10-19\\zuo\\outputs\\精神配平师-中文文案审稿-0.13.0\\04-终夜会诊.md",
+  "sourceSHA256": "8985ad4d86b30bc6c10e205ad2a7f3cd251712ede9428c717fc49500fd926cd4",
+  "accepted": [
+    {
+      "id": "FN-0001",
+      "before": "最近很难睡好。",
+      "after": "最近睡不着。",
+      "gameText": "最近睡不著。"
+    },
+    {
+      "id": "FN-0005",
+      "before": "凌晨会醒。像有人又按了一次叫号。",
+      "after": "凌晨会醒。幻听。",
+      "gameText": "凌晨會醒。幻聽。"
+    },
+    {
+      "id": "FN-0010",
+      "before": "反覆确认是否让你更难离开工作？我们会了解频率、耗时和生活受到的影响。今天先不急着替它命名。",
+      "after": "反覆确认是否让你更难离开工作？我们会了解频率、耗时和生活受到的影响。",
+      "gameText": "反覆確認是否讓你更難離開工作？我們會了解頻率、耗時和生活受到的影響。"
+    }
+  ],
+  "files": [
+    "dist/final-night.js",
+    "data/locales/en.json",
+    "data/locales/ja.json",
+    "dist/locale-data.js"
+  ],
+  "exeRebuilt": false
+}

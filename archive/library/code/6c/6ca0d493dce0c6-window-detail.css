@@ -1,0 +1,26 @@
+/* Keep the established 16:9 desk; reserve clean space around glass signage. */
+#stage .window-frame{border-width:4px;outline-offset:-2px}
+#stage .window-frame:after{display:none}
+#stage .scene-id{left:25px;top:23px;padding:6px 9px;line-height:1.2;border:1px solid #fff}
+#stage .scene-id strong{font-size:38px;line-height:1.2}
+#stage .scene-clock{right:28px;top:13px;width:89px;height:89px;z-index:3}
+#stage .scene-light-label{left:28%;top:14px;max-width:250px;padding:8px 22px;font-size:18px;line-height:1.4;letter-spacing:2px}
+#stage .scene-light-label span{font-size:11px;letter-spacing:1px}
+#stage .glass-sticker{left:29px;top:auto;bottom:56px;padding:5px 9px;max-width:215px;font-size:13px;line-height:1.5;border:1px solid #fff;letter-spacing:1px}
+#stage .glass-sticker small{font-size:10px;letter-spacing:0}
+#stage .window-sill{height:28px;min-height:28px;font-size:12px;border-top:1px solid #fff}
+#stage #game.night-duty .scene-light-label{border-style:double}
+#stage #game.night-duty .scene-id{border-style:dotted}
+#modal .story-paper-comparisons{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+#modal .story-compare-link{border:3px double currentColor;font-size:17px;line-height:1.6;padding:8px 15px}
+#modal .story-comparison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:20px}
+#modal .story-comparison-paper{min-width:0;min-height:380px;padding:24px 22px;display:flex;flex-direction:column}
+#modal .story-comparison-paper h2{font-size:23px;margin:15px 0 20px;line-height:1.5}
+#modal .story-comparison-paper>small{font-size:14px;min-height:44px}
+#modal .story-comparison-paper p{font-size:18px;line-height:1.8;overflow-wrap:anywhere;margin:14px 0}
+#modal .story-comparison-paper .story-document-fields{font-size:17px;margin:6px 0 14px}
+#modal .story-comparison-paper .story-document-fields>div{grid-template-columns:95px minmax(0,1fr);gap:12px;padding:10px 0;min-height:54px;align-items:start}
+#modal .story-comparison-paper .story-document-fields>div:last-child{border:3px double #000;padding:10px 8px;font-size:19px;min-height:80px}
+#modal .story-comparison-paper .story-stamps{margin-top:auto;padding-top:22px;justify-content:flex-end;min-height:110px}
+#modal .story-comparison-paper .story-stamps canvas{width:132px;height:88px}
+#modal .story-comparison-paper .story-stamps{flex-wrap:wrap;gap:10px}

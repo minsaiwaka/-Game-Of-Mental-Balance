@@ -1,0 +1,23 @@
+'use strict';
+// Isolated presentation fixtures. Does not launch an app, compile a helper or touch AppData.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const task=path.resolve(__dirname,'..'),root=path.join(task,'outputs/精神配平師-0.15.1'),G=require(path.join(root,'test-support/game.cjs')),N=require(path.join(root,'dist/narrative.js')),Slots=require(path.join(root,'dist/save-slots.js'));
+const {C,B,F,T,stock,copy}=G,output=path.join(__dirname,'desktop0151-qa');
+function scene(s){N.begin(s,s.chapter===28);let guard=0;while(s.narrative.active){assert.ok(guard++<20);const e=N.event(s),a=s.narrative.active;if(a.response){N.complete(s);continue}if(a.page===e.pages.length-1&&e.choices)N.choose(s,e.choices.some(c=>c.kind==='bounded')?'bounded':e.choices[0].kind);else N.next(s)}}
+function stateTo(target){const s=G.make(11);for(let ch=0;ch<target;ch++){C.startChapter(s,T);if(s.pendingBatch)C.acknowledge(s,true);scene(s);assert.ok(C.enter(s));for(let j=0;j<6;j++){const c=C.patient(s),r=C.settle(s,c,{action:c.issue?'refer':'dispense',reason:c.issue,tray:G.exact(c),checks:G.checks,elapsed:10000},T,stock);assert.ok(!r.blocked);C.afterReceipt(s);if(s.phase==='chapterEnd')break;B.syncGap(s,3200);C.enter(s)}C.finishChapter(s);assert.ok(!s.ending)}C.startChapter(s,T);if(s.pendingBatch)C.acknowledge(s,true);return s}
+function playing(chapter){const s=stateTo(chapter);scene(s);assert.ok(C.enter(s));return s}
+function paired(chapter,id){const s=stateTo(chapter);N.begin(s);s.narrative.active.view='comparison';s.narrative.active.comparisonId=id;assert.ok(N.compare(s,id));return s}
+const bundle=Slots.migrate(null),employee={name:'介面測試員',number:'LG-07-01510',parts:{species:'human',gender:0,hair:2,eyes:0,brows:0,nose:0,mouth:0,face:0,accessory:0,outfit:0},employer:'臨港精神衛生中心',issued:'26.11.03'},manifest=[];
+function put(i,s,label){assert.ok(C.validate(s));Slots.put(bundle,i,s,{nickname:employee.name,employee:copy(employee),unlocked:copy(s.unlocked),history:[]});manifest.push({slot:i+1,label,chapter:s.chapter,phase:s.phase,narrativeView:s.narrative?.active?.view||null,terminalStage:s.finalNight?.stage||null})}
+put(0,playing(0),'日班／普通單據／標題繼續');put(1,playing(1),'夜班／普通單據');
+const dense=playing(0);C.patient(dense).rx=stock.slice(0,5).map(p=>({inn:p.inn||p.sku,key:p.sku,qty:1}));put(2,dense,'日班／五品項單據');
+const journal=stateTo(18);N.begin(journal);journal.narrative.active.view='journal';assert.ok(N.journal(journal).length>=7);put(3,journal,'主線中段／交接摘記');
+const topics=stateTo(27);scene(topics);F.init(topics);for(let i=0;i<3;i++)F.advance(topics);topics.phase='selfNight';assert.equal(topics.finalNight.doctor,'王文傑');assert.equal(topics.finalNight.stage,'topics');put(4,topics,'終夜／王文傑醫師／描述近況');
+const dispensing=copy(topics);F.chooseTopic(dispensing,'sleep');F.answer(dispensing,'falling');F.buildPrescription(dispensing,stock);F.dispense(dispensing);F.take(dispensing,dispensing.finalNight.rx[0].key,stock);put(5,dispensing,'終夜／封裝架與本人調配聯');
+put(6,paired(7,'copies'),'主線／窗口原聯與歸檔副本');put(7,paired(17,'field-mapping'),'主線／欄位原式並置');put(8,paired(16,'work-consent'),'主線／班表與回崗聯');
+const wang=playing(6),first=C.patient(wang);C.settle(wang,first,{action:first.issue?'refer':'dispense',reason:first.issue,tray:G.exact(first),checks:G.checks,elapsed:10000},T,stock);C.afterReceipt(wang);C.enter(wang);assert.ok(C.patient(wang).fox);put(9,wang,'王文傑患者檔案／六品項最密單據');
+put(10,G.make(20261026),'新開局／入職手冊');bundle.activeSlot=10;bundle.settings={options:JSON.stringify({locale:'zh-Hant',grain:false,integerScale:false,windowEffects:true,clinicFace:true}),audio:JSON.stringify({enabled:true,musicVolume:.2,rainVolume:0,effectVolume:.2,ambientVolume:0,eerieEnabled:true})};
+fs.mkdirSync(output,{recursive:true});fs.mkdirSync(path.join(__dirname,'desktop0151-temp'),{recursive:true});fs.writeFileSync(path.join(output,'save.json'),JSON.stringify(bundle));
+for(const locale of ['en','ja']){const local=copy(bundle);local.settings.options=JSON.stringify({...JSON.parse(local.settings.options),locale});fs.writeFileSync(path.join(output,'save-'+locale+'.json'),JSON.stringify(local))}
+fs.writeFileSync(path.join(output,'fixtures.json'),JSON.stringify({version:'0.15.1',source:root,activeSlot:1,notes:'Isolated QA only. save-en.json / save-ja.json are optional language banks; swap only while QA process is closed. No launch or compiler action is performed.',slots:manifest},null,2));
+console.log('Prepared10 isolated0.15.1 scenes and optional EN/JA banks at '+output);console.log(JSON.stringify(manifest,null,2));

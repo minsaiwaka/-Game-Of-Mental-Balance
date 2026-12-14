@@ -1,0 +1,30 @@
+[
+  [
+    "檔案姓名：陸遠；單據姓名：陸原",
+    {
+      "group": "extra",
+      "t": "File name: 陸遠; slip name: 陸原"
+    }
+  ],
+  [
+    "調配單姓名：陸原。請與檔案核對。",
+    {
+      "group": "note",
+      "t": "Slip name: 陸原. Check against the file."
+    }
+  ],
+  [
+    "檔案姓名：韓舟；單據姓名：韓洲",
+    {
+      "group": "extra",
+      "t": "File name: 韓舟; slip name: 韓洲"
+    }
+  ],
+  [
+    "調配單姓名：韓洲。請與檔案核對。",
+    {
+      "group": "note",
+      "t": "Slip name: 韓洲. Check against the file."
+    }
+  ]
+]

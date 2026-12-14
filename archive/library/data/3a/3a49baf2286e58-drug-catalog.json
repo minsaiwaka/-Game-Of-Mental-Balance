@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "n03af01",
+    "name": "卡馬西平",
+    "inn": "carbamazepine",
+    "category": "抗癲癇藥分類",
+    "atc": "N03AF01",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AF01&showdescription=no"
+  },
+  {
+    "id": "n03ag01",
+    "name": "丙戊酸",
+    "inn": "valproic acid",
+    "category": "抗癲癇藥分類",
+    "atc": "N03AG01",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AG01&showdescription=no"
+  },
+  {
+    "id": "n03ax09",
+    "name": "拉莫三嗪",
+    "inn": "lamotrigine",
+    "category": "抗癲癇藥分類",
+    "atc": "N03AX09",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AX09&showdescription=no"
+  },
+  {
+    "id": "n05ad01",
+    "name": "氟哌啶醇",
+    "inn": "haloperidol",
+    "category": "抗精神病藥",
+    "atc": "N05AD01",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD01&showdescription=no"
+  },
+  {
+    "id": "n05ae04",
+    "name": "齊拉西酮",
+    "inn": "ziprasidone",
+    "category": "抗精神病藥",
+    "atc": "N05AE04",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AE04&showdescription=no"
+  },
+  {
+    "id": "n05ah02",
+    "name": "氯氮平",
+    "inn": "clozapine",
+    "category": "抗精神病藥",
+    "atc": "N05AH02",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AH02&showdescription=no"
+  },
+  {
+    "id": "n05ah03",
+    "name": "奧氮平",
+    "inn": "olanzapine",
+    "category": "抗精神病藥",
+    "atc": "N05AH03",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AH03&showdescription=no"
+  },
+  {
+    "id": "n05ah04",
+    "name": "喹硫平",
+    "inn": "quetiapine",
+    "category": "抗精神病藥",
+    "atc": "N05AH04",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AH04&showdescription=no"
+  },
+  {
+    "id": "n05al05",
+    "name": "氨磺必利",
+    "inn": "amisulpride",
+    "category": "抗精神病藥",
+    "atc": "N05AL05",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AL05&showdescription=no"
+  },
+  {
+    "id": "n05an01",
+    "name": "鋰鹽",
+    "inn": "lithium",
+    "category": "鋰鹽",
+    "atc": "N05AN01",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AN01&showdescription=no"
+  },
+  {
+    "id": "n05ax08",
+    "name": "利培酮",
+    "inn": "risperidone",
+    "category": "抗精神病藥",
+    "atc": "N05AX08",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX08&showdescription=no"
+  },
+  {
+    "id": "n05ax12",
+    "name": "阿立哌唑",
+    "inn": "aripiprazole",
+    "category": "抗精神病藥",
+    "atc": "N05AX12",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX12&showdescription=no"
+  },
+  {
+    "id": "n05ax13",
+    "name": "帕利哌酮",
+    "inn": "paliperidone",
+    "category": "抗精神病藥",
+    "atc": "N05AX13",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX13&showdescription=no"
+  },
+  {
+    "id": "n05ba06",
+    "name": "勞拉西泮",
+    "inn": "lorazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA06",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA06&showdescription=no"
+  },
+  {
+    "id": "n05be01",
+    "name": "丁螺環酮",
+    "inn": "buspirone",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BE01",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BE01&showdescription=no"
+  },
+  {
+    "id": "n05cf02",
+    "name": "唑吡坦",
+    "inn": "zolpidem",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CF02",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CF02&showdescription=no"
+  },
+  {
+    "id": "n05cf04",
+    "name": "右佐匹克隆",
+    "inn": "eszopiclone",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CF04",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CF04&showdescription=no"
+  },
+  {
+    "id": "n06aa04",
+    "name": "氯米帕明",
+    "inn": "clomipramine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA04",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA04&showdescription=no"
+  },
+  {
+    "id": "n06aa09",
+    "name": "阿米替林",
+    "inn": "amitriptyline",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA09",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA09&showdescription=no"
+  },
+  {
+    "id": "n06ab03",
+    "name": "氟西汀",
+    "inn": "fluoxetine",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB03",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB03&showdescription=no"
+  },
+  {
+    "id": "n06ab04",
+    "name": "西酞普蘭",
+    "inn": "citalopram",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB04",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB04&showdescription=no"
+  },
+  {
+    "id": "n06ab05",
+    "name": "帕羅西汀",
+    "inn": "paroxetine",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB05",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB05&showdescription=no"
+  },
+  {
+    "id": "n06ab06",
+    "name": "舍曲林",
+    "inn": "sertraline",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB06",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB06&showdescription=no"
+  },
+  {
+    "id": "n06ab08",
+    "name": "氟伏沙明",
+    "inn": "fluvoxamine",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB08",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB08&showdescription=no"
+  },
+  {
+    "id": "n06ab10",
+    "name": "艾司西酞普蘭",
+    "inn": "escitalopram",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB10",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB10&showdescription=no"
+  },
+  {
+    "id": "n06ax05",
+    "name": "曲唑酮",
+    "inn": "trazodone",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX05",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX05&showdescription=no"
+  },
+  {
+    "id": "n06ax11",
+    "name": "米氮平",
+    "inn": "mirtazapine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX11",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX11&showdescription=no"
+  },
+  {
+    "id": "n06ax12",
+    "name": "安非他酮",
+    "inn": "bupropion",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX12",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX12&showdescription=no"
+  },
+  {
+    "id": "n06ax16",
+    "name": "文拉法辛",
+    "inn": "venlafaxine",
+    "category": "SNRI 抗抑鬱藥",
+    "atc": "N06AX16",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX16&showdescription=no"
+  },
+  {
+    "id": "n06ax21",
+    "name": "度洛西汀",
+    "inn": "duloxetine",
+    "category": "SNRI 抗抑鬱藥",
+    "atc": "N06AX21",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX21&showdescription=no"
+  },
+  {
+    "id": "n06ax22",
+    "name": "阿戈美拉汀",
+    "inn": "agomelatine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX22",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX22&showdescription=no"
+  },
+  {
+    "id": "n06ax26",
+    "name": "伏硫西汀",
+    "inn": "vortioxetine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX26",
+    "scope": "core",
+    "note": "本作基礎處方核對條目；僅展示成分與 ATC 分類，不提供個體用藥建議。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX26&showdescription=no"
+  },
+  {
+    "id": "n03ae01",
+    "name": "clonazepam",
+    "inn": "clonazepam",
+    "category": "抗癲癇藥分類",
+    "atc": "N03AE01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AE01&showdescription=no"
+  },
+  {
+    "id": "n03af02",
+    "name": "oxcarbazepine",
+    "inn": "oxcarbazepine",
+    "category": "抗癲癇藥分類",
+    "atc": "N03AF02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AF02&showdescription=no"
+  },
+  {
+    "id": "n03ag02",
+    "name": "valpromide",
+    "inn": "valpromide",
+    "category": "抗癲癇藥分類",
+    "atc": "N03AG02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AG02&showdescription=no"
+  },
+  {
+    "id": "n03ax11",
+    "name": "topiramate",
+    "inn": "topiramate",
+    "category": "抗癲癇藥分類",
+    "atc": "N03AX11",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N03AX11&showdescription=no"
+  },
+  {
+    "id": "n05aa01",
+    "name": "chlorpromazine",
+    "inn": "chlorpromazine",
+    "category": "抗精神病藥",
+    "atc": "N05AA01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AA01&showdescription=no"
+  },
+  {
+    "id": "n05aa02",
+    "name": "levomepromazine",
+    "inn": "levomepromazine",
+    "category": "抗精神病藥",
+    "atc": "N05AA02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AA02&showdescription=no"
+  },
+  {
+    "id": "n05aa03",
+    "name": "promazine",
+    "inn": "promazine",
+    "category": "抗精神病藥",
+    "atc": "N05AA03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AA03&showdescription=no"
+  },
+  {
+    "id": "n05aa04",
+    "name": "acepromazine",
+    "inn": "acepromazine",
+    "category": "抗精神病藥",
+    "atc": "N05AA04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AA04&showdescription=no"
+  },
+  {
+    "id": "n05aa05",
+    "name": "triflupromazine",
+    "inn": "triflupromazine",
+    "category": "抗精神病藥",
+    "atc": "N05AA05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AA05&showdescription=no"
+  },
+  {
+    "id": "n05aa06",
+    "name": "cyamemazine",
+    "inn": "cyamemazine",
+    "category": "抗精神病藥",
+    "atc": "N05AA06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AA06&showdescription=no"
+  },
+  {
+    "id": "n05aa07",
+    "name": "chlorproethazine",
+    "inn": "chlorproethazine",
+    "category": "抗精神病藥",
+    "atc": "N05AA07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AA07&showdescription=no"
+  },
+  {
+    "id": "n05ab01",
+    "name": "dixyrazine",
+    "inn": "dixyrazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB01&showdescription=no"
+  },
+  {
+    "id": "n05ab02",
+    "name": "fluphenazine",
+    "inn": "fluphenazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB02&showdescription=no"
+  },
+  {
+    "id": "n05ab03",
+    "name": "perphenazine",
+    "inn": "perphenazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB03&showdescription=no"
+  },
+  {
+    "id": "n05ab04",
+    "name": "prochlorperazine",
+    "inn": "prochlorperazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB04&showdescription=no"
+  },
+  {
+    "id": "n05ab05",
+    "name": "thiopropazate",
+    "inn": "thiopropazate",
+    "category": "抗精神病藥",
+    "atc": "N05AB05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB05&showdescription=no"
+  },
+  {
+    "id": "n05ab06",
+    "name": "trifluoperazine",
+    "inn": "trifluoperazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB06&showdescription=no"
+  },
+  {
+    "id": "n05ab07",
+    "name": "acetophenazine",
+    "inn": "acetophenazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB07&showdescription=no"
+  },
+  {
+    "id": "n05ab08",
+    "name": "thioproperazine",
+    "inn": "thioproperazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB08&showdescription=no"
+  },
+  {
+    "id": "n05ab09",
+    "name": "butaperazine",
+    "inn": "butaperazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB09&showdescription=no"
+  },
+  {
+    "id": "n05ab10",
+    "name": "perazine",
+    "inn": "perazine",
+    "category": "抗精神病藥",
+    "atc": "N05AB10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AB10&showdescription=no"
+  },
+  {
+    "id": "n05ac01",
+    "name": "periciazine",
+    "inn": "periciazine",
+    "category": "抗精神病藥",
+    "atc": "N05AC01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AC01&showdescription=no"
+  },
+  {
+    "id": "n05ac02",
+    "name": "thioridazine",
+    "inn": "thioridazine",
+    "category": "抗精神病藥",
+    "atc": "N05AC02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AC02&showdescription=no"
+  },
+  {
+    "id": "n05ac03",
+    "name": "mesoridazine",
+    "inn": "mesoridazine",
+    "category": "抗精神病藥",
+    "atc": "N05AC03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AC03&showdescription=no"
+  },
+  {
+    "id": "n05ac04",
+    "name": "pipotiazine",
+    "inn": "pipotiazine",
+    "category": "抗精神病藥",
+    "atc": "N05AC04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AC04&showdescription=no"
+  },
+  {
+    "id": "n05ad02",
+    "name": "trifluperidol",
+    "inn": "trifluperidol",
+    "category": "抗精神病藥",
+    "atc": "N05AD02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD02&showdescription=no"
+  },
+  {
+    "id": "n05ad03",
+    "name": "melperone",
+    "inn": "melperone",
+    "category": "抗精神病藥",
+    "atc": "N05AD03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD03&showdescription=no"
+  },
+  {
+    "id": "n05ad04",
+    "name": "moperone",
+    "inn": "moperone",
+    "category": "抗精神病藥",
+    "atc": "N05AD04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD04&showdescription=no"
+  },
+  {
+    "id": "n05ad05",
+    "name": "pipamperone",
+    "inn": "pipamperone",
+    "category": "抗精神病藥",
+    "atc": "N05AD05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD05&showdescription=no"
+  },
+  {
+    "id": "n05ad06",
+    "name": "bromperidol",
+    "inn": "bromperidol",
+    "category": "抗精神病藥",
+    "atc": "N05AD06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD06&showdescription=no"
+  },
+  {
+    "id": "n05ad07",
+    "name": "benperidol",
+    "inn": "benperidol",
+    "category": "抗精神病藥",
+    "atc": "N05AD07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD07&showdescription=no"
+  },
+  {
+    "id": "n05ad08",
+    "name": "droperidol",
+    "inn": "droperidol",
+    "category": "抗精神病藥",
+    "atc": "N05AD08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD08&showdescription=no"
+  },
+  {
+    "id": "n05ad09",
+    "name": "fluanisone",
+    "inn": "fluanisone",
+    "category": "抗精神病藥",
+    "atc": "N05AD09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD09&showdescription=no"
+  },
+  {
+    "id": "n05ad10",
+    "name": "lumateperone",
+    "inn": "lumateperone",
+    "category": "抗精神病藥",
+    "atc": "N05AD10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AD10&showdescription=no"
+  },
+  {
+    "id": "n05ae01",
+    "name": "oxypertine",
+    "inn": "oxypertine",
+    "category": "抗精神病藥",
+    "atc": "N05AE01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AE01&showdescription=no"
+  },
+  {
+    "id": "n05ae02",
+    "name": "molindone",
+    "inn": "molindone",
+    "category": "抗精神病藥",
+    "atc": "N05AE02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AE02&showdescription=no"
+  },
+  {
+    "id": "n05ae03",
+    "name": "sertindole",
+    "inn": "sertindole",
+    "category": "抗精神病藥",
+    "atc": "N05AE03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AE03&showdescription=no"
+  },
+  {
+    "id": "n05ae05",
+    "name": "lurasidone",
+    "inn": "lurasidone",
+    "category": "抗精神病藥",
+    "atc": "N05AE05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AE05&showdescription=no"
+  },
+  {
+    "id": "n05af01",
+    "name": "flupentixol",
+    "inn": "flupentixol",
+    "category": "抗精神病藥",
+    "atc": "N05AF01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AF01&showdescription=no"
+  },
+  {
+    "id": "n05af02",
+    "name": "clopenthixol",
+    "inn": "clopenthixol",
+    "category": "抗精神病藥",
+    "atc": "N05AF02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AF02&showdescription=no"
+  },
+  {
+    "id": "n05af03",
+    "name": "chlorprothixene",
+    "inn": "chlorprothixene",
+    "category": "抗精神病藥",
+    "atc": "N05AF03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AF03&showdescription=no"
+  },
+  {
+    "id": "n05af04",
+    "name": "tiotixene",
+    "inn": "tiotixene",
+    "category": "抗精神病藥",
+    "atc": "N05AF04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AF04&showdescription=no"
+  },
+  {
+    "id": "n05af05",
+    "name": "zuclopenthixol",
+    "inn": "zuclopenthixol",
+    "category": "抗精神病藥",
+    "atc": "N05AF05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AF05&showdescription=no"
+  },
+  {
+    "id": "n05ag01",
+    "name": "fluspirilene",
+    "inn": "fluspirilene",
+    "category": "抗精神病藥",
+    "atc": "N05AG01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AG01&showdescription=no"
+  },
+  {
+    "id": "n05ag02",
+    "name": "pimozide",
+    "inn": "pimozide",
+    "category": "抗精神病藥",
+    "atc": "N05AG02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AG02&showdescription=no"
+  },
+  {
+    "id": "n05ag03",
+    "name": "penfluridol",
+    "inn": "penfluridol",
+    "category": "抗精神病藥",
+    "atc": "N05AG03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AG03&showdescription=no"
+  },
+  {
+    "id": "n05ah01",
+    "name": "loxapine",
+    "inn": "loxapine",
+    "category": "抗精神病藥",
+    "atc": "N05AH01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AH01&showdescription=no"
+  },
+  {
+    "id": "n05ah05",
+    "name": "asenapine",
+    "inn": "asenapine",
+    "category": "抗精神病藥",
+    "atc": "N05AH05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AH05&showdescription=no"
+  },
+  {
+    "id": "n05ah06",
+    "name": "clotiapine",
+    "inn": "clotiapine",
+    "category": "抗精神病藥",
+    "atc": "N05AH06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AH06&showdescription=no"
+  },
+  {
+    "id": "n05al01",
+    "name": "sulpiride",
+    "inn": "sulpiride",
+    "category": "抗精神病藥",
+    "atc": "N05AL01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AL01&showdescription=no"
+  },
+  {
+    "id": "n05al02",
+    "name": "sultopride",
+    "inn": "sultopride",
+    "category": "抗精神病藥",
+    "atc": "N05AL02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AL02&showdescription=no"
+  },
+  {
+    "id": "n05al03",
+    "name": "tiapride",
+    "inn": "tiapride",
+    "category": "抗精神病藥",
+    "atc": "N05AL03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AL03&showdescription=no"
+  },
+  {
+    "id": "n05al04",
+    "name": "remoxipride",
+    "inn": "remoxipride",
+    "category": "抗精神病藥",
+    "atc": "N05AL04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AL04&showdescription=no"
+  },
+  {
+    "id": "n05al06",
+    "name": "veralipride",
+    "inn": "veralipride",
+    "category": "抗精神病藥",
+    "atc": "N05AL06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AL06&showdescription=no"
+  },
+  {
+    "id": "n05al07",
+    "name": "levosulpiride",
+    "inn": "levosulpiride",
+    "category": "抗精神病藥",
+    "atc": "N05AL07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AL07&showdescription=no"
+  },
+  {
+    "id": "n05ax07",
+    "name": "prothipendyl",
+    "inn": "prothipendyl",
+    "category": "抗精神病藥",
+    "atc": "N05AX07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX07&showdescription=no"
+  },
+  {
+    "id": "n05ax10",
+    "name": "mosapramine",
+    "inn": "mosapramine",
+    "category": "抗精神病藥",
+    "atc": "N05AX10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX10&showdescription=no"
+  },
+  {
+    "id": "n05ax11",
+    "name": "zotepine",
+    "inn": "zotepine",
+    "category": "抗精神病藥",
+    "atc": "N05AX11",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX11&showdescription=no"
+  },
+  {
+    "id": "n05ax14",
+    "name": "iloperidone",
+    "inn": "iloperidone",
+    "category": "抗精神病藥",
+    "atc": "N05AX14",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX14&showdescription=no"
+  },
+  {
+    "id": "n05ax15",
+    "name": "cariprazine",
+    "inn": "cariprazine",
+    "category": "抗精神病藥",
+    "atc": "N05AX15",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX15&showdescription=no"
+  },
+  {
+    "id": "n05ax16",
+    "name": "brexpiprazole",
+    "inn": "brexpiprazole",
+    "category": "抗精神病藥",
+    "atc": "N05AX16",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX16&showdescription=no"
+  },
+  {
+    "id": "n05ax17",
+    "name": "pimavanserin",
+    "inn": "pimavanserin",
+    "category": "抗精神病藥",
+    "atc": "N05AX17",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05AX17&showdescription=no"
+  },
+  {
+    "id": "n05ba01",
+    "name": "diazepam",
+    "inn": "diazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA01&showdescription=no"
+  },
+  {
+    "id": "n05ba02",
+    "name": "chlordiazepoxide",
+    "inn": "chlordiazepoxide",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA02&showdescription=no"
+  },
+  {
+    "id": "n05ba03",
+    "name": "medazepam",
+    "inn": "medazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA03&showdescription=no"
+  },
+  {
+    "id": "n05ba04",
+    "name": "oxazepam",
+    "inn": "oxazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA04&showdescription=no"
+  },
+  {
+    "id": "n05ba05",
+    "name": "potassium clorazepate",
+    "inn": "potassium clorazepate",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA05&showdescription=no"
+  },
+  {
+    "id": "n05ba07",
+    "name": "adinazolam",
+    "inn": "adinazolam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA07&showdescription=no"
+  },
+  {
+    "id": "n05ba08",
+    "name": "bromazepam",
+    "inn": "bromazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA08&showdescription=no"
+  },
+  {
+    "id": "n05ba09",
+    "name": "clobazam",
+    "inn": "clobazam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA09&showdescription=no"
+  },
+  {
+    "id": "n05ba10",
+    "name": "ketazolam",
+    "inn": "ketazolam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA10&showdescription=no"
+  },
+  {
+    "id": "n05ba11",
+    "name": "prazepam",
+    "inn": "prazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA11",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA11&showdescription=no"
+  },
+  {
+    "id": "n05ba12",
+    "name": "alprazolam",
+    "inn": "alprazolam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA12",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA12&showdescription=no"
+  },
+  {
+    "id": "n05ba13",
+    "name": "halazepam",
+    "inn": "halazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA13",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA13&showdescription=no"
+  },
+  {
+    "id": "n05ba14",
+    "name": "pinazepam",
+    "inn": "pinazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA14",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA14&showdescription=no"
+  },
+  {
+    "id": "n05ba15",
+    "name": "camazepam",
+    "inn": "camazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA15",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA15&showdescription=no"
+  },
+  {
+    "id": "n05ba16",
+    "name": "nordazepam",
+    "inn": "nordazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA16",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA16&showdescription=no"
+  },
+  {
+    "id": "n05ba17",
+    "name": "fludiazepam",
+    "inn": "fludiazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA17",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA17&showdescription=no"
+  },
+  {
+    "id": "n05ba18",
+    "name": "ethyl loflazepate",
+    "inn": "ethyl loflazepate",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA18",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA18&showdescription=no"
+  },
+  {
+    "id": "n05ba19",
+    "name": "etizolam",
+    "inn": "etizolam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA19",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA19&showdescription=no"
+  },
+  {
+    "id": "n05ba21",
+    "name": "clotiazepam",
+    "inn": "clotiazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA21",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA21&showdescription=no"
+  },
+  {
+    "id": "n05ba22",
+    "name": "cloxazolam",
+    "inn": "cloxazolam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA22",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA22&showdescription=no"
+  },
+  {
+    "id": "n05ba23",
+    "name": "tofisopam",
+    "inn": "tofisopam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA23",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA23&showdescription=no"
+  },
+  {
+    "id": "n05ba24",
+    "name": "bentazepam",
+    "inn": "bentazepam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA24",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA24&showdescription=no"
+  },
+  {
+    "id": "n05ba25",
+    "name": "mexazolam",
+    "inn": "mexazolam",
+    "category": "苯二氮?類抗焦慮藥",
+    "atc": "N05BA25",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA25&showdescription=no"
+  },
+  {
+    "id": "n05bb01",
+    "name": "hydroxyzine",
+    "inn": "hydroxyzine",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BB01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BB01&showdescription=no"
+  },
+  {
+    "id": "n05bb02",
+    "name": "captodiame",
+    "inn": "captodiame",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BB02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BB02&showdescription=no"
+  },
+  {
+    "id": "n05bc01",
+    "name": "meprobamate",
+    "inn": "meprobamate",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BC01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BC01&showdescription=no"
+  },
+  {
+    "id": "n05bc03",
+    "name": "emylcamate",
+    "inn": "emylcamate",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BC03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BC03&showdescription=no"
+  },
+  {
+    "id": "n05bc04",
+    "name": "mebutamate",
+    "inn": "mebutamate",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BC04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BC04&showdescription=no"
+  },
+  {
+    "id": "n05bd01",
+    "name": "benzoctamine",
+    "inn": "benzoctamine",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BD01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BD01&showdescription=no"
+  },
+  {
+    "id": "n05bx01",
+    "name": "mephenoxalone",
+    "inn": "mephenoxalone",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BX01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BX01&showdescription=no"
+  },
+  {
+    "id": "n05bx02",
+    "name": "gedocarnil",
+    "inn": "gedocarnil",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BX02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BX02&showdescription=no"
+  },
+  {
+    "id": "n05bx03",
+    "name": "etifoxine",
+    "inn": "etifoxine",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BX03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BX03&showdescription=no"
+  },
+  {
+    "id": "n05bx04",
+    "name": "fabomotizole",
+    "inn": "fabomotizole",
+    "category": "其他抗焦慮藥",
+    "atc": "N05BX04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BX04&showdescription=no"
+  },
+  {
+    "id": "n05ca01",
+    "name": "pentobarbital",
+    "inn": "pentobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA01&showdescription=no"
+  },
+  {
+    "id": "n05ca02",
+    "name": "amobarbital",
+    "inn": "amobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA02&showdescription=no"
+  },
+  {
+    "id": "n05ca03",
+    "name": "butobarbital",
+    "inn": "butobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA03&showdescription=no"
+  },
+  {
+    "id": "n05ca04",
+    "name": "barbital",
+    "inn": "barbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA04&showdescription=no"
+  },
+  {
+    "id": "n05ca05",
+    "name": "aprobarbital",
+    "inn": "aprobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA05&showdescription=no"
+  },
+  {
+    "id": "n05ca06",
+    "name": "secobarbital",
+    "inn": "secobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA06&showdescription=no"
+  },
+  {
+    "id": "n05ca07",
+    "name": "talbutal",
+    "inn": "talbutal",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA07&showdescription=no"
+  },
+  {
+    "id": "n05ca08",
+    "name": "vinylbital",
+    "inn": "vinylbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA08&showdescription=no"
+  },
+  {
+    "id": "n05ca09",
+    "name": "vinbarbital",
+    "inn": "vinbarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA09&showdescription=no"
+  },
+  {
+    "id": "n05ca10",
+    "name": "cyclobarbital",
+    "inn": "cyclobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA10&showdescription=no"
+  },
+  {
+    "id": "n05ca11",
+    "name": "heptabarbital",
+    "inn": "heptabarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA11",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA11&showdescription=no"
+  },
+  {
+    "id": "n05ca12",
+    "name": "reposal",
+    "inn": "reposal",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA12",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA12&showdescription=no"
+  },
+  {
+    "id": "n05ca15",
+    "name": "methohexital",
+    "inn": "methohexital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA15",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA15&showdescription=no"
+  },
+  {
+    "id": "n05ca16",
+    "name": "hexobarbital",
+    "inn": "hexobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA16",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA16&showdescription=no"
+  },
+  {
+    "id": "n05ca19",
+    "name": "thiopental",
+    "inn": "thiopental",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA19",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA19&showdescription=no"
+  },
+  {
+    "id": "n05ca20",
+    "name": "etallobarbital",
+    "inn": "etallobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA20",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA20&showdescription=no"
+  },
+  {
+    "id": "n05ca21",
+    "name": "allobarbital",
+    "inn": "allobarbital",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA21",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA21&showdescription=no"
+  },
+  {
+    "id": "n05ca22",
+    "name": "proxibarbal",
+    "inn": "proxibarbal",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CA22",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA22&showdescription=no"
+  },
+  {
+    "id": "n05cd01",
+    "name": "flurazepam",
+    "inn": "flurazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD01&showdescription=no"
+  },
+  {
+    "id": "n05cd02",
+    "name": "nitrazepam",
+    "inn": "nitrazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD02&showdescription=no"
+  },
+  {
+    "id": "n05cd03",
+    "name": "flunitrazepam",
+    "inn": "flunitrazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD03&showdescription=no"
+  },
+  {
+    "id": "n05cd04",
+    "name": "estazolam",
+    "inn": "estazolam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD04&showdescription=no"
+  },
+  {
+    "id": "n05cd05",
+    "name": "triazolam",
+    "inn": "triazolam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD05&showdescription=no"
+  },
+  {
+    "id": "n05cd06",
+    "name": "lormetazepam",
+    "inn": "lormetazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD06&showdescription=no"
+  },
+  {
+    "id": "n05cd07",
+    "name": "temazepam",
+    "inn": "temazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD07&showdescription=no"
+  },
+  {
+    "id": "n05cd08",
+    "name": "midazolam",
+    "inn": "midazolam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD08&showdescription=no"
+  },
+  {
+    "id": "n05cd09",
+    "name": "brotizolam",
+    "inn": "brotizolam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD09&showdescription=no"
+  },
+  {
+    "id": "n05cd10",
+    "name": "quazepam",
+    "inn": "quazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD10&showdescription=no"
+  },
+  {
+    "id": "n05cd11",
+    "name": "loprazolam",
+    "inn": "loprazolam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD11",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD11&showdescription=no"
+  },
+  {
+    "id": "n05cd12",
+    "name": "doxefazepam",
+    "inn": "doxefazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD12",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD12&showdescription=no"
+  },
+  {
+    "id": "n05cd13",
+    "name": "cinolazepam",
+    "inn": "cinolazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD13",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD13&showdescription=no"
+  },
+  {
+    "id": "n05cd14",
+    "name": "remimazolam",
+    "inn": "remimazolam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD14",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD14&showdescription=no"
+  },
+  {
+    "id": "n05cd15",
+    "name": "nimetazepam",
+    "inn": "nimetazepam",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD15",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD15&showdescription=no"
+  },
+  {
+    "id": "n05cd16",
+    "name": "dimdazenil",
+    "inn": "dimdazenil",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CD16",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CD16&showdescription=no"
+  },
+  {
+    "id": "n05cf01",
+    "name": "zopiclone",
+    "inn": "zopiclone",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CF01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CF01&showdescription=no"
+  },
+  {
+    "id": "n05cf03",
+    "name": "zaleplon",
+    "inn": "zaleplon",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CF03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CF03&showdescription=no"
+  },
+  {
+    "id": "n05ch01",
+    "name": "melatonin",
+    "inn": "melatonin",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CH01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CH01&showdescription=no"
+  },
+  {
+    "id": "n05ch02",
+    "name": "ramelteon",
+    "inn": "ramelteon",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CH02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CH02&showdescription=no"
+  },
+  {
+    "id": "n05ch03",
+    "name": "tasimelteon",
+    "inn": "tasimelteon",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CH03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CH03&showdescription=no"
+  },
+  {
+    "id": "n05cj01",
+    "name": "suvorexant",
+    "inn": "suvorexant",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CJ01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CJ01&showdescription=no"
+  },
+  {
+    "id": "n05cj02",
+    "name": "lemborexant",
+    "inn": "lemborexant",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CJ02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CJ02&showdescription=no"
+  },
+  {
+    "id": "n05cj03",
+    "name": "daridorexant",
+    "inn": "daridorexant",
+    "category": "催眠與鎮靜藥",
+    "atc": "N05CJ03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CJ03&showdescription=no"
+  },
+  {
+    "id": "n06aa01",
+    "name": "desipramine",
+    "inn": "desipramine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA01&showdescription=no"
+  },
+  {
+    "id": "n06aa02",
+    "name": "imipramine",
+    "inn": "imipramine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA02&showdescription=no"
+  },
+  {
+    "id": "n06aa03",
+    "name": "imipramine oxide",
+    "inn": "imipramine oxide",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA03&showdescription=no"
+  },
+  {
+    "id": "n06aa05",
+    "name": "opipramol",
+    "inn": "opipramol",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA05&showdescription=no"
+  },
+  {
+    "id": "n06aa06",
+    "name": "trimipramine",
+    "inn": "trimipramine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA06&showdescription=no"
+  },
+  {
+    "id": "n06aa07",
+    "name": "lofepramine",
+    "inn": "lofepramine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA07&showdescription=no"
+  },
+  {
+    "id": "n06aa08",
+    "name": "dibenzepin",
+    "inn": "dibenzepin",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA08&showdescription=no"
+  },
+  {
+    "id": "n06aa10",
+    "name": "nortriptyline",
+    "inn": "nortriptyline",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA10&showdescription=no"
+  },
+  {
+    "id": "n06aa11",
+    "name": "protriptyline",
+    "inn": "protriptyline",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA11",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA11&showdescription=no"
+  },
+  {
+    "id": "n06aa12",
+    "name": "doxepin",
+    "inn": "doxepin",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA12",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA12&showdescription=no"
+  },
+  {
+    "id": "n06aa13",
+    "name": "iprindole",
+    "inn": "iprindole",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA13",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA13&showdescription=no"
+  },
+  {
+    "id": "n06aa14",
+    "name": "melitracen",
+    "inn": "melitracen",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA14",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA14&showdescription=no"
+  },
+  {
+    "id": "n06aa15",
+    "name": "butriptyline",
+    "inn": "butriptyline",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA15",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA15&showdescription=no"
+  },
+  {
+    "id": "n06aa16",
+    "name": "dosulepin",
+    "inn": "dosulepin",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA16",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA16&showdescription=no"
+  },
+  {
+    "id": "n06aa17",
+    "name": "amoxapine",
+    "inn": "amoxapine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA17",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA17&showdescription=no"
+  },
+  {
+    "id": "n06aa18",
+    "name": "dimetacrine",
+    "inn": "dimetacrine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA18",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA18&showdescription=no"
+  },
+  {
+    "id": "n06aa19",
+    "name": "amineptine",
+    "inn": "amineptine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA19",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA19&showdescription=no"
+  },
+  {
+    "id": "n06aa21",
+    "name": "maprotiline",
+    "inn": "maprotiline",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA21",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA21&showdescription=no"
+  },
+  {
+    "id": "n06aa23",
+    "name": "quinupramine",
+    "inn": "quinupramine",
+    "category": "非選擇性單胺再攝取抑製劑",
+    "atc": "N06AA23",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA23&showdescription=no"
+  },
+  {
+    "id": "n06ab02",
+    "name": "zimeldine",
+    "inn": "zimeldine",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB02&showdescription=no"
+  },
+  {
+    "id": "n06ab07",
+    "name": "alaproclate",
+    "inn": "alaproclate",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB07&showdescription=no"
+  },
+  {
+    "id": "n06ab09",
+    "name": "etoperidone",
+    "inn": "etoperidone",
+    "category": "SSRI 抗抑鬱藥",
+    "atc": "N06AB09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AB09&showdescription=no"
+  },
+  {
+    "id": "n06af01",
+    "name": "isocarboxazid",
+    "inn": "isocarboxazid",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AF01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AF01&showdescription=no"
+  },
+  {
+    "id": "n06af02",
+    "name": "nialamide",
+    "inn": "nialamide",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AF02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AF02&showdescription=no"
+  },
+  {
+    "id": "n06af03",
+    "name": "phenelzine",
+    "inn": "phenelzine",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AF03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AF03&showdescription=no"
+  },
+  {
+    "id": "n06af04",
+    "name": "tranylcypromine",
+    "inn": "tranylcypromine",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AF04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AF04&showdescription=no"
+  },
+  {
+    "id": "n06af05",
+    "name": "iproniazide",
+    "inn": "iproniazide",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AF05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AF05&showdescription=no"
+  },
+  {
+    "id": "n06af06",
+    "name": "iproclozide",
+    "inn": "iproclozide",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AF06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AF06&showdescription=no"
+  },
+  {
+    "id": "n06ag02",
+    "name": "moclobemide",
+    "inn": "moclobemide",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AG02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AG02&showdescription=no"
+  },
+  {
+    "id": "n06ag03",
+    "name": "toloxatone",
+    "inn": "toloxatone",
+    "category": "單胺氧化酶抑製劑",
+    "atc": "N06AG03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AG03&showdescription=no"
+  },
+  {
+    "id": "n06ax01",
+    "name": "oxitriptan",
+    "inn": "oxitriptan",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX01&showdescription=no"
+  },
+  {
+    "id": "n06ax02",
+    "name": "tryptophan",
+    "inn": "tryptophan",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX02&showdescription=no"
+  },
+  {
+    "id": "n06ax03",
+    "name": "mianserin",
+    "inn": "mianserin",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX03&showdescription=no"
+  },
+  {
+    "id": "n06ax04",
+    "name": "nomifensine",
+    "inn": "nomifensine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX04&showdescription=no"
+  },
+  {
+    "id": "n06ax06",
+    "name": "nefazodone",
+    "inn": "nefazodone",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX06&showdescription=no"
+  },
+  {
+    "id": "n06ax07",
+    "name": "minaprine",
+    "inn": "minaprine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX07&showdescription=no"
+  },
+  {
+    "id": "n06ax08",
+    "name": "bifemelane",
+    "inn": "bifemelane",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX08&showdescription=no"
+  },
+  {
+    "id": "n06ax09",
+    "name": "viloxazine",
+    "inn": "viloxazine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX09&showdescription=no"
+  },
+  {
+    "id": "n06ax10",
+    "name": "oxaflozane",
+    "inn": "oxaflozane",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX10&showdescription=no"
+  },
+  {
+    "id": "n06ax13",
+    "name": "medifoxamine",
+    "inn": "medifoxamine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX13",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX13&showdescription=no"
+  },
+  {
+    "id": "n06ax14",
+    "name": "tianeptine",
+    "inn": "tianeptine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX14",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX14&showdescription=no"
+  },
+  {
+    "id": "n06ax15",
+    "name": "pivagabine",
+    "inn": "pivagabine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX15",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX15&showdescription=no"
+  },
+  {
+    "id": "n06ax17",
+    "name": "milnacipran",
+    "inn": "milnacipran",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX17",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX17&showdescription=no"
+  },
+  {
+    "id": "n06ax18",
+    "name": "reboxetine",
+    "inn": "reboxetine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX18",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX18&showdescription=no"
+  },
+  {
+    "id": "n06ax19",
+    "name": "gepirone",
+    "inn": "gepirone",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX19",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX19&showdescription=no"
+  },
+  {
+    "id": "n06ax23",
+    "name": "desvenlafaxine",
+    "inn": "desvenlafaxine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX23",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX23&showdescription=no"
+  },
+  {
+    "id": "n06ax24",
+    "name": "vilazodone",
+    "inn": "vilazodone",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX24",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX24&showdescription=no"
+  },
+  {
+    "id": "n06ax27",
+    "name": "esketamine",
+    "inn": "esketamine",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX27",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX27&showdescription=no"
+  },
+  {
+    "id": "n06ax28",
+    "name": "levomilnacipran",
+    "inn": "levomilnacipran",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX28",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX28&showdescription=no"
+  },
+  {
+    "id": "n06ax29",
+    "name": "brexanolone",
+    "inn": "brexanolone",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX29",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX29&showdescription=no"
+  },
+  {
+    "id": "n06ax31",
+    "name": "zuranolone",
+    "inn": "zuranolone",
+    "category": "其他抗抑鬱藥",
+    "atc": "N06AX31",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AX31&showdescription=no"
+  },
+  {
+    "id": "n06ba01",
+    "name": "amfetamine",
+    "inn": "amfetamine",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA01&showdescription=no"
+  },
+  {
+    "id": "n06ba02",
+    "name": "dexamfetamine",
+    "inn": "dexamfetamine",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA02&showdescription=no"
+  },
+  {
+    "id": "n06ba03",
+    "name": "metamfetamine",
+    "inn": "metamfetamine",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA03&showdescription=no"
+  },
+  {
+    "id": "n06ba04",
+    "name": "methylphenidate",
+    "inn": "methylphenidate",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA04&showdescription=no"
+  },
+  {
+    "id": "n06ba05",
+    "name": "pemoline",
+    "inn": "pemoline",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA05&showdescription=no"
+  },
+  {
+    "id": "n06ba06",
+    "name": "fencamfamin",
+    "inn": "fencamfamin",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA06&showdescription=no"
+  },
+  {
+    "id": "n06ba07",
+    "name": "modafinil",
+    "inn": "modafinil",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA07&showdescription=no"
+  },
+  {
+    "id": "n06ba08",
+    "name": "fenozolone",
+    "inn": "fenozolone",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA08",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA08&showdescription=no"
+  },
+  {
+    "id": "n06ba09",
+    "name": "atomoxetine",
+    "inn": "atomoxetine",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA09",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA09&showdescription=no"
+  },
+  {
+    "id": "n06ba10",
+    "name": "fenetylline",
+    "inn": "fenetylline",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA10",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA10&showdescription=no"
+  },
+  {
+    "id": "n06ba11",
+    "name": "dexmethylphenidate",
+    "inn": "dexmethylphenidate",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA11",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA11&showdescription=no"
+  },
+  {
+    "id": "n06ba12",
+    "name": "lisdexamfetamine",
+    "inn": "lisdexamfetamine",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA12",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA12&showdescription=no"
+  },
+  {
+    "id": "n06ba13",
+    "name": "armodafinil",
+    "inn": "armodafinil",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA13",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA13&showdescription=no"
+  },
+  {
+    "id": "n06ba14",
+    "name": "solriamfetol",
+    "inn": "solriamfetol",
+    "category": "中樞擬交感藥及相關分類",
+    "atc": "N06BA14",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BA14&showdescription=no"
+  },
+  {
+    "id": "n06da01",
+    "name": "tacrine",
+    "inn": "tacrine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DA01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DA01&showdescription=no"
+  },
+  {
+    "id": "n06da02",
+    "name": "donepezil",
+    "inn": "donepezil",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DA02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DA02&showdescription=no"
+  },
+  {
+    "id": "n06da03",
+    "name": "rivastigmine",
+    "inn": "rivastigmine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DA03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DA03&showdescription=no"
+  },
+  {
+    "id": "n06da04",
+    "name": "galantamine",
+    "inn": "galantamine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DA04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DA04&showdescription=no"
+  },
+  {
+    "id": "n06da05",
+    "name": "ipidacrine",
+    "inn": "ipidacrine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DA05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DA05&showdescription=no"
+  },
+  {
+    "id": "n06da06",
+    "name": "benzgalantamine",
+    "inn": "benzgalantamine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DA06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DA06&showdescription=no"
+  },
+  {
+    "id": "n06dx01",
+    "name": "memantine",
+    "inn": "memantine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DX01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DX01&showdescription=no"
+  },
+  {
+    "id": "n06dx03",
+    "name": "aducanumab",
+    "inn": "aducanumab",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DX03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DX03&showdescription=no"
+  },
+  {
+    "id": "n06dx04",
+    "name": "lecanemab",
+    "inn": "lecanemab",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DX04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DX04&showdescription=no"
+  },
+  {
+    "id": "n06dx05",
+    "name": "donanemab",
+    "inn": "donanemab",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DX05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DX05&showdescription=no"
+  },
+  {
+    "id": "n06dx06",
+    "name": "blarcamesine",
+    "inn": "blarcamesine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DX06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DX06&showdescription=no"
+  },
+  {
+    "id": "n06dx07",
+    "name": "hydromethylthionine",
+    "inn": "hydromethylthionine",
+    "category": "抗癡呆藥分類",
+    "atc": "N06DX07",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N06DX07&showdescription=no"
+  },
+  {
+    "id": "n07ba01",
+    "name": "nicotine",
+    "inn": "nicotine",
+    "category": "尼古丁依賴治療藥分類",
+    "atc": "N07BA01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BA01&showdescription=no"
+  },
+  {
+    "id": "n07ba03",
+    "name": "varenicline",
+    "inn": "varenicline",
+    "category": "尼古丁依賴治療藥分類",
+    "atc": "N07BA03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BA03&showdescription=no"
+  },
+  {
+    "id": "n07ba04",
+    "name": "cytisinicline",
+    "inn": "cytisinicline",
+    "category": "尼古丁依賴治療藥分類",
+    "atc": "N07BA04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BA04&showdescription=no"
+  },
+  {
+    "id": "n07bb01",
+    "name": "disulfiram",
+    "inn": "disulfiram",
+    "category": "酒精依賴治療藥分類",
+    "atc": "N07BB01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BB01&showdescription=no"
+  },
+  {
+    "id": "n07bb02",
+    "name": "calcium carbimide",
+    "inn": "calcium carbimide",
+    "category": "酒精依賴治療藥分類",
+    "atc": "N07BB02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BB02&showdescription=no"
+  },
+  {
+    "id": "n07bb03",
+    "name": "acamprosate",
+    "inn": "acamprosate",
+    "category": "酒精依賴治療藥分類",
+    "atc": "N07BB03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BB03&showdescription=no"
+  },
+  {
+    "id": "n07bb04",
+    "name": "naltrexone",
+    "inn": "naltrexone",
+    "category": "酒精依賴治療藥分類",
+    "atc": "N07BB04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BB04&showdescription=no"
+  },
+  {
+    "id": "n07bb05",
+    "name": "nalmefene",
+    "inn": "nalmefene",
+    "category": "酒精依賴治療藥分類",
+    "atc": "N07BB05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BB05&showdescription=no"
+  },
+  {
+    "id": "n07bb06",
+    "name": "ondelopran",
+    "inn": "ondelopran",
+    "category": "酒精依賴治療藥分類",
+    "atc": "N07BB06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BB06&showdescription=no"
+  },
+  {
+    "id": "n07bc01",
+    "name": "buprenorphine",
+    "inn": "buprenorphine",
+    "category": "阿片依賴治療藥分類",
+    "atc": "N07BC01",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BC01&showdescription=no"
+  },
+  {
+    "id": "n07bc02",
+    "name": "methadone",
+    "inn": "methadone",
+    "category": "阿片依賴治療藥分類",
+    "atc": "N07BC02",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BC02&showdescription=no"
+  },
+  {
+    "id": "n07bc03",
+    "name": "levacetylmethadol",
+    "inn": "levacetylmethadol",
+    "category": "阿片依賴治療藥分類",
+    "atc": "N07BC03",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BC03&showdescription=no"
+  },
+  {
+    "id": "n07bc04",
+    "name": "lofexidine",
+    "inn": "lofexidine",
+    "category": "阿片依賴治療藥分類",
+    "atc": "N07BC04",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BC04&showdescription=no"
+  },
+  {
+    "id": "n07bc05",
+    "name": "levomethadone",
+    "inn": "levomethadone",
+    "category": "阿片依賴治療藥分類",
+    "atc": "N07BC05",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BC05&showdescription=no"
+  },
+  {
+    "id": "n07bc06",
+    "name": "diamorphine",
+    "inn": "diamorphine",
+    "category": "阿片依賴治療藥分類",
+    "atc": "N07BC06",
+    "scope": "archive",
+    "note": "國際分類資料，非本院可配藥；歷史或上市狀態需屬地核對。",
+    "source": "https://atcddd.fhi.no/atc_ddd_index/?code=N07BC06&showdescription=no"
+  }
+]

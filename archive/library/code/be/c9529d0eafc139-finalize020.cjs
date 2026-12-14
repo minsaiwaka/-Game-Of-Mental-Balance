@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+const task=path.resolve(__dirname,'..'),root=path.join(task,'outputs/精神配平師-0.20.0');
+const edit=(name,fn)=>{const p=path.join(root,name);fs.writeFileSync(p,fn(fs.readFileSync(p,'utf8')))};
+const note=fs.readFileSync(path.join(root,'UPDATE-0.20.0.md'),'utf8');
+for(const f of ['package.json','build-desktop.cjs','verify-desktop.cjs','desktop/PortableLauncher.cs','dist/menu.js','dist/index.html'])edit(f,s=>s.replaceAll('0.19.0','0.20.0'));
+edit('dist/ending-screen.js',s=>s.replace("root.addEventListener?.('nextartready',()=>{const canvas=$('#ending-canvas');if(canvas&&latestScene&&!$('#ending-screen').hidden)PixelArt.ending(canvas,latestScene.id,latestScene.seed)});","function repaint(){const canvas=$('#ending-canvas');if(canvas&&latestScene&&!$('#ending-screen').hidden)PixelArt.ending(canvas,latestScene.id,latestScene.seed)}\n root.addEventListener?.('nextartready',repaint);\n root.addEventListener?.('depthready',repaint);"));
+edit('docs/RELEASE-NOTES.md',()=>note);
+const script=fs.readFileSync(path.join(__dirname,'build0190.cjs'),'utf8').replaceAll('0.19.0','0.20.0').replaceAll('0190','0200').replace(/features:\[[^\]]*\]/,"features:['complete millennial visual overhaul','physical wall clock and live analog hands','all 67 color packages','six new ending environments','low-poly characters and story corridor']");
+fs.writeFileSync(path.join(__dirname,'build0200.cjs'),script);
