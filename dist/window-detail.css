@@ -1,0 +1,50 @@
+/* Keep the established 16:9 desk; reserve clean space around glass signage. */
+#stage .window-frame{border-width:4px;outline-offset:-2px}
+#stage .window-frame:after{display:none}
+#stage .scene-id{left:25px;top:23px;padding:6px 9px;line-height:1.2;border:1px solid #fff}
+#stage .scene-id strong{font-size:38px;line-height:1.2}
+#stage .scene-clock{right:28px;top:13px;width:89px;height:89px;z-index:3}
+#stage .scene-light-label{left:28%;top:14px;max-width:250px;padding:8px 22px;font-size:18px;line-height:1.4;letter-spacing:2px}
+#stage .scene-light-label span{font-size:11px;letter-spacing:1px}
+#stage .glass-sticker{left:29px;top:auto;bottom:56px;padding:5px 9px;max-width:215px;font-size:13px;line-height:1.5;border:1px solid #fff;letter-spacing:1px}
+#stage .glass-sticker small{font-size:10px;letter-spacing:0}
+#stage .window-sill{height:28px;min-height:28px;font-size:12px;border-top:1px solid #fff}
+#stage #game.night-duty .scene-light-label{border-style:double}
+#stage #game.night-duty .scene-id{border-style:dotted}
+#modal .story-paper-comparisons{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+#modal .story-compare-link{border:3px double currentColor;font-size:17px;line-height:1.6;padding:8px 15px}
+#modal .story-comparison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:20px}
+#modal .story-comparison-paper{min-width:0;min-height:380px;padding:24px 22px;display:flex;flex-direction:column}
+#modal .story-comparison-paper h2{font-size:23px;margin:15px 0 20px;line-height:1.5}
+#modal .story-comparison-paper>small{font-size:14px;min-height:44px}
+#modal .story-comparison-paper p{font-size:18px;line-height:1.8;overflow-wrap:anywhere;margin:14px 0}
+#modal .story-comparison-paper .story-document-fields{font-size:17px;margin:6px 0 14px}
+#modal .story-comparison-paper .story-document-fields>div{grid-template-columns:95px minmax(0,1fr);gap:12px;padding:10px 0;min-height:54px;align-items:start}
+#modal .story-comparison-paper .story-document-fields>div:last-child{border:3px double #000;padding:10px 8px;font-size:19px;min-height:80px}
+#modal .story-comparison-paper .story-stamps{margin-top:auto;padding-top:22px;justify-content:flex-end;min-height:110px}
+#modal .story-comparison-paper .story-stamps canvas{width:132px;height:88px}
+#modal .story-comparison-paper .story-stamps{flex-wrap:wrap;gap:10px}
+#modal .story-comparison-sheet{height:668px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:0}
+#modal .story-comparison-sheet .story-heading{font-size:23px;padding-bottom:10px;margin-bottom:16px}
+#modal .story-comparison-sheet .story-comparison{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+#modal .story-comparison-sheet .story-comparison-paper{min-height:0;padding:16px 18px}
+#modal .story-comparison-sheet .story-comparison-paper>small{min-height:0;font-size:14px;line-height:1.65}
+#modal .story-comparison-sheet .story-comparison-paper h2{font-size:21px;margin:10px 0 14px;line-height:1.5}
+#modal .story-comparison-sheet .story-document-fields{font-size:16px;margin:4px 0 8px;line-height:1.6}
+#modal .story-comparison-sheet .story-document-fields>div{min-height:38px;padding:6px 0}
+#modal .story-comparison-sheet .story-document-fields>div:last-child{font-size:18px;min-height:54px;padding:7px 8px}
+#modal .story-comparison-sheet .story-comparison-paper p{font-size:17px;line-height:1.65;margin:9px 0}
+#modal .story-comparison-sheet .story-stamps{min-height:78px;padding-top:6px}
+#modal .story-comparison-sheet .story-stamps canvas{width:108px;height:72px}
+#modal .story-comparison-sheet .story-actions{margin-top:14px;min-height:44px}
+
+/* Full-size native checkbox labels; the gaps belong to the checklist, not the zoom target. */
+#stage #checklist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:14px 0 6px;font-size:18px;line-height:1.4;cursor:default}
+#stage #checklist label{box-sizing:border-box;display:grid;grid-template-columns:28px minmax(0,1fr);align-items:center;gap:10px;min-width:0;min-height:64px;padding:10px 12px;border:2px solid #000;background:#fff;color:#000;cursor:pointer;touch-action:manipulation;user-select:none;overflow-wrap:anywhere}
+#stage #checklist input{appearance:none;box-sizing:border-box;display:grid;place-items:center;width:28px;height:28px;margin:0;border:2px solid currentColor;border-radius:0;background:transparent;color:inherit;cursor:pointer}
+#stage #checklist input:checked:after{content:"";box-sizing:border-box;width:16px;height:9px;border-left:3px solid currentColor;border-bottom:3px solid currentColor;transform:translateY(-2px) rotate(-45deg)}
+#stage #checklist label:has(input:checked){background:#000;color:#fff}
+#stage #checklist label:hover{outline:1px dashed currentColor;outline-offset:-6px}
+#stage #checklist label:has(input:focus-visible){outline:3px double #000;outline-offset:3px}
+#stage #checklist input:focus-visible{outline:none}
+html[lang=en] #stage #checklist{font-size:16px}

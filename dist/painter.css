@@ -1,0 +1,124 @@
+/* Employee registration printed as a black-and-white staff form. */
+#modal:has(#employee-form),#modal:has(#employee-issue) {
+ width: 1100px;
+ max-height: 930px;
+ color: #fff;
+ background: #000;
+ border: 2px solid #fff;
+ outline: 0;
+ box-shadow: 4px 4px #000,6px 6px #fff;
+}
+#modal:is(:has(#employee-form),:has(#employee-issue))::backdrop {background: #000b}
+#modal:is(:has(#employee-form),:has(#employee-issue)) .modal-header {
+ color: #fff;
+ background: #000;
+ border-bottom: 1px solid #fff;
+ box-shadow: none;
+}
+#modal:is(:has(#employee-form),:has(#employee-issue)) :is(.modal-title,.welcome-copy,.modal-header button) {color: #fff}
+#modal:is(:has(#employee-form),:has(#employee-issue)) #dialog-timer {display: none}
+#modal:is(:has(#employee-form),:has(#employee-issue)) #modal-content {padding: 24px 34px 30px}
+#modal:is(:has(#employee-form),:has(#employee-issue)) .modal-title {margin: 0 0 22px;font-size: 32px}
+#modal #employee-form .employee-editor {
+ display: grid;
+ grid-template-columns: 308px minmax(0,1fr);
+ gap: 35px;
+ margin: 0;
+ background: none;
+}
+#modal #employee-form .identity-preview {
+ min-width: 0;
+ align-self: start;
+ padding: 0;
+ border: 0;
+ background: none;
+}
+#modal #employee-form .identity-proof {
+ padding: 16px 21px 19px;
+ background: #fff;
+ color: #000;
+ border: 3px double #000;
+ text-align: left;
+}
+#modal #employee-form .identity-proof span {
+ display: block;
+ padding-bottom: 8px;
+ border-bottom: 1px solid #000;
+ font-size: 17px;
+ line-height: 1.4;
+}
+#modal #identity-canvas {
+ display: block;
+ width: 100%;
+ height: auto;
+ aspect-ratio: 4 / 5;
+ image-rendering: pixelated;
+}
+#modal #employee-form .identity-proof strong {
+ display: block;
+ min-height: 36px;
+ padding-top: 9px;
+ border-top: 1px solid #000;
+ font-size: 20px;
+ overflow-wrap: anywhere;
+}
+#modal #employee-form .identity-camera {
+ display: grid;
+ grid-template-columns: 1fr 1.7fr 1fr;
+ gap: 5px;
+ margin-top: 8px;
+}
+#modal #employee-form .identity-fields {min-width: 0;color: #fff}
+#modal #employee-form .nickname-input {
+ margin-top: 4px;
+ min-height: 42px;
+ background: #000;
+ color: #fff;
+ border: 1px solid #fff;
+}
+#modal #employee-form .nickname-meta {margin: 4px 0 9px;color: #fff}
+#modal #employee-form #nickname-error {color: #fff}
+#modal #employee-form #nickname-error:empty {display: none}
+#modal #employee-form :is(.identity-sex,.identity-species) {
+ min-height: 38px;
+ padding-block: 6px;
+ border-color: #fff;
+}
+#modal #employee-form .identity-sex input {accent-color: #fff}
+#modal #employee-form .identity-components {gap: 6px;padding: 10px 0 0}
+#modal #employee-form .identity-components > div {
+ grid-template-columns: minmax(82px,1fr) 37px minmax(0,2.8fr) 37px;
+ min-height: 34px;
+ gap: 6px;
+}
+#modal #employee-form .identity-components output {
+ display: grid;
+ min-height: 33px;
+ padding: 3px 6px;
+ place-items: center;
+ color: #fff;
+ background: #000;
+ border: 1px solid #fff;
+ text-align: center;
+}
+#modal:is(:has(#employee-form),:has(#employee-issue)) :where(#employee-form button,#employee-form select,.modal-header button,#employee-issue,#employee-edit) {
+ color: #fff;
+ background: #000;
+ border: 1px solid #fff;
+ box-shadow: none;
+}
+#modal #employee-form :is(button,select) {min-height: 33px;padding: 4px 8px}
+#modal #employee-form .breed-grid button {min-height: 47px}
+#modal #employee-form button:is([aria-pressed=true],:hover,[type=submit]),
+#modal:is(:has(#employee-form),:has(#employee-issue)) .modal-actions .primary {
+ color: #000;
+ background: #fff;
+}
+#modal:is(:has(#employee-form),:has(#employee-issue)) :is(button,input,select):focus-visible {
+ outline: 2px dashed #fff;
+ outline-offset: 3px;
+}
+#modal #employee-form .modal-actions {margin: 14px 0 0}
+#modal #employee-form .modal-actions button {min-height: 39px;padding-inline: 13px}
+#modal:has(#employee-issue) .employee-badge {background: #fff;border-color: #000;color: #000}
+#modal:has(#employee-issue) .badge-band {background: #000;color: #fff}

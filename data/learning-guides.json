@@ -1,0 +1,13 @@
+{
+  "ssri": {"usage":"選擇性血清素再攝取抑製劑是常見抗抑鬱藥，也可用於部分焦慮相關障礙。","caution":"改善通常需要時間；同類藥也不能只看名稱相似就互換。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "snri": {"usage":"血清素與正腎上腺素再攝取抑製劑，屬常見抗抑鬱藥大類。","caution":"不是服後立即見效的急救藥。留意不適，依既定安排回診。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "tca": {"usage":"三環類抗抑鬱藥是較早發展的一類藥；具體用途依品種與醫囑而異。","caution":"較早的藥也可能有合適的使用情境，不能靠新舊判斷好壞。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "maoi": {"usage":"單胺氧化酶抑製劑屬抗抑鬱藥的一類，各產品有特定使用條件。","caution":"核對同用藥品及說明書中的飲食注意事項，不能自行組合。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "benzo": {"usage":"苯二氮平類中有用於短期緩解焦慮的藥物；各品種用途並不完全相同。","caution":"長期使用可能出現耐受或依賴，不能自行增加用量或突然調整。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "sleep": {"usage":"這類教學包裝用於認識失眠相關藥物，請核對具體藥名與醫囑。","caution":"包裝上每片含量與患者每次服用量是兩件事，不能直接畫等號。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "antipsychotic": {"usage":"抗精神病藥可用於精神病性症狀，部分也用於雙相障礙等情況。","caution":"症狀改善和身體反應都需要持續觀察，不能只憑一次回信判定康復。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "stabilizer": {"usage":"鋰鹽與部分抗癲癇藥可用於情緒穩定；具體適用情況因藥而異。","caution":"部分品種需要血液或身體指標監測，附件與複診安排也是核對內容。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "buspirone": {"usage":"丁螺環酮是用於焦慮相關問題的一種藥物，與苯二氮平類不同。","caution":"通常需要一段時間才顯現效果，不能把它當作隨時立即起效的藥。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "other": {"usage":"同一抗抑鬱藥大類中也有不同作用方式；方案要結合個體情況。","caution":"有不適應與醫療團隊溝通，不把遊戲中的七天回訪當作現實療效期限。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"},
+  "tcm": {"usage":"中成藥有各自的配方、製劑形式與裝量，請核對具體品名和說明書。","caution":"中藥也需告知醫療團隊；瓶、支、粒的裝量不代表每次服用量。","source":"https://www.nimh.nih.gov/health/topics/mental-health-medications"}
+}

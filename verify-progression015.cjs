@@ -1,0 +1,21 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),G=require('./test-support/game.cjs'),N=require('./dist/npc.js');
+const {C,B,T,stock}=G;
+for(let seed=0;seed<64;seed++){
+ const s=G.make(seed);assert.equal(s.patients[2].doctor,'Sigmund Freud');
+ let previous=new Set(N.DOCTORS);
+ for(const[chapter,count]of [[0,9],[6,6],[12,4],[18,3],[22,2],[25,1]]){const pool=N.signaturePool(chapter);assert.equal(pool.length,count);assert.ok(pool.every(n=>previous.has(n)));assert.ok(!pool.includes('王文傑'));previous=new Set(pool)}
+ for(let i=0;i<162;i++)assert.ok(N.signaturePool(Math.floor(i/6)).includes(s.patients[i].doctor));
+ assert.equal(s.patients[150].doctor,'Jane');assert.equal(s.patients[161].doctor,'Jane');assert.deepEqual(N.signaturePool(27),['王文傑']);
+ s.chapter=20;s.cursor=2;s.phase='playing';const at=20*6+2;s.patients[at].doctor='Sigmund Freud';const before=G.copy(s.patients.slice(0,at+1)),records=JSON.stringify(s.records);delete s.signatureVersion;C.upgrade(s,stock);assert.deepEqual(s.patients.slice(0,at+1),before);assert.equal(JSON.stringify(s.records),records);for(let i=at+1;i<162;i++)assert.ok(N.signaturePool(Math.floor(i/6)).includes(s.patients[i].doctor));
+}
+const base={seed:7,stats:{h:85,m:85,p:0},records:[]},r={patientId:'P0001',snapshot:{h:85,m:85,p:0},communication:1,action:'dispense',assessment:{safe:true,severity:0,kind:'exact'},outcome:null};
+const sample=C.resolve(base,r,T);assert.equal(sample.weights.good,.53);assert.equal(sample.weights.bad,.02);assert.ok(Math.abs(Object.values(sample.weights).reduce((a,b)=>a+b)-1)<1e-12);
+const restored={...r,outcome:{kind:'stable',storyId:'already-settled',weights:{good:.86,bad:.02,stable:.12}}};assert.deepEqual(C.resolve(base,restored,T),restored.outcome,'Settled historical replies are not rerolled');
+const counts=[],optimistic=[];for(let seed=0;seed<4096;seed++){let n=0;for(let i=1;i<=162;i++){const u=C.followupRoll(seed,'P'+String(i).padStart(4,'0'),'outcome');if(u>=.02&&u<.55)n++}counts.push(n);optimistic.push({seed,helped:n})}
+const upperRate=counts.filter(n=>n>=100).length/counts.length;assert.ok(upperRate>0&&upperRate<.03,'Even the optimistic100-positive benchmark must remain rare but possible');
+const ordinary=[];for(let seed=0;seed<128;seed++){const s=G.finish(G.run27(seed,{live:false}));assert.equal(s.records.length,162);assert.equal(s.records.filter(r=>r.outcome).length,162);assert.ok(['spring','night'].includes(s.ending),'Excellent work must not require the rare100 roll');assert.equal(Boolean(s.unlocked.help100),s.metrics.helped>=100);ordinary.push({seed,helped:s.metrics.helped,ending:s.ending})}
+const top=optimistic.sort((a,b)=>b.helped-a.helped).slice(0,16);let rare=null;for(const q of top){const s=G.finish(G.run27(q.seed,{live:false}));if(s.metrics.helped>=100){rare={seed:q.seed,helped:s.metrics.helped,ending:s.ending};assert.ok(s.unlocked.help100);break}}assert.ok(rare,'There must be a fully playable seed that reaches the rare achievement');
+const a=G.make(14);a.metrics.helped=99;C.achievements(a);assert.ok(!a.unlocked.help100);a.metrics.helped=100;C.achievements(a);assert.ok(a.unlocked.help100);
+const report={model:'fictional_balance_v0.15',signatureStages:N.SIGNATURE_STAGES.map(([chapter,count])=>({chapter:chapter+1,count,pool:N.signaturePool(chapter)})),optimisticBenchmark:{seeds:4096,orders:162,perOrderGoodWeight:.53,mean:counts.reduce((a,b)=>a+b)/counts.length,atLeast100Rate:upperRate},actualExcellentRuns:{seeds:ordinary.length,mean:ordinary.reduce((a,b)=>a+b.helped,0)/ordinary.length,minimum:Math.min(...ordinary.map(r=>r.helped)),maximum:Math.max(...ordinary.map(r=>r.helped)),atLeast100:ordinary.filter(r=>r.helped>=100).length,spring:ordinary.filter(r=>r.ending==='spring').length},rarePlayableCase:rare};
+fs.mkdirSync(path.join(__dirname,'work'),{recursive:true});fs.writeFileSync(path.join(__dirname,'work/progression-calibration.json'),JSON.stringify(report,null,2));console.log('PASS progressive signatures, settled-history migration, rare100 calibration and128 complete excellent campaigns: '+JSON.stringify(report));

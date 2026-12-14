@@ -1,0 +1,28 @@
+{
+  "reference": "mental_balance_art_batch_v1.zip",
+  "frames": {
+    "sima-front": "02_sima_zihao/sima_counter_front.png",
+    "sima-left": "02_sima_zihao/sima_counter_left25.png",
+    "sima-right": "02_sima_zihao/sima_counter_right25.png",
+    "sima-blink": "02_sima_zihao/sima_counter_blink.png",
+    "wang-front": "03_wang_wenjie/wang_face_base.png",
+    "wang-cheek": "03_wang_wenjie/wang_face_var_cheek.png",
+    "wang-eyes": "03_wang_wenjie/wang_face_var_eyelid.png",
+    "wang-mouth": "03_wang_wenjie/wang_face_var_mouth.png",
+    "wang-blink": "03_wang_wenjie/wang_face_front_closed.png",
+    "caregiver-front": "04_patients/pat_f45_face_front_open.png",
+    "worker-front": "04_patients/pat_m50_face_front_open.png",
+    "cat-front": "05_cat/cat_front.png",
+    "dog-front": "06_dog/dog_front.png",
+    "caregiver-blink": "04_patients/pat_f45_face_front_closed.png",
+    "worker-blink": "04_patients/pat_m50_face_front_closed.png",
+    "cat-blink": "05_cat/cat_eyes_closed.png",
+    "cat-left": "05_cat/cat_left.png",
+    "dog-blink": "06_dog/dog_eyes_closed.png",
+    "dog-left": "06_dog/dog_left.png"
+  },
+  "editor": {
+    "mode": "built-in imagegen",
+    "prompt": "Use case: stylized-concept. Original assets for Mental Balance, a restrained hospital mystery set in 2000. Strong chiaroscuro suggested by drybrush hand-painted panels, muted slate blue shadows and subtle warm ochre, rust-red, parchment and antique green fluorescent areas. Painterly and materially tactile, no direct imitation of another game's assets, no words and no interface legends. Edges geometric, broad angular 2.5D surfaces, matter-of-fact institutional feel. Make an exportable square 2 by 2 atlas of FOUR flattened surface material swatches, exactly four squares, edge to edge no gap, high quality production imagery. TOP LEFT: very light old ivory hospital paper, brightest empty center with almost invisible sparse fibers, a little worn on the edges. TOP RIGHT: a muted deep graphite teal powder coated metal panel, restrained worn oil strokes, suitable for dark backgrounds on buttons. BOTTOM LEFT: dark muted green-black glass with a faint directional drybrush glare and rubbed corners, mostly uniform dark center. BOTTOM RIGHT: a mid-light warm gray institutional painted desk laminate with broad faint streaks and soft cool bounced light. Keep every swatch abstract and subtle with large uniform areas: no hardware, no props, no type, no symbols, zero decorative frames. Nonrepeating brushed texture, no contrasting patterns and no exaggerated grunge."
+  }
+}

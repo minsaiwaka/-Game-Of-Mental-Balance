@@ -1,0 +1,302 @@
+[
+  {
+    "id": "n03ae01",
+    "inn": "clonazepam",
+    "name": "氯硝西泮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n03af01",
+    "inn": "carbamazepine",
+    "name": "卡馬西平",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n03ag01",
+    "inn": "valproic acid",
+    "name": "丙戊酸軟膠囊",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n03ax09",
+    "inn": "lamotrigine",
+    "name": "拉莫三嗪",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ad01",
+    "inn": "haloperidol",
+    "name": "氟哌啶醇",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ae04",
+    "inn": "ziprasidone",
+    "name": "齊拉西酮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ae05",
+    "inn": "lurasidone",
+    "name": "鹽酸魯拉西酮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ah02",
+    "inn": "clozapine",
+    "name": "氯氮平",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ah03",
+    "inn": "olanzapine",
+    "name": "奧氮平",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ah04",
+    "inn": "quetiapine",
+    "name": "喹硫平",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05al05",
+    "inn": "amisulpride",
+    "name": "氨磺必利",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05an01",
+    "inn": "lithium",
+    "name": "碳酸鋰",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ax08",
+    "inn": "risperidone",
+    "name": "利培酮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ax12",
+    "inn": "aripiprazole",
+    "name": "阿立哌唑",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ax13",
+    "inn": "paliperidone",
+    "name": "帕利哌酮緩釋片",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ax16",
+    "inn": "brexpiprazole",
+    "name": "布瑞哌唑",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ba01",
+    "inn": "diazepam",
+    "name": "地西泮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ba04",
+    "inn": "oxazepam",
+    "name": "奧沙西泮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ba06",
+    "inn": "lorazepam",
+    "name": "勞拉西泮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05ba12",
+    "inn": "alprazolam",
+    "name": "阿普唑侖",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05bb01",
+    "inn": "hydroxyzine",
+    "name": "鹽酸羥嗪",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05be01",
+    "inn": "buspirone",
+    "name": "鹽酸丁螺環酮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05cd07",
+    "inn": "temazepam",
+    "name": "替馬西泮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05cf02",
+    "inn": "zolpidem",
+    "name": "酒石酸唑吡坦",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n05cf04",
+    "inn": "eszopiclone",
+    "name": "右佐匹克隆",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06aa02",
+    "inn": "imipramine",
+    "name": "鹽酸丙米嗪",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06aa04",
+    "inn": "clomipramine",
+    "name": "鹽酸氯米帕明",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06aa09",
+    "inn": "amitriptyline",
+    "name": "鹽酸阿米替林",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06aa10",
+    "inn": "nortriptyline",
+    "name": "去甲替林",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06aa12",
+    "inn": "doxepin",
+    "name": "多塞平",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ab03",
+    "inn": "fluoxetine",
+    "name": "氟西汀",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ab04",
+    "inn": "citalopram",
+    "name": "西酞普蘭",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ab05",
+    "inn": "paroxetine",
+    "name": "帕羅西汀",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ab06",
+    "inn": "sertraline",
+    "name": "舍曲林",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ab08",
+    "inn": "fluvoxamine",
+    "name": "馬來酸氟伏沙明",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ab10",
+    "inn": "escitalopram",
+    "name": "艾司西酞普蘭",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06af03",
+    "inn": "phenelzine",
+    "name": "苯乙肼",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06af04",
+    "inn": "tranylcypromine",
+    "name": "反苯環丙胺",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax05",
+    "inn": "trazodone",
+    "name": "鹽酸曲唑酮",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax11",
+    "inn": "mirtazapine",
+    "name": "米氮平",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax12",
+    "inn": "bupropion",
+    "name": "鹽酸安非他酮緩釋片",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax16",
+    "inn": "venlafaxine",
+    "name": "文拉法辛緩釋膠囊",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax21",
+    "inn": "duloxetine",
+    "name": "度洛西汀腸溶膠囊",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax22",
+    "inn": "agomelatine",
+    "name": "阿戈美拉汀",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax23",
+    "inn": "desvenlafaxine",
+    "name": "去甲文拉法辛緩釋片",
+    "kind": "ingredient"
+  },
+  {
+    "id": "n06ax26",
+    "inn": "vortioxetine",
+    "name": "伏硫西汀",
+    "kind": "ingredient"
+  },
+  {
+    "id": "tcm-anshen-bunao",
+    "inn": null,
+    "name": "安神補腦液",
+    "kind": "traditional_product"
+  },
+  {
+    "id": "tcm-wuling",
+    "inn": null,
+    "name": "烏靈膠囊",
+    "kind": "traditional_product"
+  },
+  {
+    "id": "tcm-shugan-jieyu",
+    "inn": null,
+    "name": "舒肝解鬱膠囊",
+    "kind": "traditional_product"
+  },
+  {
+    "id": "tcm-tianmeng",
+    "inn": null,
+    "name": "甜夢口服液",
+    "kind": "traditional_product"
+  }
+]

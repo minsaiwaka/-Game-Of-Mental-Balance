@@ -1,0 +1,42 @@
+#stage #ending-screen{position:absolute;inset:0;width:1920px;height:1080px;background:#000;color:#fff;border:3px double #fff;display:flex;flex-direction:column;padding:0 44px}
+#stage .ending-page-header{height:90px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;gap:30px;border-bottom:1px solid #fff;font-size:18px;letter-spacing:2px}
+#stage .ending-page-header b{font-weight:400;font-size:15px;letter-spacing:1px}
+#stage .ending-page-header>span:last-child{font-size:15px;letter-spacing:1px}
+#stage .ending-page-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;align-items:center;padding:42px 0}
+#stage .ending-page-scene{margin:0;min-width:0}
+#stage .ending-picture{border:3px double #fff;padding:12px;background:#000}
+#stage .ending-picture canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:#000}
+#stage .ending-page-scene figcaption{display:flex;justify-content:space-between;gap:20px;padding:18px 4px;font-size:14px;letter-spacing:3px}
+#stage .ending-page-story{min-width:0;align-self:center}
+#stage .ending-page-kicker{font-size:17px;letter-spacing:6px;margin:0 0 25px}
+#stage .ending-page-story .ending-title{font-size:67px;line-height:1.5;letter-spacing:10px;font-weight:400;margin:0 0 16px;overflow-wrap:anywhere;outline:none}
+#stage .ending-page-subtitle{font-size:20px;line-height:1.8;border-bottom:3px double #fff;padding:0 0 22px;margin:0 0 25px;overflow-wrap:anywhere}
+#stage .ending-narrative p{font-size:23px;line-height:1.95;margin:22px 0;overflow-wrap:anywhere}
+#stage .ending-page-footer{height:104px;flex-shrink:0;display:flex;justify-content:flex-end;align-items:center;gap:22px;border-top:1px solid #fff}
+#stage .ending-page-footer button{border:2px solid #fff;padding:13px 30px;font-size:21px;line-height:1.5;background:#000;color:#fff;min-width:190px}
+#stage .ending-page-footer button:hover,#stage .ending-page-footer .end-primary{background:#fff;color:#000}
+#stage .ending-page-footer .end-primary:hover{background:#000;color:#fff}
+#stage .ending-statistics{flex:1;min-height:0;padding:40px 24px}
+#stage .ending-stats-title{margin:0 0 42px}
+#stage .ending-stats-title>span{font-size:16px;letter-spacing:5px}
+#stage .ending-stats-title h1{font-size:43px;letter-spacing:5px;line-height:1.5;margin:14px 0;font-weight:400;outline:none}
+#stage .ending-stats-body{display:grid;grid-template-columns:620px minmax(0,1fr);gap:70px;align-items:center;margin-top:40px}
+#stage .ending-employee{min-width:0}
+#stage #ending-screen .employee-badge{border:4px double #000;outline:2px solid #fff;background:#fff;color:#000;margin:0}
+#stage #ending-screen .badge-band{background:#000;color:#fff;padding:18px 22px;text-align:center;font-size:23px;letter-spacing:3px}
+#stage #ending-screen .badge-person{display:flex;align-items:center;gap:30px;padding:32px}
+#stage #ending-screen .badge-person canvas{width:160px;height:200px;image-rendering:pixelated;border:1px solid #000;flex-shrink:0}
+#stage #ending-screen .badge-person>div{flex:1;min-width:0;overflow-wrap:anywhere}
+#stage #ending-screen .badge-person h3{font-size:36px;line-height:1.5;font-weight:400;margin:14px 0}
+#stage #ending-screen .badge-person small{font-size:18px}
+#stage #ending-screen .badge-person p{font-size:22px;line-height:1.7}
+#stage #ending-screen .badge-person span{display:block;border-top:1px solid #000;margin-top:22px;padding-top:16px;font-size:22px;letter-spacing:6px}
+#stage .ending-employee>p{font-size:15px;letter-spacing:2px;text-align:right;margin:22px 0}
+#stage .ending-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#stage .ending-metrics>section{border:1px solid #fff;min-height:177px;padding:26px 20px;display:flex;flex-direction:column;justify-content:center;gap:15px;min-width:0}
+#stage .ending-metrics strong{font-size:49px;line-height:1.3;font-weight:400;overflow-wrap:anywhere}
+#stage .ending-metrics span{font-size:18px;line-height:1.6;overflow-wrap:anywhere}
+#stage .ending-counts{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px 25px;font-size:17px;line-height:1.8;padding-top:26px}
+
+#stage .ending-metrics.with-self>section{min-height:138px;padding:18px 20px;gap:9px}
+#stage .ending-metrics.with-self strong{font-size:40px}

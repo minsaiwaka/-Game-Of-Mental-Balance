@@ -1,0 +1,17 @@
+{
+  "version": "0.15.1",
+  "generator": "built-in image_gen",
+  "recorded": "2026-10-26",
+  "assets": [
+    {
+      "name": "dossier.png",
+      "source": "exec-0cc21cb8-91a1-455f-baa1-0509d5adfead.png",
+      "prompt": "Generate a NEW game asset from scratch: a SINGLE landscape institutional medical dossier document backing, front-on orthographic, aspect ratio 1.6:1. Monochrome retro pixel art with clearly visible stepped pixels, equivalent of 360x225 pixels scaled up, restrained sparse dithering at edges, unpolished low resolution game sprite, not photorealistic or smooth vector. One thin BLACK cardboard folder underneath ONE WHITE record sheet. Distinctive minimal design: a short narrow black cloth spine only along the LEFT edge and a small WHITE rectangular filing tab at top left; no metal clipboard clip, no rings, no additional sheets. The white sheet fills 90% of the canvas and its entire writing area is blank solid white. The four edges must be simple and thin with only 2 or 3 tiny pixel chips, a single thin black perimeter. No text, no forms, no lines, no decorative internal rectangles, no duplicate frames, no pasted copies, no stack, no overlapping paper shadows. Strong, cold hospital utilitarian aesthetics. Place all art details within the outer 4% perimeter. This is a text-safe UI underlay for live patient names, portraits and clinical text."
+    },
+    {
+      "name": "dispensing-paper.png",
+      "source": "exec-642b46af-4bd3-498d-a75a-f881a7e09cac.png",
+      "prompt": "Create a NEW single game UI bitmap backing from scratch for a hospital dispensing order, landscape ratio 1.6:1. ONE flat white tear-off form only, with a narrow row of small square tear perforations across the TOP edge and a tiny black folded corner at upper RIGHT. Distinguish it from a dark patient file: this is loose prescription stationery, no binder spine or metal clipboard. The white paper occupies almost the entire canvas, bounded by a SINGLE very thin black pixel outline. No offset sheet behind it, no shadow duplicates, no layered frame, no stack, no other panels. Pure black and white retro PIXEL ART, clear low-resolution stepped contours equivalent to360x225, a few coarse worn pixel clusters strictly on the outer3percent. Not smooth vector, not photorealistic, not high frequency noisy stippling. Interior must be completely blank clean white for live text, amounts, patient name, doctor signature and checkboxes. No text, no writing, no rules, no internal form fields or rectangles. Slightly worn, cold institutional utility with restrained personality; asset intended as one nonrepeating background behind a readable medical game interface."
+    }
+  ]
+}

@@ -1,0 +1,6174 @@
+[
+  {
+    "id": "n03ae01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "氯硝西泮",
+        "fontSize": 14,
+        "lines": [
+          "氯硝西泮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.5 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "0.5 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          87,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03af01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "卡馬西平",
+        "fontSize": 14,
+        "lines": [
+          "卡馬西平"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CARBAMAZEPINE",
+        "fontSize": 10,
+        "lines": [
+          "CARBAMAZEPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "200 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "200 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          88,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ag01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "丙戊酸軟膠囊",
+        "fontSize": 14,
+        "lines": [
+          "丙戊酸軟膠囊"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VALPROIC ACID",
+        "fontSize": 10,
+        "lines": [
+          "VALPROIC ACID"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          118,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "250 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "250 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          102,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N03AG01",
+        "fontSize": 9,
+        "lines": [
+          "N03AG01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ax09",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "拉莫三嗪",
+        "fontSize": 14,
+        "lines": [
+          "拉莫三嗪"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LAMOTRIGINE",
+        "fontSize": 10,
+        "lines": [
+          "LAMOTRIGINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N03AX09",
+        "fontSize": 9,
+        "lines": [
+          "N03AX09"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ad01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "氟哌啶醇",
+        "fontSize": 14,
+        "lines": [
+          "氟哌啶醇"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "HALOPERIDOL",
+        "fontSize": 10,
+        "lines": [
+          "HALOPERIDOL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          108,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AD01",
+        "fontSize": 9,
+        "lines": [
+          "N05AD01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ae04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "齊拉西酮",
+        "fontSize": 14,
+        "lines": [
+          "齊拉西酮"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ZIPRASIDONE",
+        "fontSize": 10,
+        "lines": [
+          "ZIPRASIDONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AE04",
+        "fontSize": 9,
+        "lines": [
+          "N05AE04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ae05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸魯拉西酮",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸魯拉西酮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LURASIDONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "LURASIDONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          111,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "氯氮平",
+        "fontSize": 14,
+        "lines": [
+          "氯氮平"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          71,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLOZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "CLOZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          82,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "奧氮平",
+        "fontSize": 14,
+        "lines": [
+          "奧氮平"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          71,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "OLANZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "OLANZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          88,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "喹硫平",
+        "fontSize": 14,
+        "lines": [
+          "喹硫平"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05al05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "氨磺必利",
+        "fontSize": 14,
+        "lines": [
+          "氨磺必利"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AMISULPRIDE",
+        "fontSize": 10,
+        "lines": [
+          "AMISULPRIDE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "200 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "200 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          102,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AL05",
+        "fontSize": 9,
+        "lines": [
+          "N05AL05"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05an01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "碳酸鋰",
+        "fontSize": 14,
+        "lines": [
+          "碳酸鋰"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LITHIUM CARBONATE",
+        "fontSize": 10,
+        "lines": [
+          "LITHIUM CARBONATE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          142,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "300 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "300 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          102,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AN01",
+        "fontSize": 9,
+        "lines": [
+          "N05AN01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax08",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "利培酮",
+        "fontSize": 14,
+        "lines": [
+          "利培酮"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "RISPERIDONE",
+        "fontSize": 10,
+        "lines": [
+          "RISPERIDONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          107,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          89,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX08",
+        "fontSize": 9,
+        "lines": [
+          "N05AX08"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "阿立哌唑",
+        "fontSize": 14,
+        "lines": [
+          "阿立哌唑"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax13",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "帕利哌酮緩釋片",
+        "fontSize": 14,
+        "lines": [
+          "帕利哌酮緩釋片"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          141,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PALIPERIDONE ER",
+        "fontSize": 10,
+        "lines": [
+          "PALIPERIDONE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          130,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "3 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "3 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX13",
+        "fontSize": 9,
+        "lines": [
+          "N05AX13"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax16",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "布瑞哌唑",
+        "fontSize": 14,
+        "lines": [
+          "布瑞哌唑"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BREXPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "BREXPIPRAZOLE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          120,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          89,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AX16",
+        "fontSize": 9,
+        "lines": [
+          "N05AX16"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "地西泮",
+        "fontSize": 14,
+        "lines": [
+          "地西泮"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DIAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "DIAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          90,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA01",
+        "fontSize": 9,
+        "lines": [
+          "N05BA01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "奧沙西泮",
+        "fontSize": 14,
+        "lines": [
+          "奧沙西泮"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "OXAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "OXAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          91,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          95,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA04",
+        "fontSize": 9,
+        "lines": [
+          "N05BA04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba06",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "勞拉西泮",
+        "fontSize": 14,
+        "lines": [
+          "勞拉西泮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "LORAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "LORAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          83,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          75,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "阿普唑侖",
+        "fontSize": 14,
+        "lines": [
+          "阿普唑侖"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "0.25 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          107,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05bb01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸羥嗪",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸羥嗪"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "HYDROXYZINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "HYDROXYZINE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          117,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05be01",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸丁螺環酮",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸丁螺環酮"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BUSPIRONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "BUSPIRONE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          95,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BE01",
+        "fontSize": 9,
+        "lines": [
+          "N05BE01"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cd07",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "替馬西泮",
+        "fontSize": 14,
+        "lines": [
+          "替馬西泮"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TEMAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "TEMAZEPAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          97,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          95,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05CD07",
+        "fontSize": 9,
+        "lines": [
+          "N05CD07"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cf02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "酒石酸唑吡坦",
+        "fontSize": 14,
+        "lines": [
+          "酒石酸唑吡坦"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ZOLPIDEM TARTRATE",
+        "fontSize": 10,
+        "lines": [
+          "ZOLPIDEM TARTRATE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          129,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05cf04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "右佐匹克隆",
+        "fontSize": 14,
+        "lines": [
+          "右佐匹克隆"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ESZOPICLONE",
+        "fontSize": 10,
+        "lines": [
+          "ESZOPICLONE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          108,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          90,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05CF04",
+        "fontSize": 9,
+        "lines": [
+          "N05CF04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa02",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸丙米嗪",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸丙米嗪"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "IMIPRAMINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "IMIPRAMINE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          123,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA02",
+        "fontSize": 9,
+        "lines": [
+          "N06AA02"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸氯米帕明",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸氯米帕明"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLOMIPRAMINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "CLOMIPRAMINE HCL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          136,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA04",
+        "fontSize": 9,
+        "lines": [
+          "N06AA04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa09",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸阿米替林",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸阿米替林"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AMITRIPTYLINE HCL",
+        "fontSize": 10,
+        "lines": [
+          "AMITRIPTYLINE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          127,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa10",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "去甲替林",
+        "fontSize": 14,
+        "lines": [
+          "去甲替林"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "NORTRIPTYLINE",
+        "fontSize": 10,
+        "lines": [
+          "NORTRIPTYLINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 粒\n（按去甲替林計）",
+        "fontSize": 8,
+        "lines": [
+          "25 mg / 粒",
+          "（按去甲替林計）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          107,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA10",
+        "fontSize": 9,
+        "lines": [
+          "N06AA10"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06aa12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "多塞平",
+        "fontSize": 14,
+        "lines": [
+          "多塞平"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DOXEPIN",
+        "fontSize": 10,
+        "lines": [
+          "DOXEPIN"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          84,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 粒\n（按多塞平計）",
+        "fontSize": 8,
+        "lines": [
+          "10 mg / 粒",
+          "（按多塞平計）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          99,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AA12",
+        "fontSize": 9,
+        "lines": [
+          "N06AA12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "氟西汀",
+        "fontSize": 14,
+        "lines": [
+          "氟西汀"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "FLUOXETINE",
+        "fontSize": 10,
+        "lines": [
+          "FLUOXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB03",
+        "fontSize": 9,
+        "lines": [
+          "N06AB03"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "西酞普蘭",
+        "fontSize": 14,
+        "lines": [
+          "西酞普蘭"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CITALOPRAM",
+        "fontSize": 10,
+        "lines": [
+          "CITALOPRAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB04",
+        "fontSize": 9,
+        "lines": [
+          "N06AB04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "帕羅西汀",
+        "fontSize": 14,
+        "lines": [
+          "帕羅西汀"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PAROXETINE",
+        "fontSize": 10,
+        "lines": [
+          "PAROXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB05",
+        "fontSize": 9,
+        "lines": [
+          "N06AB05"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "舍曲林",
+        "fontSize": 14,
+        "lines": [
+          "舍曲林"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab08",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "馬來酸氟伏沙明",
+        "fontSize": 14,
+        "lines": [
+          "馬來酸氟伏沙明"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          127,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "FLUVOXAMINE MALEATE",
+        "fontSize": 10,
+        "lines": [
+          "FLUVOXAMINE MALEATE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          141,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab10",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "艾司西酞普蘭",
+        "fontSize": 14,
+        "lines": [
+          "艾司西酞普蘭"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          113,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ESCITALOPRAM",
+        "fontSize": 10,
+        "lines": [
+          "ESCITALOPRAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          100,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06af03",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "苯乙肼",
+        "fontSize": 14,
+        "lines": [
+          "苯乙肼"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          71,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "PHENELZINE",
+        "fontSize": 10,
+        "lines": [
+          "PHENELZINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          88,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / 片\n（按苯乙肼計）",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / 片",
+          "（按苯乙肼計）"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          99,
+          181
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06af04",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "反苯環丙胺",
+        "fontSize": 14,
+        "lines": [
+          "反苯環丙胺"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          113,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRANYLCYPROMINE",
+        "fontSize": 10,
+        "lines": [
+          "TRANYLCYPROMINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          132,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 片\n（按反苯環丙胺計）",
+        "fontSize": 8,
+        "lines": [
+          "10 mg / 片",
+          "（按反苯環丙胺計）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          115,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AF04",
+        "fontSize": 9,
+        "lines": [
+          "N06AF04"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸曲唑酮",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸曲唑酮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          99,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "米氮平",
+        "fontSize": 14,
+        "lines": [
+          "米氮平"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          71,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax12",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸安非他酮緩釋片",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸安非他酮緩釋片"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          169,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "BUPROPION HCL XL",
+        "fontSize": 10,
+        "lines": [
+          "BUPROPION HCL XL"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          136,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "150 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "150 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX12",
+        "fontSize": 9,
+        "lines": [
+          "N06AX12"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax16",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "文拉法辛緩釋膠囊",
+        "fontSize": 14,
+        "lines": [
+          "文拉法辛緩釋膠囊"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          155,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VENLAFAXINE ER",
+        "fontSize": 10,
+        "lines": [
+          "VENLAFAXINE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          125,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "75 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "75 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX16",
+        "fontSize": 9,
+        "lines": [
+          "N06AX16"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax21",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "度洛西汀腸溶膠囊",
+        "fontSize": 14,
+        "lines": [
+          "度洛西汀腸溶膠囊"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          155,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DULOXETINE DR",
+        "fontSize": 10,
+        "lines": [
+          "DULOXETINE DR"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          119,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "30 mg / 粒",
+        "fontSize": 10,
+        "lines": [
+          "30 mg / 粒"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX21",
+        "fontSize": 9,
+        "lines": [
+          "N06AX21"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax22",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "阿戈美拉汀",
+        "fontSize": 14,
+        "lines": [
+          "阿戈美拉汀"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          99,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "AGOMELATINE",
+        "fontSize": 10,
+        "lines": [
+          "AGOMELATINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          94,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax23",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "去甲文拉法辛緩釋片",
+        "fontSize": 14,
+        "lines": [
+          "去甲文拉法辛緩釋片"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          169,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "DESVENLAFAXINE ER",
+        "fontSize": 10,
+        "lines": [
+          "DESVENLAFAXINE ER"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          143,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 片\n（按去甲文拉法辛計）",
+        "fontSize": 8,
+        "lines": [
+          "50 mg / 片",
+          "（按去甲文拉法辛計）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          123,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX23",
+        "fontSize": 9,
+        "lines": [
+          "N06AX23"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax26",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "伏硫西汀",
+        "fontSize": 14,
+        "lines": [
+          "伏硫西汀"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VORTIOXETINE",
+        "fontSize": 10,
+        "lines": [
+          "VORTIOXETINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          113,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "10 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          95,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AX26",
+        "fontSize": 9,
+        "lines": [
+          "N06AX26"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          104,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax08-oral-solution",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "利培酮口服液",
+        "fontSize": 14,
+        "lines": [
+          "利培酮口服液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          144,
+          86
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "RISPERIDONE ORAL SOLUTION",
+        "fontSize": 10,
+        "lines": [
+          "RISPERIDONE ORAL",
+          "SOLUTION"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          153,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / mL",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / mL"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          108,
+          157
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-oral-concentrate",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "舍曲林口服濃縮液",
+        "fontSize": 14,
+        "lines": [
+          "舍曲林口服濃縮液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          172,
+          86
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE ORAL CONCENTRATE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE ORAL",
+          "CONCENTRATE"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          148,
+          128
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "20 mg / mL\n（按舍曲林計）",
+        "fontSize": 10,
+        "lines": [
+          "20 mg / mL",
+          "（按舍曲林計）"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          130,
+          171
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ag01-oral-solution",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "丙戊酸口服液（鈉鹽形式）",
+        "fontSize": 10,
+        "lines": [
+          "丙戊酸口服液（鈉鹽形式）"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          180,
+          83
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "VALPROIC ACID ORAL SOLUTION (AS SODIUM SALT)",
+        "fontSize": 10,
+        "lines": [
+          "VALPROIC ACID ORAL",
+          "SOLUTION (AS SODIUM",
+          "SALT)"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          169,
+          140
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "250 mg / 5 mL\n（按丙戊酸計）",
+        "fontSize": 10,
+        "lines": [
+          "250 mg / 5 mL",
+          "（按丙戊酸計）"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          132,
+          171
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-anshen-bunao",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "安神補腦液",
+        "fontSize": 14,
+        "lines": [
+          "安神補腦液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          130,
+          86
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ANSHEN BUNAO ORAL LIQUID",
+        "fontSize": 10,
+        "lines": [
+          "ANSHEN BUNAO ORAL",
+          "LIQUID"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          160,
+          129
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mL / 支",
+        "fontSize": 10,
+        "lines": [
+          "10 mL / 支"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          113,
+          158
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-wuling",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "烏靈膠囊",
+        "fontSize": 14,
+        "lines": [
+          "烏靈膠囊"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "WULING CAPSULES",
+        "fontSize": 10,
+        "lines": [
+          "WULING CAPSULES"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          131,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.33 g / 粒\n（製劑裝量）",
+        "fontSize": 8,
+        "lines": [
+          "0.33 g / 粒",
+          "（製劑裝量）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          91,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "TCM-WULING",
+        "fontSize": 9,
+        "lines": [
+          "TCM-WULING"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          119,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-shugan-jieyu",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "舒肝解鬱膠囊",
+        "fontSize": 14,
+        "lines": [
+          "舒肝解鬱膠囊"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          127,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SHUGAN JIEYU CAPSULES",
+        "fontSize": 10,
+        "lines": [
+          "SHUGAN JIEYU CAPSULES"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          166,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.36 g / 粒\n（製劑裝量）",
+        "fontSize": 8,
+        "lines": [
+          "0.36 g / 粒",
+          "（製劑裝量）"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          91,
+          165
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "TCM-SHUGAN-JIEYU",
+        "fontSize": 9,
+        "lines": [
+          "TCM-SHUGAN-JIEYU"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          149,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "tcm-tianmeng",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "甜夢口服液",
+        "fontSize": 14,
+        "lines": [
+          "甜夢口服液"
+        ],
+        "rect": [
+          58,
+          69,
+          140,
+          32
+        ],
+        "inkBounds": [
+          60,
+          70,
+          130,
+          86
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TIANMENG ORAL LIQUID",
+        "fontSize": 10,
+        "lines": [
+          "TIANMENG ORAL LIQUID"
+        ],
+        "rect": [
+          58,
+          104,
+          140,
+          38
+        ],
+        "inkBounds": [
+          60,
+          105,
+          175,
+          117
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "10 mL / 支",
+        "fontSize": 10,
+        "lines": [
+          "10 mL / 支"
+        ],
+        "rect": [
+          58,
+          145,
+          140,
+          26
+        ],
+        "inkBounds": [
+          60,
+          146,
+          113,
+          158
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-strength-25mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "舍曲林",
+        "fontSize": 14,
+        "lines": [
+          "舍曲林"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "25 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "25 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06 / 25mg",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06 / 25mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          139,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ab06-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "舍曲林",
+        "fontSize": 14,
+        "lines": [
+          "舍曲林"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "SERTRALINE",
+        "fontSize": 10,
+        "lines": [
+          "SERTRALINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          102,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N06AB06 / 100mg",
+        "fontSize": 9,
+        "lines": [
+          "N06AB06 / 100mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11-strength-30mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "米氮平",
+        "fontSize": 14,
+        "lines": [
+          "米氮平"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          71,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "30 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "30 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax11-strength-45mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "米氮平",
+        "fontSize": 14,
+        "lines": [
+          "米氮平"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          71,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "MIRTAZAPINE",
+        "fontSize": 10,
+        "lines": [
+          "MIRTAZAPINE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          93,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "45 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "45 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          82,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸曲唑酮",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸曲唑酮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          99,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          87,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n06ax05-strength-150mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "鹽酸曲唑酮",
+        "fontSize": 14,
+        "lines": [
+          "鹽酸曲唑酮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          99,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "TRAZODONE HCL",
+        "fontSize": 10,
+        "lines": [
+          "TRAZODONE HCL"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          106,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "150 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "150 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          87,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04-strength-50mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "喹硫平",
+        "fontSize": 14,
+        "lines": [
+          "喹硫平"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "50 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "50 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          96,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04 / 50mg",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04 / 50mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          139,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ah04-strength-100mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "喹硫平",
+        "fontSize": 14,
+        "lines": [
+          "喹硫平"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          85,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "QUETIAPINE",
+        "fontSize": 10,
+        "lines": [
+          "QUETIAPINE"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          101,
+          122
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "100 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "100 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05AH04 / 100mg",
+        "fontSize": 9,
+        "lines": [
+          "N05AH04 / 100mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12-strength-5mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "阿立哌唑",
+        "fontSize": 14,
+        "lines": [
+          "阿立哌唑"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "5 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "5 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ax12-strength-15mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "阿立哌唑",
+        "fontSize": 14,
+        "lines": [
+          "阿立哌唑"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ARIPIPRAZOLE",
+        "fontSize": 10,
+        "lines": [
+          "ARIPIPRAZOLE"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          99,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "15 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "15 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          81,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ae01-strength-1mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "氯硝西泮",
+        "fontSize": 14,
+        "lines": [
+          "氯硝西泮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          75,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n03ae01-strength-2mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "氯硝西泮",
+        "fontSize": 14,
+        "lines": [
+          "氯硝西泮"
+        ],
+        "rect": [
+          27,
+          113,
+          202,
+          20
+        ],
+        "inkBounds": [
+          29,
+          114,
+          85,
+          130
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "CLONAZEPAM",
+        "fontSize": 10,
+        "lines": [
+          "CLONAZEPAM"
+        ],
+        "rect": [
+          27,
+          135,
+          202,
+          18
+        ],
+        "inkBounds": [
+          29,
+          136,
+          89,
+          147
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "2 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "2 mg / 片"
+        ],
+        "rect": [
+          27,
+          155,
+          202,
+          26
+        ],
+        "inkBounds": [
+          29,
+          156,
+          76,
+          168
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12-strength-0p5mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "阿普唑侖",
+        "fontSize": 14,
+        "lines": [
+          "阿普唑侖"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "0.5 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "0.5 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          101,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12 / 0.5mg",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12 / 0.5mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          144,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  },
+  {
+    "id": "n05ba12-strength-1mg",
+    "size": [
+      256,
+      192
+    ],
+    "outputSize": [
+      512,
+      384
+    ],
+    "fields": [
+      {
+        "role": "name",
+        "text": "阿普唑侖",
+        "fontSize": 14,
+        "lines": [
+          "阿普唑侖"
+        ],
+        "rect": [
+          41,
+          82,
+          166,
+          24
+        ],
+        "inkBounds": [
+          43,
+          83,
+          99,
+          99
+        ],
+        "fits": true
+      },
+      {
+        "role": "english",
+        "text": "ALPRAZOLAM",
+        "fontSize": 10,
+        "lines": [
+          "ALPRAZOLAM"
+        ],
+        "rect": [
+          41,
+          109,
+          166,
+          31
+        ],
+        "inkBounds": [
+          43,
+          110,
+          103,
+          121
+        ],
+        "fits": true
+      },
+      {
+        "role": "strength",
+        "text": "1 mg / 片",
+        "fontSize": 10,
+        "lines": [
+          "1 mg / 片"
+        ],
+        "rect": [
+          41,
+          143,
+          166,
+          23
+        ],
+        "inkBounds": [
+          43,
+          144,
+          89,
+          156
+        ],
+        "fits": true
+      },
+      {
+        "role": "inventory",
+        "text": "N05BA12 / 1mg",
+        "fontSize": 9,
+        "lines": [
+          "N05BA12 / 1mg"
+        ],
+        "rect": [
+          67,
+          38,
+          140,
+          17
+        ],
+        "inkBounds": [
+          69,
+          39,
+          134,
+          49
+        ],
+        "fits": true
+      }
+    ],
+    "palette": [
+      0,
+      255
+    ]
+  }
+]
